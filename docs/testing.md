@@ -1,49 +1,31 @@
-# Magisk Ul test record
+# Magisk Ul signing and update checks
 
-The [tested APK](../download/Magisk-Ul.apk?raw=true) was installed on a clean Android 9 x86 SDK emulator. Its installed file matched the original APK byte for byte by SHA-256. The package is signed with an Android Debug certificate using APK Signature Scheme v2.
+The [published APK](../download/Magisk-Ul.apk?raw=true) uses a dedicated RSA-4096 signing key. The [public X.509 certificate](../download/Magisk-Ul.pem) is valid until 6 January 2068 UTC. Only the public certificate is distributed. It can be used to check the signer and cannot sign a new APK.
 
 | Identifier | SHA-256 |
 | --- | --- |
-| APK | `8cf6eca4420d792b647bafd655dfd79e4c7c0a9a02adb74bb3bb54283bbc1dfb` |
-| Signing certificate | `1665c97ce74984b7f6dfd97c837eba2c8db7aef385699e79b9e4f18a976f132b` |
+| APK file | `ea7114069d975ecd5c3522a976bb09bb1baa0d1d09d28c7c19ec59ccc2ed442c` |
+| Signing certificate, DER encoding | `da5d803d054ba60b0b5219e265f6f684efa23c94126af18805c63a076977a0c3` |
 
-Use `apksigner verify --verbose --print-certs download/Magisk-Ul.apk` with Android SDK Build Tools to check the signature and display the certificate digest.
+The digest of the PEM text file in [SHA256SUMS](../download/SHA256SUMS) differs from the fingerprint of the certificate encoded as DER.
 
-## Build checks
+## Android update test
 
-- Kotlin compiler diagnostics went from 10 warnings to zero. One legacy credential API call on Android 7–10 has a narrowly scoped deprecation suppression. The newer API is available on Android 11 and later.
-- Debug and release Lint checks for the app and core modules reported zero errors and zero warnings. Gradle still reports deprecated build features.
-- APK integrity, the list of 28 native files and the 16 KiB layout of 14 64-bit libraries were checked. These checks do not exercise all native functions.
+Tested on a disposable Android 9 x86 SDK emulator. Android System UI became unresponsive during the initial emulator boot, before testing the app. The launcher recovered. The package name, SDK requirements, requested permissions and public build's internal version code are unchanged.
 
-## Automated tests
+| Scenario | Observed result |
+| --- | --- |
+| Install over the previous Android Debug APK | Android rejected the new signer with `INSTALL_FAILED_UPDATE_INCOMPATIBLE`. The previous APK, UID and installation timestamps were unchanged. |
+| Upgrade a local build signed with the new key | Android accepted the higher package code. The UID and first installation time stayed the same. The APK bytes and last update time changed. |
+| Start after updating | The home screen opened. The installed APK matched the published file by SHA-256. No app crash or ANR was recorded during this check. |
 
-All 75 tests passed with no skips. Some tests model Android APIs through Robolectric.
+The test used a local, non-minified build from the same source with a lower package code. It was not published. The test installation used to check the incompatible signer was removed from the disposable emulator before this separate scenario. This check does not establish a migration path from the old test signer, certify every setting or cover updates on every Android release.
 
-| Test suite | Passed |
-| --- | ---: |
-| `LiveNewsTest` | 1 |
-| `DisplayCompatibilityTest` | 33 |
-| `AndroidCompatibilityTest` | 16 |
-| `CheckTest` | 12 |
-| `LedgerTest` | 3 |
-| `ModuleStateTest` | 8 |
-| `PolicyItemTest` | 2 |
+## Package verification
 
-## Network and startup
+- Android SDK Build Tools verified APK Signature Scheme v2 with one signer. The package is non-debuggable.
+- The Rust and C++ release components were built from the published source for ARM, ARM64, x86 and x86-64. The full public certificate in each native core matched the APK signer.
+- The APK contained 28 native files across four architectures. The package passed ZIP integrity checks. The 14 64-bit files passed static alignment checks for 16 KiB pages.
+- The earlier [application and network test results](https://github.com/andrk774/Magisk-Ul/blob/d285d5ee59f0a64d3983b5a44732a7ce916ed28f/docs/testing.md) refer to the previous APK. They are separate from this signing test.
 
-The JVM integration test requested public release metadata for Stable and Beta over HTTPS. Both requests returned HTTP 200 over TLS 1.3. The emulator used the cloud environment's proxy and public trust anchor. Certificate validation remained enabled. The APK contains no test proxy configuration.
-
-On first launch, the app displayed upstream news separately from the fork's update status. After a restart offline, the previous response time was retained. It advanced when connectivity returned in the same process. No update was installed. Cache hits are possible.
-
-After one initial launch, the emulator completed 10 cold starts with validated internet before and after each run. The app recorded no crashes, ANRs or timeouts during this series.
-
-| Metric | Median | Slowest |
-| --- | ---: | ---: |
-| First main screen draw | 15.287 s | 18.687 s |
-| Main button layout and queued callback | 18.429 s | 22.103 s |
-
-The emulator ran without hardware acceleration. Android System UI temporarily stopped responding during initial boot before installation. The measurements began after recovery. These figures do not predict physical device performance.
-
-## Limits
-
-No physical device tests, full-day run of this APK, payment transactions, live credential entry, root grants or boot partition changes were performed in this run. Treat this as a test build.
+No physical phone, root access, boot partition changes, banking operations or 24-hour run were part of this update test.

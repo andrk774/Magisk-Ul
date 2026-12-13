@@ -2,12 +2,12 @@
 
 An unofficial Android fork of [Magisk](https://github.com/topjohnwu/Magisk) with adjustable display settings, local file checks and clearer feedback when an operation stops unexpectedly.
 
-**[Download Magisk-Ul.apk](download/Magisk-Ul.apk?raw=true)** · [SHA-256](download/SHA256SUMS) · [Test results](docs/testing.md) · [Build guide](docs/build.md)
+**[Download Magisk-Ul.apk](download/Magisk-Ul.apk?raw=true)** · [SHA-256](download/SHA256SUMS) · [Public certificate](download/Magisk-Ul.pem) · [Test results](docs/testing.md) · [Build guide](docs/build.md)
 
 > [!WARNING]
-> This APK uses an Android Debug test certificate. Use a spare device and back up your data. Android may reject an update signed by a different key. Keep your existing installation and data if this happens. Modifying the boot image can prevent Android from starting.
+> The APK now uses a dedicated Magisk Ul signing key. Android rejected an in-place update from the earlier Android Debug build during testing. If Android reports a signature conflict, keep the installed app and its data. Back up your device before making any changes. Modifying a boot image can prevent Android from starting.
 
-<img src="docs/images/magisk-ul-home.png" alt="Magisk Ul home screen showing the test signature and upstream news separately" width="270" align="right">
+<img src="docs/images/magisk-ul-home.png" alt="Home screen of the APK signed with the Magisk Ul release key" width="270" align="right">
 
 ## What you can do
 
@@ -22,13 +22,21 @@ An unofficial Android fork of [Magisk](https://github.com/topjohnwu/Magisk) with
 
 ## Verify the APK
 
-Download the [checksum file](download/SHA256SUMS) and the APK into the same directory. On Linux, run the following command in that directory.
+The SHA-256 fingerprint of the Magisk Ul signing certificate is
+
+```text
+da5d803d054ba60b0b5219e265f6f684efa23c94126af18805c63a076977a0c3
+```
+
+Save the APK, [public certificate](download/Magisk-Ul.pem) and [checksums](download/SHA256SUMS) in the same directory. On Linux with Android SDK Build Tools and OpenSSL, run the following commands.
 
 ```sh
 sha256sum -c SHA256SUMS
+apksigner verify --verbose --print-certs Magisk-Ul.apk
+openssl x509 -in Magisk-Ul.pem -outform DER | sha256sum
 ```
 
-A match confirms that the bytes agree with the published digest. It cannot establish that a file is safe. See the [signing certificate fingerprint and test scope](docs/testing.md).
+Compare the SHA-256 digest of the APK signer with the DER certificate digest and a fingerprint you trust. A matching checksum alone cannot establish that a file is safe. See [what was tested](docs/testing.md).
 
 ## Updates
 
@@ -49,6 +57,8 @@ Follow the [toolchain setup](docs/build.md) before running the build. The includ
 ./build.py ndk
 ./build.py -r -c stability.prop all
 ```
+
+The release key is kept outside Git. Local builds use your own signing configuration, so they cannot replace this download in place without a compatible signer.
 
 The two public test keys in [tools/keys](tools/keys) are upstream build inputs. They are separate from the Android signing keystore. Keep all personal signing material outside the checkout.
 
