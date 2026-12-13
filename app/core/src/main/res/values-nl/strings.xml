@@ -1,0 +1,305 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Modules</string>
+    <string name="superuser">Superuser</string>
+    <string name="logs">Logboek</string>
+    <string name="settings">Instellingen</string>
+    <string name="install">Installeren</string>
+    <string name="section_home">Overzicht</string>
+    <string name="section_theme">Thema\'s</string>
+
+    <!--Home-->
+    <string name="no_connection">Geen internetverbinding</string>
+    <string name="app_changelog">Wijzigingslog</string>
+    <string name="loading">Bezig met laden…</string>
+    <string name="update">Updaten</string>
+    <string name="not_available">Niet beschikbaar</string>
+    <string name="hide">Verbergen</string>
+    <string name="home_package">Pakket</string>
+
+    <string name="home_support_title">Ondersteun ons</string>
+    <string name="home_item_source">Broncode</string>
+    <string name="home_support_content">Magisk is en zal altijd gratis en open source blijven, maar als je wilt, kun je een kleine donatie doen.</string>
+    <string name="home_installed_version">Geïnstalleerd</string>
+    <string name="home_latest_version">Actueel</string>
+    <string name="invalid_update_channel">Ongeldig updatekanaal</string>
+    <string name="uninstall_magisk_title">Magisk deïnstalleren</string>
+    <string name="uninstall_magisk_msg">Alle modules worden uitgeschakeld/verwijderd!\nRoot wordt verwijderd!\nJe gegevens worden, als ze dat nog niet waren, mogelijk versleuteld!</string>
+
+
+    <!--Install-->
+    <string name="keep_force_encryption">Afgedwongen versleuteling behouden</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity behouden</string>
+    <string name="recovery_mode">Herstelmodus</string>
+    <string name="install_options_title">Opties</string>
+    <string name="install_method_title">Methode</string>
+    <string name="install_next">Volgende</string>
+    <string name="install_start">Aan de slag</string>
+    <string name="manager_download_install">Druk om te downloaden en installeren</string>
+    <string name="direct_install">Direct installeren (aanbevolen)</string>
+    <string name="install_inactive_slot">Installeren in inactieve sleuf (na OTA)</string>
+    <string name="install_inactive_slot_msg">Je apparaat wordt GEDWONGEN opgestart in de huidige inactieve sleuf na het herstarten!\nGebruik deze optie alleen NA het installeren van een OTA-update.\nWil je doorgaan?</string>
+    <string name="setup_title">Installatie afronden</string>
+    <string name="reboot_delay_toast">Je apparaat wordt over 5 seconden herstart…</string>
+    <string name="flash_screen_title">Installatie</string>
+
+    <!--Superuser-->
+
+    <string name="deny">Weigeren</string>
+
+    <string name="grant">Toestaan</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s beschikt nu over superuserrechten</string>
+    <string name="su_deny_toast">Superuserrecht van %1$s geweigerd</string>
+    <string name="su_snack_grant">%1$s beschikt nu over superuserrechten</string>
+    <string name="su_snack_deny">Superuserrecht van %1$s geweigerd</string>
+    <string name="su_snack_notif_on">%1$s-meldingen ingeschakeld</string>
+    <string name="su_snack_notif_off">%1$s-meldingen uitgeschakeld</string>
+    <string name="su_snack_log_on">%1$s wordt nu gelogd</string>
+    <string name="su_snack_log_off">%1$s wordt niet gelogd</string>
+    <string name="su_revoke_title">Intrekken?</string>
+    <string name="su_revoke_msg">Wil je de rechten van %1$s intrekken?</string>
+    <string name="toast">Ballon</string>
+    <string name="none">Geen</string>
+
+    <string name="superuser_toggle_notification">Meldingen</string>
+    <string name="superuser_toggle_revoke">Intrekken</string>
+    <string name="superuser_policy_none">Er zijn nog geen superuserverzoeken geweest.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Er is nog niks gelogd. Gebruik meer apps met superuserrechten!</string>
+    <string name="log_data_magisk_none">Het Magisk-logboek is leeg. Dit is ongebruikelijk.</string>
+    <string name="menuSaveLog">Logboek opslaan</string>
+    <string name="menuClearLog">Logboek wissen</string>
+    <string name="logs_cleared">Het logboek is gewist.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Doel-uid: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!-- MagiskHide -->
+    <string name="show_system_app">Systeemapps tonen</string>
+    <string name="hide_filter_hint">Filteren op naam</string>
+    <string name="hide_search">Zoeken</string>
+
+    <!--Module Fragment-->
+    <string name="no_info_provided">(geen informatie verstrekt)</string>
+    <string name="reboot_recovery">Recovery starten</string>
+    <string name="reboot_bootloader">Bootloader starten</string>
+    <string name="reboot_download">Downloadmodus starten</string>
+    <string name="reboot_edl">EDL starten</string>
+    <string name="module_version_author">%1$s van %2$s</string>
+    <string name="module_state_remove">Verwijderen</string>
+    <string name="module_state_restore">Herstellen</string>
+    <string name="module_action_install_external">Gedownloade module installeren</string>
+    <string name="update_available">Update beschikbaar</string>
+
+    <!--Settings -->
+    <string name="settings_dark_mode_title">Thema</string>
+    <string name="settings_dark_mode_message">Kies het thema dat het best bij je past!</string>
+    <string name="settings_dark_mode_light">Licht</string>
+    <string name="settings_dark_mode_system">Systeemstandaard</string>
+    <string name="settings_dark_mode_dark">Donker</string>
+    <string name="settings_download_path_title">Downloadpad</string>
+    <string name="settings_download_path_message">Bestanden worden opgeslagen in %1$s</string>
+    <string name="language">Taal</string>
+    <string name="system_default">(systeemstandaard)</string>
+    <string name="settings_check_update_summary">Controleer automatisch op updates op de achtergrond.</string>
+    <string name="settings_update_channel_title">Updatekanaal</string>
+    <string name="settings_update_stable">Stabiel</string>
+    <string name="settings_update_beta">Bèta</string>
+    <string name="settings_update_custom">Aangepast</string>
+    <string name="settings_update_custom_msg">Voer een aangepaste url in</string>
+    <string name="settings_hosts_title">Systeemloze hosts</string>
+    <string name="settings_hosts_summary">Systeemloze hosts-ondersteuning voor advertentieblokkeringsapps.</string>
+    <string name="settings_hosts_toast">De systeemloze hosts-module is toegevoegd</string>
+    <string name="superuser_notification">Superusermelding</string>
+    <string name="settings_customization">Aanpassingen</string>
+
+    <string name="multiuser_mode">Meerdere gebruikers</string>
+    <string name="settings_owner_only">Alleen apparaateigenaar</string>
+    <string name="settings_owner_manage">Beheerd door apparaateigenaar</string>
+    <string name="settings_user_independent">Gebruikeronafhankelijk</string>
+    <string name="owner_only_summary">Alleen de apparaateigenaar heeft roottoegang</string>
+    <string name="owner_manage_summary">Alleen de eigenaar kan roottoegang goedkeuren en verzoeken ontvangen</string>
+    <string name="user_independent_summary">Elke gebruiker heeft zijn/haar eigen rootregels</string>
+
+    <string name="mount_namespace_mode">Naamruimtemodus aankoppelen</string>
+    <string name="settings_ns_global">Globale naamruimte</string>
+    <string name="settings_ns_requester">Naamruimte overnemen</string>
+    <string name="settings_ns_isolate">Geïsoleerde naamruimte</string>
+    <string name="global_summary">Alle rootsessies gebruiken de globale naamruimte</string>
+    <string name="requester_summary">Rootsessies gebruiken de naamruimte van de verzoeker</string>
+    <string name="isolate_summary">Elke rootsessie heeft zijn eigen geïsoleerde naamruimte</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk-updates</string>
+    <string name="progress_channel">Voortgangsmeldingen</string>
+    <string name="download_complete">Downloaden voltooid</string>
+    <string name="download_file_error">Het bestand kan niet worden gedownload</string>
+    <string name="magisk_update_title">Er is een Magisk-update beschikbaar!</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="repo_install_title">%1$s installeren %2$s(%3$d)</string>
+    <string name="download">Downloaden</string>
+    <string name="reboot">Herstarten</string>
+    <string name="release_notes">Wijzigingslog</string>
+    <string name="flashing">Bezig met flashen…</string>
+    <string name="done">Voltooid!</string>
+    <string name="failure">Mislukt</string>
+    <string name="open_link_failed_toast">Er is geen app op je apparaat die deze link kan openen</string>
+    <string name="complete_uninstall">Volledig deïnstalleren</string>
+    <string name="restore_img">Schijfkopieën herstellen</string>
+    <string name="restore_img_msg">Bezig met herstellen…</string>
+    <string name="restore_done">Herstellen voltooid!</string>
+    <string name="restore_fail">Er is geen back-up beschikbaar.</string>
+    <string name="setup_fail">Installatie mislukt</string>
+    <string name="env_fix_title">Installatie nog niet afgerond</string>
+    <string name="setup_msg">Bezig met toepassen van omgevingsinstellingen…</string>
+    <string name="unsupport_magisk_title">Niet-ondersteunde Magisk-versie</string>
+    <string name="external_rw_permission_denied">Verleen het opslagrecht om deze functie gebruiken</string>
+    <string name="app_not_found">Er is geen app op je apparaat die deze handeling kan uitvoeren</string>
+
+    <string name="review_android_backup">Back-up en overdracht</string>
+    <string name="review_android_backup_summary">Android plant back-ups en regelt de overdracht. Als je dit uitzet, blijven de weergave-instellingen op de telefoon staan. Eerdere kopieën kunnen in de cloud blijven staan.</string>
+
+    <string name="denylist">DenyList</string>
+    <string name="not_installed">Niet geïnstalleerd</string>
+    <string name="home_app_title">App</string>
+    <string name="reinstall">Opnieuw installeren</string>
+    <string name="home_notice_content">Download Magisk alleen van de officiële GitHub-pagina. Bestanden uit onbekende bronnen kunnen schadelijk zijn!</string>
+    <string name="home_follow_title">Volg ons</string>
+    <string name="patch_image">Firmware of schijfbeeld wijzigen</string>
+    <string name="patch_image_msg">Ondersteunde bestandsformaten en resultaten\n• <b>Opstart- of herstelbeeld (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Systemen bijwerken of fabriekspakket (.zip, payload.bin)</b> — De afbeelding wordt gehaald en gewijzigd → .img\n• <b>Odin · De installatie (.tar)</b> — De afbeelding in het archief is gewijzigd → .tar\n• <b>Googlebook · Herstelbeeld (.bin, .zip)</b> — Het resultaat wordt opgeslagen als een bestand of geschreven op een USB-stick (.bin / USB)</string>
+    <string name="select_from_storage">Selecteer uit opslag</string>
+    <string name="download_dialog_title">Voer de URL van het beeld in</string>
+    <string name="download_dialog_msg">OTA · Volledige systeemupdate of fabrieksbeeld</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Download het laatste herstelbeeld</string>
+    <string name="download_pixel_factory_image">Pixel · Download het laatste fabrieksbeeld</string>
+    <string name="output_destination">Waar het resultaat te bewaren</string>
+    <string name="save_to_file">Opgeven in een bestand</string>
+    <string name="no_usb_drive_found">Geen USB-stick gevonden.</string>
+    <string name="usb_overwrite_warning">Alle gegevens op de gekozen USB-schijf worden definitief gewist.</string>
+    <string name="restrict">Beperking van de toegang</string>
+    <string name="superuser_grant">Toegang van supergebruikers</string>
+    <string name="su_legacy_cmd">Waarschuwing! Niet-ondersteunde opdrachtregel.</string>
+    <string name="notification">Melding</string>
+    <string name="back">Terug</string>
+    <string name="log_save_failed">Het log niet gered</string>
+    <string name="target_pid">PID · Doelproces-ID %s</string>
+    <string name="selinux_context">SELinux · Beveiligingscontext %s</string>
+    <string name="supp_group">Aanvullende groep · %s</string>
+    <string name="granted">Toegestaan</string>
+    <string name="denied">Geweigerd</string>
+    <string name="show_os_app">Kern-apps weergeven</string>
+    <string name="sort_by_name">Opgesuurd naar naam</string>
+    <string name="sort_by_package_name">Sorteren naar pakketnaam</string>
+    <string name="sort_by_install_time">Sorting volgens installatietijd</string>
+    <string name="sort_by_update_time">Sorting volgens tijd van update</string>
+    <string name="sort_reverse">Verander de volgorde</string>
+    <string name="menu_sort">Sorteren</string>
+    <string name="reboot_userspace">Herstarten van de gebruikersinterface</string>
+    <string name="reboot_safe_mode">Veilig modus</string>
+    <string name="module_action">Actie</string>
+    <string name="suspend_text_riru">Module gestopt omdat de volgende functie is ingeschakeld · %1$s</string>
+    <string name="suspend_text_zygisk">Module gestopt omdat de volgende functie is uitgeschakeld · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · De module kon niet worden geladen omdat het onverenigbaar is.</string>
+    <string name="module_empty">Geen module geïnstalleerd</string>
+    <string name="confirm_install">%1$s — Wil je deze module installeren?</string>
+    <string name="confirm_install_title">Bevestiging van de installatie</string>
+    <string name="settings_check_update_title">Controleer of er updates zijn</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">Beheer van de toepassing in het systeemproces (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">De uitsluitingslijst handhaven (DenyList)</string>
+    <string name="settings_denylist_summary">Alle wijzigingen die door de aanvraag zijn aangebracht, worden niet toegepast op de vermelde processen.</string>
+    <string name="settings_denylist_config_title">Configureer de lijst met uitsluitingen (DenyList)</string>
+    <string name="settings_denylist_config_summary">Selecteer processen om toe te voegen aan de lijst met uitsluitingen</string>
+    <string name="settings_su_auth_title">Authenticatie van gebruikers</string>
+    <string name="settings_su_auth_summary">Bevestig uw identiteit wanneer supergebruiker toegang wordt gevraagd.</string>
+    <string name="settings_su_auth_insecure">Geen authenticatie methode is op het apparaat ingesteld</string>
+    <string name="settings_su_restrict_title">Beperking van supergebruikersrechten</string>
+    <string name="settings_su_restrict_summary">Beperking van nieuwe supergebruikerstoepassingen standaard. De meeste applicaties stoppen met werken, maar pas als je de gevolgen begrijpt.</string>
+    <string name="settings_color_mode">Kleurmodus</string>
+    <string name="color_mode_system">Systeem</string>
+    <string name="color_mode_light">Licht</string>
+    <string name="color_mode_dark">Donker</string>
+    <string name="color_mode_monet_system">Monet (Systeem)</string>
+    <string name="color_mode_monet_light">Monet (Licht)</string>
+    <string name="color_mode_monet_dark">Monet (Donker)</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">DNS-vergiftiging in sommige landen</string>
+    <string name="settings_random_name_title">Gebruik een willekeurige bestandsnaam</string>
+    <string name="settings_random_name_description">Gebruik een willekeurige bestandsnaam voor de gewijzigde afbeeldingen en archieven.</string>
+    <string name="updated_channel">Update voltooid</string>
+    <string name="su_notification_channel">Kennisgevingen van supergebruikers</string>
+    <string name="updated_title">Magisk · Geactualiseerde aanvraag</string>
+    <string name="updated_text">Tik op de app om de app te openen</string>
+    <string name="su_notification_granted_title">Superuser · Toegestaan</string>
+    <string name="su_notification_denied_title">Superuser · Geweigerd</string>
+    <string name="enabled">Ingeschakeld</string>
+    <string name="disabled">Uitgeschakeld</string>
+    <string name="close">Sluiten</string>
+    <string name="done_action">Voltooide actie · %1$s</string>
+    <string name="env_fix_msg">Wilt u het apparaat voortzetten en opnieuw starten?</string>
+    <string name="env_full_fix_msg">Installeer Magisk opnieuw uit de applicatie om ervoor te zorgen dat deze goed werkt. De herstelmodus kan de juiste apparaatinformatie niet lezen.</string>
+    <string name="unsupport_magisk_msg">Magisk · Minimaal ondersteunde versie %1$s\n\nDe applicatie gaat ervan uit dat Magisk niet is geïnstalleerd.</string>
+    <string name="unsupport_general_title">Abnormale toestand</string>
+    <string name="unsupport_system_app_msg">Deze app kan niet als een systeemapp worden uitgevoerd. Installeer deze opnieuw als een gebruikersapp.</string>
+    <string name="unsupport_other_su_msg">Verwijder de andere supergebruikersapplicatie of installeer Magisk opnieuw.</string>
+    <string name="unsupport_external_storage_msg">Magisk is geïnstalleerd op externe opslag.</string>
+    <string name="post_notifications_denied">Vergunning voor kennisgevingen om deze functionaliteit in te schakelen</string>
+    <string name="install_unknown_denied">Om deze functie mogelijk te maken, kunnen onbekende applicaties worden geïnstalleerd.</string>
+    <string name="reboot_apply_change">Herstellen om wijzigingen toe te passen</string>
+    <string name="running_exit_title">Oplopende operatie</string>
+    <string name="running_exit_msg">De huidige operatie is misschien niet af.</string>
+    <string name="review_clear">Het hele logboek %1$s wissen, inclusief vermeldingen die door filters verborgen zijn?</string>
+    <string name="review_raw">Het volledige logboek kan persoonsgegevens, paden, omgevingsvariabelen en privéberichten bevatten. Controleer het voordat je het deelt.</string>
+    <string name="review_summary">De samenvatting van het hele geladen logboek bevat alleen het Android-API-niveau en het aantal vermeldingen.</string>
+    <string name="review_private">Gebruik de samenvatting</string>
+    <string name="review_full">Toon het volledige log</string>
+    <string name="review_search">Zoek in de logs</string>
+    <string name="review_all">Alles tonen</string>
+    <string name="review_warnings">Waarschuwingen en fouten</string>
+    <string name="review_title">Display en diagnose</string>
+    <string name="review_black">Gebruik een zwarte achtergrond in donkere modus</string>
+    <string name="review_contrast">Hoge contrast achtergrond</string>
+    <string name="review_motion">Verminder tabbladanimaties</string>
+    <string name="review_compact">Verberg de statuskaart op het startbeeld</string>
+    <string name="review_size">Grootte van de tekst en aanrakingsgebied</string>
+    <string name="review_scope">Alleen de vijf bovenstaande weergave-instellingen worden bewaard. Rechten en accountgegevens zijn uitgesloten.</string>
+    <string name="review_backup">Speer de weergave</string>
+    <string name="review_restore">Vertooninstellingen herstellen</string>
+    <string name="review_history">De laatste vijf wijzigingen</string>
+    <string name="review_empty">Geen vermeldingen</string>
+    <string name="review_hash">SHA-256 van bestand controleren</string>
+    <string name="review_expected">Verwachte SHA-256</string>
+    <string name="review_match">Controlesommen komen overeen</string>
+    <string name="review_mismatch">Controlesommen verschillen</string>
+    <string name="review_monitor">Plaatselijke diagnose</string>
+    <string name="review_help">Help</string>
+    <string name="review_help_text">Vergelijk SHA-256 met de vertrouwde waarde van de uitgever. Een overeenkomst garandeert geen veilig bestand. Alleen de Java-heap wordt gemeten. Open de logboeken en bewaar een samenvatting om een probleem te melden.</string>
+    <string name="review_cleanup">Oude versienotities verwijderen</string>
+    <string name="review_cleanup_hint">Versienotities ouder dan 30 dagen uit de cache verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="review_failed">De operatie is mislukt.</string>
+    <string name="review_saved">Gespaard weergaveinstellingen</string>
+    <string name="review_finished">Reiniging voltooid</string>
+    <string name="review_api">Uitgangshistorie vereist Android 11 of later.</string>
+    <string name="review_crash">App-crash</string>
+    <string name="review_space">Beschikbare interne opslag · %1$d MiB</string>
+    <string name="review_low">Minder dan 500 MiB beschikbaar.</string>
+    <string name="review_heap">Gebruikte Java-heap · %1$d MiB</string>
+    <string name="review_exits">Crashes en vastlopers bij de laatste tien keer afsluiten van de app</string>
+    <string name="start_slow">Je kunt wachten of de app sluiten.</string>
+    <string name="start_failed">De applicatie is niet gestart.</string>
+    <string name="start_retry">Opnieuw proberen</string>
+    <string name="log_operation_failed">Ik kon het boek niet lezen of uitmaken.</string>
+</resources>

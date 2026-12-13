@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">모듈</string>
+    <string name="superuser">슈퍼유저</string>
+    <string name="logs">로그</string>
+    <string name="settings">설정</string>
+    <string name="install">설치</string>
+    <string name="section_home">홈</string>
+    <string name="section_theme">테마</string>
+    <string name="denylist">거부목록</string>
+
+    <!--Home-->
+    <string name="no_connection">인터넷 연결 없음</string>
+    <string name="app_changelog">앱 변경 사항</string>
+    <string name="loading">로딩중…</string>
+    <string name="update">업데이트</string>
+    <string name="not_available">알 수 없음</string>
+    <string name="hide">숨기기</string>
+    <string name="home_package">패키지</string>
+    <string name="home_app_title">앱</string>
+
+    <string name="home_notice_content">공식 Github 페이지에서 Magisk를 다운로드하십시오. 알 수 없는 출처에서 받은 파일이 위험할 수 있습니다!</string>
+    <string name="home_support_title">후원하기</string>
+    <string name="home_item_source">소스</string>
+    <string name="home_support_content">Magisk는 항상 무료일 것이며, 오픈소스일 것입니다. 그러나 소액의 후원을 통해 관심을 표할 수 있습니다.</string>
+    <string name="home_installed_version">설치됨</string>
+    <string name="home_latest_version">최신</string>
+    <string name="invalid_update_channel">잘못된 업데이트 채널</string>
+    <string name="uninstall_magisk_title">Magisk 제거</string>
+    <string name="uninstall_magisk_msg">모든 모듈이 비활성화/제거됩니다. 루트도 제거될 것이며, 데이터도 암호화 되어있지 않으면 암호화될 수도 있습니다.</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">강제 암호화 유지</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity 유지</string>
+    <string name="recovery_mode">리커버리 모드</string>
+    <string name="install_options_title">옵션</string>
+    <string name="install_method_title">설치 방법</string>
+    <string name="install_next">다음</string>
+    <string name="install_start">설치</string>
+    <string name="manager_download_install">눌러서 다운로드하고 설치</string>
+    <string name="direct_install">바로 설치 (권장됨)</string>
+    <string name="install_inactive_slot">비활성 슬롯에 설치 (OTA 이후)</string>
+    <string name="install_inactive_slot_msg">기기를 다시 시작한 후에는 현재 비활성 상태인 슬롯으로 강제로 부팅됩니다!\nOTA 업데이트 후에만 이 옵션을 사용하십시오.\n계속하시겠습니까?</string>
+    <string name="setup_title">추가 설정</string>
+    <string name="reboot_delay_toast">5초 후 다시 시작합니다…</string>
+    <string name="flash_screen_title">설치과정</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">모두 거부</string>
+
+    <string name="grant">모두 허용</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s에 슈퍼유저 권한이 허용됨</string>
+    <string name="su_deny_toast">%1$s에 슈퍼유저 권한이 거부됨</string>
+    <string name="su_snack_grant">%1$s의 슈퍼유저 권한이 허용됨</string>
+    <string name="su_snack_deny">%1$s의 슈퍼유저 권한이 거부됨</string>
+    <string name="su_snack_notif_on">%1$s의 알림이 활성화됨</string>
+    <string name="su_snack_notif_off">%1$s의 알림이 비활성화됨</string>
+    <string name="su_snack_log_on">%1$s의 로깅이 활성화됨</string>
+    <string name="su_snack_log_off">%1$s의 로깅이 비활성화됨</string>
+    <string name="su_revoke_title">제거하시겠습니까?</string>
+    <string name="su_revoke_msg">정말 %1$s의 권한을 제거하시겠습니까?</string>
+    <string name="toast">토스트</string>
+    <string name="none">없음</string>
+
+    <string name="superuser_toggle_notification">알림</string>
+    <string name="superuser_toggle_revoke">권한 제거</string>
+    <string name="superuser_policy_none">슈퍼유저 권한을 요청한 앱이 없습니다.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">로그가 없습니다. 슈퍼유저 권한을 필요로 하는 앱을 사용하십시오.</string>
+    <string name="log_data_magisk_none">Magisk 로그가 없습니다.</string>
+    <string name="menuSaveLog">로그 저장</string>
+    <string name="menuClearLog">로그 삭제</string>
+    <string name="logs_cleared">로그 삭제 완료.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Target UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">시스템 앱 표시</string>
+    <string name="show_os_app">OS 앱 표시</string>
+    <string name="hide_filter_hint">이름 검색</string>
+    <string name="hide_search">검색</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(정보 없음)</string>
+    <string name="reboot_userspace">조용히 다시 시작</string>
+    <string name="reboot_recovery">복구 모드로 다시 시작</string>
+    <string name="reboot_bootloader">부트로더로 다시 시작</string>
+    <string name="reboot_download">다운로드 모드로 다시 시작</string>
+    <string name="reboot_edl">EDL로 다시 시작</string>
+    <string name="module_version_author">%1$s by %2$s</string>
+    <string name="module_state_remove">제거</string>
+    <string name="module_state_restore">복구</string>
+    <string name="module_action_install_external">저장소에서 설치</string>
+    <string name="update_available">업데이트 가능</string>
+    <string name="suspend_text_riru">%1$s 가 활성화 되어있어 모듈이 로드되지 않았습니다.</string>
+    <string name="suspend_text_zygisk">%1$s 가 활성화되어 있지 않아 모듈이 로드되지 않았습니다.</string>
+    <string name="zygisk_module_unloaded">호환성 문제로 인해 Zygisk 모듈이 로드되지 않았습니다.</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">테마 선택</string>
+    <string name="settings_dark_mode_message">원하는 테마 모드를 선택하세요!</string>
+    <string name="settings_dark_mode_light">기본</string>
+    <string name="settings_dark_mode_system">자동</string>
+    <string name="settings_dark_mode_dark">다크 모드</string>
+    <string name="settings_download_path_title">다운로드 위치</string>
+    <string name="settings_download_path_message">파일이 %1$s에 저장됩니다</string>
+    <string name="language">언어</string>
+    <string name="system_default">(시스템 기본값)</string>
+    <string name="settings_check_update_title">업데이트 확인</string>
+    <string name="settings_check_update_summary">백그라운드에서 주기적으로 업데이트를 확인합니다.</string>
+    <string name="settings_update_channel_title">업데이트 채널</string>
+    <string name="settings_update_stable">안정</string>
+    <string name="settings_update_beta">베타</string>
+    <string name="settings_update_custom">사용자 지정</string>
+    <string name="settings_update_custom_msg">사용자 지정 URL 입력</string>
+    <string name="settings_zygisk_summary">zygote 데몬에서 Magisk 부분 실행</string>
+    <string name="settings_denylist_title">DenyList 적용</string>
+    <string name="settings_denylist_summary">DenyList에 있는 프로세스를 실행할때 Magisk의 모든 수정사항을 되돌리고 실행합니다.</string>
+    <string name="settings_denylist_config_title">DenyList 구성</string>
+    <string name="settings_denylist_config_summary">Denylist에 포함할 프로세스를 선택합니다.</string>
+    <string name="settings_hosts_title">Systemless hosts</string>
+    <string name="settings_hosts_summary">광고 차단 앱에서 사용하는 systemless hosts를 지원합니다.</string>
+    <string name="settings_hosts_toast">Systemless hosts 모듈 추가됨</string>
+    <string name="superuser_notification">슈퍼유저 알림</string>
+
+
+    <string name="settings_customization">커스터마이즈</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">일부 국가에 존재하는 DNS 포이즈닝을 해결합니다.</string>
+
+    <string name="multiuser_mode">다중 사용자 모드</string>
+    <string name="settings_owner_only">주인 사용자만</string>
+    <string name="settings_owner_manage">주인 사용자에 의해 관리됨</string>
+    <string name="settings_user_independent">사용자별 분리</string>
+    <string name="owner_only_summary">주인 사용자만 루트 액세스를 갖습니다.</string>
+    <string name="owner_manage_summary">주인 사용자가 다른 사용자들의 루트 액세스를 관리하고 요청을 받을 수 있습니다.</string>
+    <string name="user_independent_summary">각각의 사용자가 권한을 관리합니다.</string>
+
+    <string name="mount_namespace_mode">네임스페이스 마운트 모드</string>
+    <string name="settings_ns_global">전역 네임스페이스</string>
+    <string name="settings_ns_requester">네임스페이스 상속</string>
+    <string name="settings_ns_isolate">격리된 네임스페이스</string>
+    <string name="global_summary">모든 루트 세션이 전역 마운트 네임스페이스를 사용합니다.</string>
+    <string name="requester_summary">루트 세션은 요청자의 네임스페이스를 상속합니다.</string>
+    <string name="isolate_summary">각각의 루트 세션은 자신만의 독립된 네임스페이스를 사용합니다.</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk 업데이트</string>
+    <string name="progress_channel">진행 상황</string>
+    <string name="updated_channel">업데이트 완료</string>
+    <string name="download_complete">다운로드 완료</string>
+    <string name="download_file_error">파일 다운로드 실패</string>
+    <string name="magisk_update_title">새 버전의 Magisk를 사용할 수 있습니다!</string>
+    <string name="updated_title">Magisk가 업데이트 되었습니다!</string>
+    <string name="updated_text">터치하여 앱 열기</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">예</string>
+    <string name="no">아니오</string>
+    <string name="repo_install_title">%1$s %2$s(%3$d) 설치</string>
+    <string name="download">다운로드</string>
+    <string name="reboot">다시 시작</string>
+    <string name="release_notes">수정사항</string>
+    <string name="flashing">설치 중…</string>
+    <string name="done">완료!</string>
+    <string name="failure">실패!</string>
+    <string name="open_link_failed_toast">링크를 열 수 있는 앱이 없습니다.</string>
+    <string name="complete_uninstall">완전히 제거</string>
+    <string name="restore_img">이미지 복구</string>
+    <string name="restore_img_msg">복구하는 중…</string>
+    <string name="restore_done">복구 완료!</string>
+    <string name="restore_fail">백업이 존재하지 않습니다!</string>
+    <string name="setup_fail">설치 실패</string>
+    <string name="env_fix_title">추가 설정 필요</string>
+    <string name="env_fix_msg">Magisk가 제대로 작동하려면 추가 설정이 필요합니다. 다시 시작 하시겠습니까?</string>
+    <string name="setup_msg">환경 설정 진행 중…</string>
+    <string name="unsupport_magisk_title">지원되지 않는 Magisk 버전</string>
+    <string name="unsupport_magisk_msg">이 버전의 앱은 %1$s 미만의 Magisk 버전을 지원하지 않습니다.\n\n해당앱은 Magisk가 설치되지 않은것처럼 동작할것입니다. 가능한 빨리 Magisk 를 업데이트 하세요.</string>
+    <string name="unsupport_general_title">비정상적인 상태</string>
+    <string name="unsupport_system_app_msg">해당 앱을 시스템 앱으로 실행하는 것은 지원되지 않습니다. 앱을 일반 사용자 앱으로 실행해 주세요.</string>
+    <string name="unsupport_other_su_msg">Magisk으로 부터 설치되지 않은 \"su\" 바이너리가 감지되었습니다. 다른 루팅 방법을 제거하거나, Magisk 를 다시 설치해주세요.</string>
+    <string name="unsupport_external_storage_msg">Magisk 가 외부 저장소에 설치되어 있습니다. Magisk 를 내부 저장소에 설치 해주세요.</string>
+    <string name="external_rw_permission_denied">해당 기능을 사용하려면 저장소 권한을 허용해 주십시오.</string>
+    <string name="install_unknown_denied">이 기능을 활성화 하려면 "출처를 알 수 없는 앱 설치"를 허용해주세요.</string>
+    <string name="app_not_found">해당 작업을 처리할 어플리케이션이 없습니다.</string>
+    <string name="reboot_apply_change">변경 사항을 적용하려면 재부팅하세요.</string>
+    <string name="review_android_backup">백업 및 전송</string>
+    <string name="review_android_backup_summary">Android에서 백업 일정과 전송을 관리합니다. 사용 중지해도 휴대전화의 표시 설정은 유지됩니다. 이전 백업은 클라우드에 남아 있을 수 있습니다.</string>
+
+    <string name="not_installed">설치되지 않음</string>
+    <string name="reinstall">다시 설치</string>
+    <string name="home_follow_title">우리를 따르라</string>
+    <string name="patch_image">펌웨어 또는 디스크 이미지를 수정</string>
+    <string name="patch_image_msg">지원된 파일 형식 및 결과\n• <b>부팅 또는 복구 이미지 (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · 시스템 업데이트 또는 공장 패키지 (.zip, payload.bin)</b> — 이미지는 추출되고 수정됩니다. 출력 형식 → .img\n• <b>Odin · 펌웨어 (.tar)</b> — 아카이브 내부의 이미지는 수정되었습니다. 출력 형식 → .tar\n• <b>Googlebook · 복구 이미지 (.bin, .zip)</b> — 이 결과물은 파일로 저장되거나 USB 드라이브에 기록됩니다 (.bin / USB)</string>
+    <string name="select_from_storage">저장소에서 선택</string>
+    <string name="download_dialog_title">이미지 URL를 입력</string>
+    <string name="download_dialog_msg">OTA · 전체 시스템 업데이트 또는 공장 이미지</string>
+    <string name="download_googlebook_recovery_image">Googlebook · 최신 복구 이미지를 다운로드</string>
+    <string name="download_pixel_factory_image">Pixel · 최신 공장 이미지를 다운로드</string>
+    <string name="output_destination">결과를 저장할 곳은</string>
+    <string name="save_to_file">파일로 저장</string>
+    <string name="no_usb_drive_found">USB 드라이브는 발견되지 않았습니다. USB 드라이브 연결하세요.</string>
+    <string name="usb_overwrite_warning">선택한 USB 드라이브의 모든 데이터가 영구적으로 삭제됩니다.</string>
+    <string name="restrict">접근을 제한</string>
+    <string name="superuser_grant">초고 사용자 접근을 지원</string>
+    <string name="su_legacy_cmd">경고, 지원되지 않은 지휘 선!</string>
+    <string name="notification">알림</string>
+    <string name="back">뒤로</string>
+    <string name="log_save_failed">로그 저장 실패</string>
+    <string name="target_pid">PID · 목표 프로세스 ID %s</string>
+    <string name="selinux_context">SELinux · 보안 맥락 %s</string>
+    <string name="supp_group">추가 그룹 · %s</string>
+    <string name="granted">허용됨</string>
+    <string name="denied">거부됨</string>
+    <string name="sort_by_name">이름에 따라 분류</string>
+    <string name="sort_by_package_name">패키지 이름에 따라 분류</string>
+    <string name="sort_by_install_time">설치 시간별 분류</string>
+    <string name="sort_by_update_time">업데이트 시간별 분류</string>
+    <string name="sort_reverse">순서를 되돌려</string>
+    <string name="menu_sort">정렬</string>
+    <string name="reboot_safe_mode">안전 모드</string>
+    <string name="module_action">행동</string>
+    <string name="module_empty">모듈이 설치되지 않습니다</string>
+    <string name="confirm_install">%1$s — 이 모듈을 설치하고 싶으세요?</string>
+    <string name="confirm_install_title">설치 확인</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">사용자 인증</string>
+    <string name="settings_su_auth_summary">슈퍼 사용자 접속이 요청될 때 신원을 확인하세요.</string>
+    <string name="settings_su_auth_insecure">장치에 인증 방법이 구성되어 있지 않습니다</string>
+    <string name="settings_su_restrict_title">슈퍼 사용자 권한 제한</string>
+    <string name="settings_su_restrict_summary">새로운 슈퍼 사용자 응용 프로그램을 기본으로 제한합니다. 대부분의 애플리케이션이 작동하지 않을 겁니다. 그 결과를 이해하면만 활성화하세요.</string>
+    <string name="settings_color_mode">색상 모드</string>
+    <string name="color_mode_system">시스템</string>
+    <string name="color_mode_light">밝게</string>
+    <string name="color_mode_dark">어둡게</string>
+    <string name="color_mode_monet_system">Monet (시스템)</string>
+    <string name="color_mode_monet_light">Monet (밝게)</string>
+    <string name="color_mode_monet_dark">Monet (어둡게)</string>
+    <string name="settings_random_name_title">무작위 파일 이름을 사용</string>
+    <string name="settings_random_name_description">수정된 이미지 및 아카이브에 무작위 파일 이름을 사용하십시오.</string>
+    <string name="su_notification_channel">초청자 통지</string>
+    <string name="su_notification_granted_title">Superuser · 허용됨</string>
+    <string name="su_notification_denied_title">Superuser · 거부됨</string>
+    <string name="enabled">사용</string>
+    <string name="disabled">사용 안 함</string>
+    <string name="close">닫기</string>
+    <string name="done_action">완료된 행동 · %1$s</string>
+    <string name="env_full_fix_msg">Magisk를 응용 프로그램에서 다시 설치하여 제대로 작동하는지 확인합니다. 복구 모드는 장치 정보를 제대로 읽을 수 없습니다.</string>
+    <string name="post_notifications_denied">이 기능을 활성화하기 위한 승인 통지</string>
+    <string name="running_exit_title">진행 중인 운영</string>
+    <string name="running_exit_msg">지금 진행 중인 작전이 끝나지 않을 수도 있습니다.</string>
+    <string name="review_clear">필터로 숨긴 항목을 포함해 %1$s 로그를 모두 지울까요?</string>
+    <string name="review_raw">전체 로그에는 개인 식별 정보, 경로, 환경 변수 및 비공개 메시지가 포함될 수 있습니다. 공유하기 전에 확인하세요.</string>
+    <string name="review_summary">불러온 전체 로그의 요약에는 Android API 수준과 항목 수만 포함됩니다.</string>
+    <string name="review_private">요약을 사용</string>
+    <string name="review_full">전체 로그를 표시</string>
+    <string name="review_search">로그를 검색해봐</string>
+    <string name="review_all">모두 표시</string>
+    <string name="review_warnings">경고 및 오류</string>
+    <string name="review_title">디스플레이 및 진단</string>
+    <string name="review_black">어두운 모드에서 검은 배경을 사용</string>
+    <string name="review_contrast">높은 대조적인 배경</string>
+    <string name="review_motion">탭 애니메이션을 줄이십시오</string>
+    <string name="review_compact">홈 화면에 상태 카드를 숨기기</string>
+    <string name="review_size">텍스트 크기와 터치 영역</string>
+    <string name="review_scope">위의 표시 설정 다섯 가지만 저장됩니다. 권한과 계정 정보는 포함되지 않습니다.</string>
+    <string name="review_backup">디스플레이 설정 저장</string>
+    <string name="review_restore">디스플레이 설정을 복원</string>
+    <string name="review_history">마지막 5가지 변경 사항</string>
+    <string name="review_empty">출입자 없음</string>
+    <string name="review_hash">파일 SHA-256 확인</string>
+    <string name="review_expected">예상 SHA-256</string>
+    <string name="review_match">체크섬이 일치합니다</string>
+    <string name="review_mismatch">체크섬이 다릅니다</string>
+    <string name="review_monitor">지역 진단</string>
+    <string name="review_help">도움말</string>
+    <string name="review_help_text">SHA-256을 배포처의 신뢰할 수 있는 값과 비교하세요. 일치해도 파일의 안전이 보장되지는 않습니다. Java 힙 메모리만 측정합니다. 문제를 신고하려면 로그를 열고 요약을 저장하세요.</string>
+    <string name="review_cleanup">이전 버전 출시 노트 삭제</string>
+    <string name="review_cleanup_hint">캐시에서 30일이 지난 출시 노트를 삭제할까요? 이 작업은 취소할 수 없습니다.</string>
+    <string name="review_failed">조작 실패, 권한과 파일 형식을 확인해</string>
+    <string name="review_saved">저장된 디스플레이 설정</string>
+    <string name="review_finished">청소 완료</string>
+    <string name="review_api">출력역사에는 안드로이드 11 또는 후기가 필요합니다. (Android 11+)</string>
+    <string name="review_crash">앱 비정상 종료</string>
+    <string name="review_space">내부 저장 공간 잔여량 · %1$d MiB</string>
+    <string name="review_low">남은 공간이 500 MiB 미만입니다.</string>
+    <string name="review_heap">Java 힙 사용량 · %1$d MiB</string>
+    <string name="review_exits">최근 10회 앱 종료 중 발생한 비정상 종료 및 응답 없음</string>
+    <string name="start_slow">시작은 평소보다 오래 걸립니다. 당신은 기다려야 합니다. 또는 앱을 닫을 수 있습니다.</string>
+    <string name="start_failed">응용 프로그램이 시작되지 않았습니다. 다시 시도하거나 닫습니다.</string>
+    <string name="start_retry">다시 시도</string>
+    <string name="log_operation_failed">기록물을 읽을 수 없었고, 정리할 수 없었어요.</string>
+</resources>

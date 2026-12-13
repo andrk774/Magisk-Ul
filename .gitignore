@@ -1,0 +1,37 @@
+# Artifacts
+out
+*.zip
+*.jks
+*.apk
+*.log
+
+# Local configs
+/config.prop
+/notes.md
+
+# Android Studio
+*.iml
+.idea
+.cursor
+
+# Ignore all skills by default, as random skills may be installed
+/.agents/skills/*
+
+# Keep Magisk custom skills in repository
+!/.agents/skills/magisk-*/
+
+# Publish only the reviewed APK and the upstream test fixtures.
+!/download/Magisk-Ul.apk
+
+# Private signing material and local overrides
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pk8
+*.vbprivk
+!/tools/keys/verity.pk8
+!/tools/keys/kernel_data_key.vbprivk
+.env
+.env.*
+local.properties

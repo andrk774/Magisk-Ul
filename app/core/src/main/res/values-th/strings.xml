@@ -1,0 +1,304 @@
+<resources>
+
+    <!--Welcome Activity-->
+    <string name="modules">โมดูล</string>
+    <string name="superuser">Superuser</string>
+    <string name="logs">บันทึก</string>
+    <string name="settings">ตั้งค่า</string>
+    <string name="install">ติดตั้ง</string>
+
+    <!--Status Fragment-->
+    <string name="invalid_update_channel">ช่องทางการอัปเดตไม่ถูกต้อง</string>
+    <string name="keep_force_encryption">เก็บค่าบังคับการเข้ารหัส</string>
+    <string name="keep_dm_verity">เก็บค่า AVB 2.0/dm-verity</string>
+    <string name="uninstall_magisk_title">ถอนการติดตั้ง Magisk</string>
+    <string name="uninstall_magisk_msg">โมดูลทั้งหมดจะถูกปิดการใช้งาน/ถูกลบ, สิทธิการเข้าถึง Root จะถูกลบ และข้อมูลของคุณอาจถูกเข้ารหัส</string>
+    <string name="update">อัปเดต</string>
+
+    <!--Module Fragment-->
+    <string name="no_info_provided">(ไม่มีข้อมูล)</string>
+    <string name="reboot_recovery">รีบู๊ตไปโหมดกู้คืน</string>
+    <string name="reboot_bootloader">รีบู๊ตไป Bootloader</string>
+    <string name="reboot_download">รีบู๊ตไป Download</string>
+
+    <!--Repo Fragment-->
+    <string name="update_available">มีการอัปเดต</string>
+    <string name="home_installed_version">ติดตั้งแล้ว</string>
+
+    <!--Log Fragment-->
+    <string name="menuSaveLog">เก็บบันทึก</string>
+    <string name="menuClearLog">ล้างบันทึก</string>
+    <string name="logs_cleared">บันทึกถูกล้างแล้ว</string>
+
+    <!--About Activity-->
+    <string name="app_changelog">สิ่งที่เพิ่มใหม่</string>
+
+    <!-- System Components, Notifications -->
+    <string name="update_channel">การอัปเดต Magisk</string>
+    <string name="progress_channel">สถานะ</string>
+    <string name="download_complete">ดาวน์โหลดสำเร็จ</string>
+    <string name="download_file_error">เกิดข้อผิดพลาดในการดาวน์โหลดไฟล์</string>
+    <string name="magisk_update_title">มีการอัปเดต Magisk!</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="repo_install_title">ติดตั้ง %1$s %2$s(%3$d)</string>
+    <string name="download">ดาวน์โหลด</string>
+    <string name="reboot">รีบู๊ต</string>
+    <string name="release_notes">ข้อมูลเพิ่มเติม</string>
+    <string name="manager_download_install">แตะเพื่อดาวน์โหลดและติดตั้ง</string>
+    <string name="flashing">กำลังแฟลช</string>
+    <string name="open_link_failed_toast">ไม่พบแอปพลิเคชันสำหรับเปิดลิ้งค์</string>
+    <string name="direct_install">การติดตั้งโดยตรง (แนะนำ)</string>
+    <string name="install_inactive_slot">ติดตั้งไปยัง Slot ที่ไม่ใช้งาน (หลังจาก OTA)</string>
+    <string name="install_inactive_slot_msg">อุปกรณ์ของคุณจะถูกบังคับให้บู๊ตไป Slot ที่ไม่ใช่งานหลังจากรีบูต!\nใช้ตัวเลือกนี้หลังจาก OTA เสร็จเท่านั้น\nดำเนินการต่อ?</string>
+    <string name="complete_uninstall">ถอนการติดตั้งแบบสมบูรณ์</string>
+    <string name="restore_img">กู้คืน Images</string>
+    <string name="restore_img_msg">กำลังกู้คืน…</string>
+    <string name="restore_done">การกู้คืนสำเร็จ!</string>
+    <string name="restore_fail">ไม่มีไฟล์แบ็คอัพ!</string>
+    <string name="setup_fail">การตั้งค่าล้มเหลว</string>
+    <string name="env_fix_title">ต้องมีการตั้งค่าเพิ่มเติม</string>
+    <string name="setup_title">การตั้งค่าเพิ่มเติม</string>
+    <string name="setup_msg">กำลังรันการตั้งค่า…</string>
+
+    <!--Settings Activity -->
+    <string name="language">ภาษา</string>
+    <string name="system_default">(มาตรฐานระบบ)</string>
+    <string name="settings_check_update_title">ตรวจสอบการอัปเดต</string>
+    <string name="settings_check_update_summary">ตรวจสอบการอัปเดตเป็นระยะในพื้นหลัง</string>
+    <string name="settings_update_channel_title">ช่องทางการอัปเดต</string>
+    <string name="settings_update_stable">เสถียร</string>
+    <string name="settings_update_beta">เบต้า</string>
+    <string name="settings_update_custom">กำหนดเอง</string>
+    <string name="settings_update_custom_msg">ใส่ URL</string>
+    <string name="settings_hosts_title">Systemless hosts</string>
+    <string name="settings_hosts_summary">การรองรับ Systemless hosts เพื่อแอพ Adblock ต่างๆ</string>
+    <string name="settings_hosts_toast">ทำการเพิ่มโมดูล systemless hosts แล้ว</string>
+
+
+    <string name="superuser_notification">การแจ้งเตือน Superuser</string>
+
+    <string name="multiuser_mode">โหมดผู้ใช้หลายคน</string>
+    <string name="settings_owner_only">เจ้าของอุปกรณ์เท่านั้น</string>
+    <string name="settings_owner_manage">จัดการโดยเจ้าของอุปกรณ์</string>
+    <string name="settings_user_independent">ตามผู้ใช้</string>
+    <string name="owner_only_summary">เฉพาะเจ้าของที่มีสิทธิ์การเข้าถึง root</string>
+    <string name="owner_manage_summary">เจ้าของสามารถจัดการสิทธิ์การเข้าถึง root</string>
+    <string name="user_independent_summary">ผู้ใช้แต่ละคนสามารถจัดการกฏของตนเอง</string>
+
+    <string name="mount_namespace_mode">Mount Namespace Mode</string>
+    <string name="settings_ns_global">Global Namespace</string>
+    <string name="settings_ns_requester">Inherit Namespace</string>
+    <string name="settings_ns_isolate">Isolated Namespace</string>
+    <string name="global_summary">All root sessions use the global mount namespace.</string>
+    <string name="requester_summary">Root sessions will inherit their requester\'s namespace.</string>
+    <string name="isolate_summary">Each root session will have its own isolated namespace.</string>
+
+    <!--Superuser-->
+
+    <string name="deny">ปฏิเสธ</string>
+
+    <string name="grant">อนุญาต</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s ถูกอนุญาตสิทธิ์ Superuser</string>
+    <string name="su_deny_toast">%1$s ถูกปฏิเสธสิทธิ์ Superuser</string>
+    <string name="su_snack_grant">สิทธิ์ Superuser ของ %1$s ถูกอนุญาต</string>
+    <string name="su_snack_deny">สิทธิ์ Superuser ของ %1$s ถูกปฏิเสธ</string>
+    <string name="su_snack_notif_on">การแจ้งเตือนของ %1$s ถูกเปิด</string>
+    <string name="su_snack_notif_off">การแจ้งเตือนของ %1$s ถูกปิด</string>
+    <string name="su_snack_log_on">การบันทึก %1$s ถูกเปิด</string>
+    <string name="su_snack_log_off">การบันทึก %1$s ถูกปิด</string>
+    <string name="su_revoke_title">ลบสิทธิ์?</string>
+    <string name="su_revoke_msg">ยืนยันการลบสิทธิ์ของ %1$s?</string>
+    <string name="toast">การเตือน</string>
+    <string name="none">ไม่มี</string>
+
+    <!--Superuser logs-->
+    <string name="target_uid">UID เป้าหมาย: %1$d</string>
+
+    <string name="review_android_backup">สำรองและโอนข้อมูล</string>
+    <string name="review_android_backup_summary">Android กำหนดเวลาสำรองและจัดการการโอนข้อมูล เมื่อปิด ตัวเลือกการแสดงผลจะยังอยู่ในโทรศัพท์ สำเนาเก่าอาจยังอยู่ในระบบคลาวด์</string>
+
+    <string name="section_home">หน้าหลัก</string>
+    <string name="section_theme">ธีม</string>
+    <string name="denylist">DenyList</string>
+    <string name="no_connection">ไม่มีการเชื่อมต่อ</string>
+    <string name="loading">กำลังโหลด…</string>
+    <string name="not_available">ไม่สามารถใช้ได้</string>
+    <string name="not_installed">ยังไม่ได้ติดตั้ง</string>
+    <string name="hide">ซ่อน</string>
+    <string name="home_package">แพ็กเกจ</string>
+    <string name="home_app_title">แอป</string>
+    <string name="reinstall">ติดตั้งใหม่</string>
+    <string name="home_notice_content">ดาวน์โหลด Magisk จากหน้า GitHub อย่างเป็นทางการเท่านั้น ไฟล์จากแหล่งที่ไม่รู้จักอาจเป็นอันตราย!</string>
+    <string name="home_support_title">สนับสนุนเรา</string>
+    <string name="home_follow_title">ติดตามเรา</string>
+    <string name="home_item_source">แหล่ง</string>
+    <string name="home_support_content">แมจิสก เป็น และ จะ เป็น อย่าง ไร ก็ ตาม คุณ สามารถ แสดง ให้ เห็น ว่า คุณ สนใจ กับ เรา ได้ โดย การ ส่ง หมุน</string>
+    <string name="home_latest_version">ล่าสุด</string>
+    <string name="recovery_mode">รูปแบบการฟื้นฟู</string>
+    <string name="install_options_title">ตัวเลือก</string>
+    <string name="install_method_title">วิธีการ</string>
+    <string name="install_next">ถัดไป</string>
+    <string name="install_start">เริ่มติดตั้ง</string>
+    <string name="patch_image">ปรับปรุง firmware หรือภาพดิสค์</string>
+    <string name="patch_image_msg">รูปแบบไฟล์และผลการสนับสนุน\n• <b>รูป Boot หรือ Recovery (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · ปรับปรุงระบบหรือกระบวนการโรงงาน (.zip, payload.bin)</b> — รูปถูกขุดออกและปรับปรุง → .img\n• <b>Odin · แฟร์มวาร์ (.tar)</b> — รูปภาพในอาร์คไฮเวอร์ถูกปรับเปลี่ยนรูปแบบออก → .tar\n• <b>Googlebook · รูปภาพการฟื้นฟู (.bin, .zip)</b> — ผลงานถูกบันทึกเป็นไฟล์ หรือเขียนไว้ในจอด USB (.bin / USB)</string>
+    <string name="select_from_storage">เลือกจากเก็บ</string>
+    <string name="download_dialog_title">กรอก URL ภาพ</string>
+    <string name="download_dialog_msg">OTA · การปรับปรุงระบบเต็ม หรือภาพโรงงาน</string>
+    <string name="download_googlebook_recovery_image">Googlebook · ดาวน์โหลดภาพการฟื้นตัวล่าสุด</string>
+    <string name="download_pixel_factory_image">Pixel · ดาวน์โหลดภาพโรงงานล่าสุด</string>
+    <string name="output_destination">ที่ไหนจะเก็บผล</string>
+    <string name="save_to_file">เก็บไว้ในไฟล์</string>
+    <string name="no_usb_drive_found">ไม่มีจอด USB ติดจอด USB</string>
+    <string name="usb_overwrite_warning">ข้อมูลทั้งหมดในไดรฟ์ USB ที่เลือกจะถูกลบอย่างถาวร</string>
+    <string name="reboot_delay_toast">กำลังรีสตาร์ทใน 5 วินาที…</string>
+    <string name="flash_screen_title">การติดตั้ง</string>
+    <string name="restrict">จํากัดการเข้า</string>
+    <string name="superuser_grant">ให้การเข้าถึงผู้ใช้งานสูง</string>
+    <string name="su_legacy_cmd">ระวัง เส้นบัญชาการที่ไม่ได้สนับสนุน</string>
+    <string name="notification">การแจ้งเตือน</string>
+    <string name="back">ย้อนกลับ</string>
+    <string name="superuser_toggle_notification">ประกาศ</string>
+    <string name="superuser_toggle_revoke">ยกเลิก</string>
+    <string name="superuser_policy_none">ยังไม่มีแอปที่ขออนุญาตจาก Superuser</string>
+    <string name="log_data_none">ยังไม่มีรายงานในบันทึก</string>
+    <string name="log_data_magisk_none">หนังสือสมัครว่างเปล่า</string>
+    <string name="log_save_failed">ไม่สามารถเก็บบันทึกได้</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_pid">PID · ID กระบวนการเป้าหมาย %s</string>
+    <string name="selinux_context">SELinux · สถานการณ์ความปลอดภัย %s</string>
+    <string name="supp_group">กลุ่มเพิ่มเติม · %s</string>
+    <string name="granted">อนุญาต</string>
+    <string name="denied">ปฏิเสธ</string>
+    <string name="show_system_app">แสดงแอปพลิเคชันระบบ</string>
+    <string name="show_os_app">แสดงแอปพลิเคชันหลัก</string>
+    <string name="hide_filter_hint">การกรองตามชื่อ</string>
+    <string name="sort_by_name">เรียงตามชื่อ</string>
+    <string name="sort_by_package_name">เรียงตามชื่อของแพ็คเกจ</string>
+    <string name="sort_by_install_time">การจัดลําดับตามเวลาติดตั้ง</string>
+    <string name="sort_by_update_time">การจัดเรียงตามเวลาการปรับปรุง</string>
+    <string name="sort_reverse">ยกเลิกการสั่ง</string>
+    <string name="menu_sort">จัดเรียง</string>
+    <string name="hide_search">ค้นหา</string>
+    <string name="reboot_userspace">ก่อระบบใหม่</string>
+    <string name="reboot_edl">Restart ในโหมดการดาวน์โหลดฉุกเฉิน</string>
+    <string name="reboot_safe_mode">รูปแบบปลอดภัย</string>
+    <string name="module_version_author">%1$s · %2$s</string>
+    <string name="module_state_remove">นำออก</string>
+    <string name="module_action">การกระทํา</string>
+    <string name="module_state_restore">คืนค่า</string>
+    <string name="module_action_install_external">การติดตั้งจากห้องเก็บของ</string>
+    <string name="suspend_text_riru">โมดูลหยุด เพราะมีคุณสมบัติต่อไปนี้ · %1$s</string>
+    <string name="suspend_text_zygisk">โมดูลหยุด เพราะคุณสมบัติต่อไปนี้ไม่ทํางาน · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · โมดูลไม่สามารถชาร์จได้ เพราะมันไม่เข้ากัน</string>
+    <string name="module_empty">ไม่มีโมดูลติดตั้ง</string>
+    <string name="confirm_install">%1$s — คุณต้องการติดตั้งโมดูลนี้หรือไม่</string>
+    <string name="confirm_install_title">ยืนยันการติดตั้ง</string>
+    <string name="settings_dark_mode_title">โหมด Theme</string>
+    <string name="settings_dark_mode_message">เลือกแบบที่เหมาะกับสไตล์ของคุณ</string>
+    <string name="settings_dark_mode_light">สว่างเสมอ</string>
+    <string name="settings_dark_mode_system">ใช้การตั้งค่าระบบ</string>
+    <string name="settings_dark_mode_dark">มืดเสมอ</string>
+    <string name="settings_download_path_title">เส้นทางดาวน์โหลด</string>
+    <string name="settings_download_path_message">ไฟล์จะถูกบันทึกที่นี่ · %1$s</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">ลงส่วนของการใช้งานในกระบวนการระบบ (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">กําหนดการจัดรายการการยกเลิก (DenyList)</string>
+    <string name="settings_denylist_summary">การเปลี่ยนแปลงทั้งหมดที่ผ่านการสมัครจะถูกยกเลิกสําหรับกระบวนการที่ระบุไว้</string>
+    <string name="settings_denylist_config_title">ปรับรายการการยกเลิก (DenyList)</string>
+    <string name="settings_denylist_config_summary">เลือกกระบวนการที่จะเพิ่มในรายการการยกเลิก</string>
+    <string name="settings_su_auth_title">การรับรองผู้ใช้</string>
+    <string name="settings_su_auth_summary">ยืนยันตัวตนของคุณเมื่อขอการเข้าถึงผู้ใช้งาน</string>
+    <string name="settings_su_auth_insecure">ไม่มีวิธีการรับรองความเป็นจริงที่ตั้งบนเครื่อง</string>
+    <string name="settings_su_restrict_title">จํากัดสิทธิของผู้ใช้งานสูง</string>
+    <string name="settings_su_restrict_summary">ปกติการจํากัดการใช้งานของผู้ใช้งานใหม่โดยปรับปรุง ระวังว่าส่วนใหญ่ของแอพจะหยุดทํางาน</string>
+    <string name="settings_customization">การปรับแต่ง</string>
+    <string name="settings_color_mode">รูปแบบสี</string>
+    <string name="color_mode_system">ระบบ</string>
+    <string name="color_mode_light">สว่าง</string>
+    <string name="color_mode_dark">มืด</string>
+    <string name="color_mode_monet_system">Monet (ระบบ)</string>
+    <string name="color_mode_monet_light">Monet (สว่าง)</string>
+    <string name="color_mode_monet_dark">Monet (มืด)</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">การ ทํา ที่ ดี นเอส เป็น สารพิษ ใน ประเทศ บาง ประเทศ</string>
+    <string name="settings_random_name_title">ใช้ชื่อไฟล์สุ่ม</string>
+    <string name="settings_random_name_description">ใช้ชื่อไฟล์สุ่มสําหรับภาพและอาร์คไพ่ที่ปรับเปลี่ยน</string>
+    <string name="updated_channel">อัพเดทเสร็จ</string>
+    <string name="su_notification_channel">การแจ้งความผู้ใช้งาน</string>
+    <string name="updated_title">Magisk · การรับปรุงการขอ</string>
+    <string name="updated_text">กดเพื่อเปิดแอพ</string>
+    <string name="su_notification_granted_title">Superuser · อนุญาต</string>
+    <string name="su_notification_denied_title">Superuser · ปฏิเสธ</string>
+    <string name="yes">ใช่</string>
+    <string name="no">ไม่</string>
+    <string name="enabled">เปิดใช้งาน</string>
+    <string name="disabled">ปิดใช้งาน</string>
+    <string name="close">ปิด</string>
+    <string name="done">เสร็จแล้ว!</string>
+    <string name="done_action">การดําเนินการเสร็จสิ้น · %1$s</string>
+    <string name="failure">ล้มเหลว!</string>
+    <string name="env_fix_msg">ต้องตั้งค่าเพิ่มเติม คุณต้องการที่จะต่อและเริ่มต้นใหม่อุปกรณ์หรือไม่</string>
+    <string name="env_full_fix_msg">โรงงาน Magisk จากแอพพลิเคชันให้แน่ใจว่ามันทํางานได้ถูกต้อง รูปการฟื้นฟูไม่สามารถอ่านข้อมูลอุปกรณ์ถูกต้องได้</string>
+    <string name="unsupport_magisk_title">เวอร์ชั่น Magisk ไม่สนับสนุน</string>
+    <string name="unsupport_magisk_msg">Magisk · ขั้นต่ําการรับรอง %1$s\n\nการใช้งานจะคิดว่า Magisk ไม่ติดตั้ง ขอให้อัพเดท Magisk อย่างเร็วที่สุด</string>
+    <string name="unsupport_general_title">สถานการณ์ผิดปกติ</string>
+    <string name="unsupport_system_app_msg">แอพนี้ไม่สามารถทํางานเป็นแอพระบบได้ครับ โครงการใหม่เป็นแอพผู้ใช้งาน</string>
+    <string name="unsupport_other_su_msg">ยกแอพลิเคชัน superuser อื่นๆ หรือติดตั้ง Magisk ใหม่</string>
+    <string name="unsupport_external_storage_msg">แม็กซิกติดตั้งในระบบเก็บภายนอก โปรดย้ายแอพไปยังระบบเก็บภายใน</string>
+    <string name="external_rw_permission_denied">ให้อนุญาตในการเก็บข้อมูลเพื่อเปิดฟังก์ชันนี้</string>
+    <string name="post_notifications_denied">การอนุญาตการแจ้งให้บริการเพื่อเปิดฟังก์ชันนี้</string>
+    <string name="install_unknown_denied">ให้มีการติดตั้งแอพลิเคชันที่ไม่รู้จัก เพื่อให้คุณสมบัตินี้สามารถใช้ได้</string>
+    <string name="app_not_found">ไม่มีแอพที่สามารถจัดการการกระทํานี้ได้</string>
+    <string name="reboot_apply_change">รีบู๊ตเพื่อนําการเปลี่ยนแปลงไปใช้</string>
+    <string name="running_exit_title">การดําเนินการ</string>
+    <string name="running_exit_msg">คุณต้องการออกไหมครับ การดําเนินการในปัจจุบันอาจจะไม่จบ</string>
+    <string name="review_clear">ล้างบันทึก %1$s ทั้งหมด รวมรายการที่ตัวกรองซ่อนไว้หรือไม่</string>
+    <string name="review_raw">บันทึกฉบับเต็มอาจมีข้อมูลระบุตัวตน เส้นทางไฟล์ ตัวแปรสภาพแวดล้อม และข้อความส่วนตัว โปรดตรวจสอบก่อนแชร์</string>
+    <string name="review_summary">สรุปบันทึกทั้งหมดที่โหลดมีเฉพาะระดับ API ของ Android และจำนวนรายการ</string>
+    <string name="review_private">ใช้สรุป</string>
+    <string name="review_full">แสดงบันทึกทั้งหมด</string>
+    <string name="review_search">ค้นหาบันทึก</string>
+    <string name="review_all">แสดงทั้งหมด</string>
+    <string name="review_warnings">การเตือนและความผิดพลาด</string>
+    <string name="review_title">การแสดงและการตรวจสอบ</string>
+    <string name="review_black">ใช้พื้นดําในโหมดมืด</string>
+    <string name="review_contrast">แผนที่แตกต่างสูง</string>
+    <string name="review_motion">ลดการออนิเมชั่นแท็บ</string>
+    <string name="review_compact">ลอบการ์ดสถานะบนจอหน้าแรก</string>
+    <string name="review_size">ขนาดข้อความและพื้นที่สัมผัส</string>
+    <string name="review_scope">บันทึกเฉพาะการตั้งค่าการแสดงผลห้ารายการข้างต้น ไม่รวมสิทธิ์และข้อมูลบัญชี</string>
+    <string name="review_backup">กําหนดการแสดงภาพบันทึก</string>
+    <string name="review_restore">ยืนยันการตั้งค่าการแสดง</string>
+    <string name="review_history">การเปลี่ยนแปลง 5 ครั้งล่าสุด</string>
+    <string name="review_empty">ไม่มีรายงาน</string>
+    <string name="review_hash">ตรวจสอบ SHA-256 ของไฟล์</string>
+    <string name="review_expected">ค่า SHA-256 ที่คาดไว้</string>
+    <string name="review_match">ผลรวมตรวจสอบตรงกัน</string>
+    <string name="review_mismatch">ผลรวมตรวจสอบไม่ตรงกัน</string>
+    <string name="review_monitor">การตรวจสอบโรคในพื้นที่</string>
+    <string name="review_help">ความช่วยเหลือ</string>
+    <string name="review_help_text">เทียบ SHA-256 กับค่าที่เชื่อถือได้จากผู้เผยแพร่ ค่าที่ตรงกันไม่รับประกันว่าไฟล์ปลอดภัย วัดเฉพาะหน่วยความจำฮีป Java หากต้องการรายงานปัญหา ให้เปิดบันทึกแล้วบันทึกสรุป</string>
+    <string name="review_cleanup">ล้างบันทึกประจำรุ่นเก่า</string>
+    <string name="review_cleanup_hint">ลบบันทึกประจำรุ่นที่เก่ากว่า 30 วันออกจากแคชหรือไม่ การดำเนินการนี้ย้อนกลับไม่ได้</string>
+    <string name="review_failed">การดําเนินการล้มเหลว ตรวจสอบอนุญาตและรูปแบบไฟล์</string>
+    <string name="review_saved">การตั้งค่าแสดงภาพที่บันทึก</string>
+    <string name="review_finished">การทําความสะอาดเสร็จ</string>
+    <string name="review_api">ประวัติการออกต้องใช้ Android 11 หรือหลัง</string>
+    <string name="review_crash">แอปขัดข้อง</string>
+    <string name="review_space">พื้นที่เก็บข้อมูลภายในที่เหลือ · %1$d MiB</string>
+    <string name="review_low">เหลือพื้นที่ไม่ถึง 500 MiB</string>
+    <string name="review_heap">หน่วยความจำฮีป Java ที่ใช้ · %1$d MiB</string>
+    <string name="review_exits">เหตุการณ์แอปขัดข้องและไม่ตอบสนองในการปิดแอปสิบครั้งล่าสุด</string>
+    <string name="start_slow">การเริ่มต้นใช้เวลามากกว่าปกติ คุณสามารถรอหรือปิดแอพได้</string>
+    <string name="start_failed">การสมัครไม่ได้เริ่ม ลองอีกครั้งหรือปิดมัน</string>
+    <string name="start_retry">ลองอีกครั้ง</string>
+    <string name="log_operation_failed">ไม่อ่านหรือทําความสะอาดในบันทึก</string>
+</resources>

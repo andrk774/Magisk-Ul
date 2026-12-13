@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">മൊഡ്യുൾസ്</string>
+    <string name="superuser">സൂപ്പർയുസർ</string>
+    <string name="logs">ലോഗ്സ്</string>
+    <string name="settings">സെറ്റിംഗ്സ്</string>
+    <string name="install">ഇൻസ്റ്റോൾ</string>
+    <string name="section_home">ഹോം</string>
+    <string name="section_theme">തീമുകൾ</string>
+    <string name="denylist">നിഷിദ്ധ പട്ടിക</string>
+
+    <!--Home-->
+    <string name="no_connection">കണക്ഷൻ ലഭ്യമല്ല</string>
+    <string name="app_changelog">മാറ്റങ്ങൾ</string>
+    <string name="loading">ലോഡിംഗ്…</string>
+    <string name="update">അപ്ഡേറ്റ്</string>
+    <string name="not_available">ലഭ്യമല്ല</string>
+    <string name="hide">മറയ്ക്കൂ</string>
+    <string name="home_package">പാക്കേജ്</string>
+    <string name="home_app_title">ആപ്പ്</string>
+
+    <string name="home_notice_content">ഔദ്യോഗിക ഗിറ്റ്ഹബ് പേജിൽ നിന്ന് മാത്രം മജിസ്‌ക് ഡൗൺലോഡ് ചെയ്യുക. അജ്ഞാത ഉറവിടങ്ങളിൽ നിന്നുള്ള ഫയലുകൾ ക്ഷുദ്രകരമാകാം!</string>
+    <string name="home_support_title">ഞങ്ങളെ തുണയ്‌ക്കുക</string>
+    <string name="home_follow_title">ഞങ്ങളെ ഫോളോ ചെയ്യുക</string>
+    <string name="home_item_source">സോഴ്സ്</string>
+    <string name="home_support_content">മജിസ്‌ക് എല്ലായ്പ്പോഴും സ്വതന്ത്രവും ഓപ്പൺ സോഴ്‌സും ആയിരിക്കും. എന്നിരുന്നാലും, ഒരു സംഭാവന നൽകിക്കൊണ്ട് നിങ്ങൾ പിന്തുണയ്ക്കുന്നുവെന്ന് ഞങ്ങളെ കാണിക്കാനാകും.</string>
+    <string name="home_installed_version">ഇൻസ്റ്റാൾ ചെയ്ത പതിപ്പ്</string>
+    <string name="home_latest_version">പുതിയ പതിപ്പ്</string>
+    <string name="invalid_update_channel">അപ്‌ഡേറ്റ് ചാനൽ അസാധുവാണ്</string>
+    <string name="uninstall_magisk_title">മജിസ്‌ക് അൺഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="uninstall_magisk_msg">എല്ലാ മൊഡ്യൂളുകളും പ്രവർത്തനരഹിതമാക്കും/നീക്കം ചെയ്യപ്പെടും!\nറൂട്ട് നീക്കം ചെയ്യപ്പെടും!\nമജിസ്‌ക് വഴി  അൺഎൻക്രിപ്റ്റ്  ചെയ്യപ്പെട്ട ഇന്റെര്ണല് സ്റ്റോറേജുകൾ വീണ്ടും എൻക്രിപ്റ്റ് ചെയ്യപ്പെടും!!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">ഫോഴ്‌സ് എൻക്രിപ്ഷൻ സംരക്ഷിക്കുക</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity സംരക്ഷിക്കുക</string>
+    <string name="recovery_mode">റിക്കവറി മോഡ്</string>
+    <string name="install_options_title">ഓപ്ഷനുകൾ</string>
+    <string name="install_method_title">രീതി</string>
+    <string name="install_next">അടുത്തത്</string>
+    <string name="install_start">നമുക്ക് തുടങ്ങാം</string>
+    <string name="manager_download_install">ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ ചെയ്യാൻ അമർത്തുക</string>
+    <string name="direct_install">നേരിട്ടുള്ള ഇൻസ്റ്റാളേഷൻ (ശുപാർശ ചെയ്യുന്നത്)</string>
+    <string name="install_inactive_slot">നിഷ്ക്രിയ സ്ലോട്ടിലേക്ക് ഇൻസ്‌റ്റാൾ ചെയ്യുക (OTA-ന് ശേഷം)</string>
+    <string name="install_inactive_slot_msg">റീബൂട്ടിന് ശേഷം നിങ്ങളുടെ ഉപകരണം നിലവിലെ നിഷ്‌ക്രിയ സ്ലോട്ടിലേക്ക് ബൂട്ട് ചെയ്യാൻ നിർബന്ധിതരാകും!\nOTA പൂർത്തിയാക്കിയതിന് ശേഷം മാത്രം ഈ ഓപ്ഷൻ ഉപയോഗിക്കുക.\nതുടരണോ?</string>
+    <string name="setup_title">അധിക സജ്ജീകരണം</string>
+    <string name="reboot_delay_toast">5 സെക്കൻഡിൽ റീബൂട്ട് ചെയ്യുന്നു…</string>
+    <string name="flash_screen_title">ഇൻസ്റ്റലേഷൻ</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">നിഷേധിക്കുക</string>
+
+    <string name="grant">അനുവദിക്കുക</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s-ന് സൂപ്പർയൂസർ അവകാശം ലഭിച്ചു</string>
+    <string name="su_deny_toast">%1$s-ന് സൂപ്പർയൂസർ അവകാശം നിഷേധിച്ചു </string>
+    <string name="su_snack_grant">%1$s-ന്റെ സൂപ്പർയൂസർ അവകാശം അനുവദിച്ചിരിക്കുന്നു </string>
+    <string name="su_snack_deny">%1$s-ന്റെ സൂപ്പർയൂസർ അവകാശം നിഷേധിക്കപ്പെട്ടിരിക്കുന്നു</string>
+    <string name="su_snack_notif_on">%1$s-ന്റെ അറിയിപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കി</string>
+    <string name="su_snack_notif_off">%1$s-ന്റെ അറിയിപ്പുകൾ പ്രവർത്തനരഹിതമാക്കി</string>
+    <string name="su_snack_log_on">%1$s-ന്റെ ലോഗിംഗ് പ്രവർത്തനക്ഷമമാക്കി</string>
+    <string name="su_snack_log_off">%1$s-ന്റെ ലോഗിംഗ് പ്രവർത്തനരഹിതമാക്കി</string>
+    <string name="su_revoke_title">പിൻവലിക്കണോ?</string>
+    <string name="su_revoke_msg">%1$s-ന്റെ സൂപ്പർയൂസർ അവകാശം അസാധുവാക്കാൻ സ്ഥിരീകരിക്കുക</string>
+    <string name="toast">ടോസ്റ്റ്</string>
+    <string name="none">ഒന്നുമില്</string>
+
+    <string name="superuser_toggle_notification">അറിയിപ്പുകൾ</string>
+    <string name="superuser_toggle_revoke">പിന്‍വലിക്കുക</string>
+    <string name="superuser_policy_none">ആപ്പുകളൊന്നും ഇതുവരെ സൂപ്പർയൂസർ അനുമതി ചോദിച്ചിട്ടില്ല.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">നിങ്ങൾക്ക് ലോഗുകൾ ഒന്നുമില്ലലോ, റൂട്ട് ആപ്പുകൾ കൂടുതൽ ഉപയോഗിക്കൂ</string>
+    <string name="log_data_magisk_none">മജിസ്‌ക് ലോഗുകൾ കാലിയാണ്, \nഎവിടെയോ എന്തോ ഒരു തകരാറു പോലെ</string>
+    <string name="menuSaveLog">ലോഗ് സേവ് ചെയ്യുക</string>
+    <string name="menuClearLog">ലോഗ് മായ്‌ക്കുക</string>
+    <string name="logs_cleared">ലോഗ് മായ്ച്ചു</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">ടാർഗെറ്റ് UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">സിസ്റ്റം ആപ്പുകൾ കാണിക്കുക</string>
+    <string name="show_os_app">OS ആപ്പുകൾ കാണിക്കുക</string>
+    <string name="hide_filter_hint">പേര് പ്രകാരം ഫിൽട്ടർ ചെയ്യുക</string>
+    <string name="hide_search">തിരയുക</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(വിവരങ്ങളൊന്നും നൽകിയിട്ടില്ല)</string>
+    <string name="reboot_userspace">സോഫ്റ്റ് റീബൂട്ട്</string>
+    <string name="reboot_recovery">റിക്കവറിയിലേക്ക് റീബൂട്ട് ചെയ്യുക</string>
+    <string name="reboot_bootloader">ബൂട്ട്ലോഡറിലേക്ക് റീബൂട്ട് ചെയ്യുക</string>
+    <string name="reboot_download">ഡൗൺലോഡ് മോഡിലേക്ക് റീബൂട്ട് ചെയ്യുക</string>
+    <string name="reboot_edl">EDL-ലേക്ക് റീബൂട്ട് ചെയ്യുക</string>
+    <string name="module_version_author">%1$s നിർമ്മിച്ചത് %2$s</string>
+    <string name="module_state_remove">നീക്കുക</string>
+    <string name="module_state_restore">പുനഃസ്ഥാപിക്കുക</string>
+    <string name="module_action_install_external">സ്റ്റോറേജിൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="update_available">അപ്ഡേറ്റ് ലഭ്യമാണ്</string>
+    <string name="suspend_text_riru">%1$s പ്രവർത്തനക്ഷമമാക്കിയതിനാൽ മൊഡ്യൂൾ താൽക്കാലികമായി നിർത്തി</string>
+    <string name="suspend_text_zygisk">%1$s പ്രവർത്തനക്ഷമമാക്കാത്തതിനാൽ മൊഡ്യൂൾ താൽക്കാലികമായി നിർത്തി</string>
+    <string name="zygisk_module_unloaded">പൊരുത്തക്കേട് കാരണം Zygisk മൊഡ്യൂൾ ലോഡ് ചെയ്തിട്ടില്ല</string>
+    <string name="module_empty">മൊഡ്യൂൾ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">തീം മോഡ്</string>
+    <string name="settings_dark_mode_message">നിങ്ങളുടെ ശൈലിക്ക് ഏറ്റവും അനുയോജ്യമായ മോഡ് തിരഞ്ഞെടുക്കുക!</string>
+    <string name="settings_dark_mode_light">എപ്പോഴും ലൈറ്റ്</string>
+    <string name="settings_dark_mode_system">സിസ്റ്റം തീം</string>
+    <string name="settings_dark_mode_dark">എപ്പോഴും ഡാർക്ക്</string>
+    <string name="settings_download_path_title">ഡൗൺലോഡ് സ്ഥലം</string>
+    <string name="settings_download_path_message">ഫയലുകൾ %1$s-ലേക്ക് സേവ് ചെയ്യപ്പെടും</string>
+    <string name="language">ഭാഷ</string>
+    <string name="system_default">(സിസ്റ്റം ക്രമാനുസാരം)</string>
+    <string name="settings_check_update_title">അപ്ഡേറ്റുകൾക്കായി നോക്കുക</string>
+    <string name="settings_check_update_summary">പശ്ചാത്തലത്തിൽ അപ്ഡേറ്റുകൾക്കായി ഇടയ്ക്കിടെ പരിശോധിക്കുക</string>
+    <string name="settings_update_channel_title">അപ്ഡേറ്റിനുള്ള ചാനൽ</string>
+    <string name="settings_update_stable">സ്റ്റേബിൾ</string>
+    <string name="settings_update_beta">ബീറ്റ</string>
+    <string name="settings_update_custom">കസ്റ്റം</string>
+    <string name="settings_update_custom_msg">കസ്റ്റം ചാനലിന്റെ URL ചേർക്കുക</string>
+    <string name="settings_zygisk_summary">സൈഗോട്ട് ഡെമണിൽ മജിസ്കിന്റെ ഭാഗങ്ങൾ പ്രവർത്തിപ്പിക്കുക</string>
+    <string name="settings_denylist_title">നിഷിദ്ധ പട്ടിക പ്രാബല്യത്തിലാകുക</string>
+    <string name="settings_denylist_summary">നിഷിദ്ധ പട്ടികയിലെ പ്രോസസ്സുകൾക്കായി എല്ലാ മജിസ്‌ക് പരിഷ്‌ക്കരണങ്ങളും പഴയപടിയാക്കും</string>
+    <string name="settings_denylist_config_title">നിഷിദ്ധ പട്ടിക കോൺഫിഗർ ചെയ്യുക</string>
+    <string name="settings_denylist_config_summary">നിഷിദ്ധ പട്ടികയിൽ ഉൾപ്പെടുത്തേണ്ട പ്രോസസ്സുകൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="settings_hosts_title">സിസ്റ്റംലെസ്സ് ഹോസ്റ്റ്</string>
+    <string name="settings_hosts_summary">പരസ്യം തടയുന്ന ആപ്പുകൾക്കായി സിസ്റ്റംലെസ്സ് ഹോസ്റ്റ്</string>
+    <string name="settings_hosts_toast">സിസ്റ്റംലെസ്സ് ഹോസ്റ്റ് മൊഡ്യൂൾ ചേർത്തു</string>
+    <string name="superuser_notification">സൂപ്പർയൂസർ അറിയിപ്പ്</string>
+
+
+    <string name="settings_customization">കസ്റ്റമയിസേഷൻ</string>
+    <string name="settings_doh_title">DNS ഓവർ HTTPS</string>
+    <string name="settings_doh_description">ചില രാജ്യങ്ങളിലെ DNS പോയ്സണിങിന് പരിഹാരം</string>
+
+    <string name="multiuser_mode">മൾട്ടിയൂസർ മോഡ്</string>
+    <string name="settings_owner_only">ഉപകരണ ഉടമ മാത്രം</string>
+    <string name="settings_owner_manage">ഉപകരണ ഉടമ നിയന്ത്രിക്കുന്നു</string>
+    <string name="settings_user_independent">ഉപയോക്താവിനെ ആശ്രയിക്കുന്നില്</string>
+    <string name="owner_only_summary">ഉടമയ്ക്ക് മാത്രമേ റൂട്ട് ആക്സസ് ഉള്ളൂ</string>
+    <string name="owner_manage_summary">റൂട്ട് ആക്‌സസ് നിയന്ത്രിക്കാനും അഭ്യർത്ഥന നിർദ്ദേശങ്ങൾ സ്വീകരിക്കാനും ഉടമയ്ക്ക് മാത്രമേ കഴിയൂ</string>
+    <string name="user_independent_summary">ഓരോ ഉപയോക്താവിനും അവരുടേതായ പ്രത്യേക റൂട്ട് നിയമങ്ങൾ ഉണ്ടാവാം</string>
+
+    <string name="mount_namespace_mode">മൗണ്ട് നെയിംസ്പേസ് മോഡ്</string>
+    <string name="settings_ns_global">ഗ്ലോബൽ നെയിംസ്പേസ്</string>
+    <string name="settings_ns_requester">പൂര്‍വ്വാര്‍ജ്ജിതമായ് നെയിംസ്പേസ്</string>
+    <string name="settings_ns_isolate">ഒറ്റപ്പെട് നെയിംസ്പേസ്</string>
+    <string name="global_summary">എല്ലാ റൂട്ട് സെഷനുകളും ഗ്ലോബൽ മൗണ്ട് നെയിംസ്പേസ് ഉപയോഗിക്കും</string>
+    <string name="requester_summary">റൂട്ട് സെഷനുകൾ അവരുടെ അഭ്യർത്ഥനയുടെ നെയിംസ്പേസ് ഉപയോഗിക്കും</string>
+    <string name="isolate_summary">ഓരോ റൂട്ട് സെഷനും അതിന്റേതായ ഒറ്റപ്പെട്ട നെയിംസ്പേസ് ഉണ്ടായിരിക്കും</string>
+
+    <!--Notifications-->
+    <string name="update_channel">മജിസ്‌ക് അപ്‌ഡേറ്റുകൾ</string>
+    <string name="progress_channel">പുരോഗതി അറിയിപ്പുകൾ</string>
+    <string name="updated_channel">അപ്‌ഡേറ്റ് പൂർത്തിയായി</string>
+    <string name="download_complete">ഡൗൺലോഡ് പൂർത്തിയായി</string>
+    <string name="download_file_error">ഫയൽ ഡൗൺലോഡ് ചെയ്യുന്നതിൽ പിശക്</string>
+    <string name="magisk_update_title">മജിസ്‌ക് അപ്‌ഡേറ്റ് ലഭ്യമാണ്!</string>
+    <string name="updated_title">മജിസ്‌ക് അപ്ഡേറ്റ് ചെയ്തു</string>
+    <string name="updated_text">ആപ്പ് തുറക്കാൻ ടാപ്പ് ചെയ്യുക</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">അതെ</string>
+    <string name="no">ഇല്ല</string>
+    <string name="repo_install_title">%1$s %2$s(%3$d) ഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="download">ഡൗൺലോഡ്</string>
+    <string name="reboot">റീബൂട്ട്</string>
+    <string name="release_notes">റിലീസ് നോട്ടുകൾ</string>
+    <string name="flashing">ഫ്ലാഷ് ചെയ്യുന്നു…</string>
+    <string name="done">ചെയ്തു!</string>
+    <string name="failure">പരാജയപ്പെട്ടു!</string>
+    <string name="open_link_failed_toast">ലിങ്ക് തുറക്കാൻ ആപ്പൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="complete_uninstall">പൂർണ്ണമായും അൺഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="restore_img">ഇമേജുകൾ റിസ്റ്റോർ ചെയ്യുക</string>
+    <string name="restore_img_msg">റിസ്റ്റോർ ചെയ്യുന്നു…</string>
+    <string name="restore_done">റിസ്റ്റോർ ചെയ്തു!</string>
+    <string name="restore_fail">സ്റ്റോക്ക് ബാക്കപ്പ് നിലവിലില്ല!</string>
+    <string name="setup_fail">സെറ്റപ്പ് പരാജയപ്പെട്ടു</string>
+    <string name="env_fix_title">കൂടുതൽ സജ്ജീകരണം ആവശ്യമാണ്</string>
+    <string name="env_fix_msg">മജിസ്‌ക് ശരിയായി പ്രവർത്തിക്കാൻ നിങ്ങളുടെ ഉപകരണത്തിന് കൂടുതൽ സജ്ജീകരണം ആവശ്യമാണ്. നിങ്ങൾക്ക് തുടരാനും റീബൂട്ട് ചെയ്യാനും താൽപ്പര്യമുണ്ടോ?</string>
+    <string name="setup_msg">ഇൻവൈറൻമൻറ്റ് സജ്ജീകരണം പ്രവർത്തിക്കുന്നു…</string>
+    <string name="unsupport_magisk_title">പിന്തുണയ്ക്കാത്ത മജിസ്‌ക് പതിപ്പ്</string>
+    <string name="unsupport_magisk_msg">ആപ്പിന്റെ ഈ പതിപ്പ് %1$s-ൽ താഴെയുള്ള മജിസ്‌ക് പതിപ്പുകളെ പിന്തുണയ്‌ക്കുന്നില്ല.\n\nമജിസ്‌ക് ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ലെന്ന മട്ടിൽ ആപ്പ് പ്രവർത്തിക്കും, ദയവായി മജിസ്‌ക് എത്രയും വേഗം അപ്‌ഗ്രേഡ് ചെയ്യുക.</string>
+    <string name="unsupport_general_title">അസാധാരണമായ നില</string>
+    <string name="unsupport_system_app_msg">ഒരു സിസ്റ്റം ആപ്പായി ഈ ആപ്പ് പ്രവർത്തിപ്പിക്കുന്നത് സാധ്യമല്ല. ഒരു യൂസർ ആപ്പിലേക്ക് ആപ്പ് പുനഃസ്ഥാപിക്കുക.</string>
+    <string name="unsupport_other_su_msg">മജിസ്‌ക്-ൽ നിന്ന് അല്ലാത്ത ഒരു \"su\" ബൈനറി കണ്ടെത്തി. അധിക റൂട്ട് സൊല്യൂഷൻ നീക്കം ചെയ്യുക കൂടാതെ/അല്ലെങ്കിൽ മാജിസ്ക് വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
+    <string name="unsupport_external_storage_msg">മജിസ്‌ക് ഇക്സ്റ്റർനൽ സ്റ്റോറേജിൽ ഇൻസ്റ്റാൾ ചെയ്തിരിക്കുകയാണ്. ആപ്പ് ഇൻറ്റർനൽ സ്റ്റോറേജിലെക് നീക്കുക.</string>
+    <string name="external_rw_permission_denied">ഈ പ്രവർത്തനം പ്രവർത്തനക്ഷമമാക്കാൻ സ്റ്റോറജ് ​​അനുമതി നൽകുക</string>
+    <string name="post_notifications_denied">ഈ പ്രവർത്തനം പ്രവർത്തനക്ഷമമാക്കാൻ അറിയിപ്പ്‌ അനുമതി നൽകുക</string>
+    <string name="install_unknown_denied">ഈ പ്രവർത്തനം പ്രവർത്തനക്ഷമമാക്കാൻ "install unknown apps" അനുവദിക്കുക</string>
+    <string name="app_not_found">ഈ പ്രവർത്തനം കൈകാര്യം ചെയ്യാൻ ഒരു ആപ്പും കണ്ടെത്തിയില്ല</string>
+    <string name="reboot_apply_change">മാറ്റങ്ങൾ പ്രയോഗിക്കാൻ റീബൂട്ട് ചെയ്യുക</string>
+    <string name="review_android_backup">ബാക്കപ്പും കൈമാറ്റവും</string>
+    <string name="review_android_backup_summary">ബാക്കപ്പ് സമയവും കൈമാറ്റവും Android നിയന്ത്രിക്കുന്നു. ഓഫാക്കിയാലും പ്രദർശന ക്രമീകരണങ്ങൾ ഫോണിൽ നിലനിൽക്കും. പഴയ പകർപ്പുകൾ ക്ലൗഡിൽ ശേഷിച്ചേക്കാം.</string>
+
+    <string name="not_installed">ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല</string>
+    <string name="reinstall">വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="patch_image">ഫിംവെയറിലോ ഡിസ്ക് ഇമേജിലോ പരിഷ്ക്കരിക്കുക</string>
+    <string name="patch_image_msg">പിന്തുണയ്ക്കുന്ന ഫയൽ ഫോർമാറ്റുകളും ഫലങ്ങളും\n• <b>ബൂട്ട് അല്ലെങ്കിൽ വീണ്ടെടുക്കൽ ചിത്രം (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · സിസ്റ്റം അപ്ഡേറ്റ് അല്ലെങ്കിൽ ഫാക്ടറി പാക്കേജ് (.zip, payload.bin)</b> — ചിത്രം എക്സ്ട്രാക്റ്റുചെയ്ത് പരിഷ്കരിക്കപ്പെടുന്നു. ഔട്ട്പുട്ട് ഫോർമാറ്റ് → .img\n• <b>Odin · ഫിര് മ്വേര് (.tar)</b> — ആർക്കൈവ് ഉള്ളിലെ ചിത്രം പരിഷ്കരിച്ചിരിക്കുന്നു. ഔട്ട്പുട്ട് ഫോർമാറ്റ് → .tar\n• <b>Googlebook · വീണ്ടെടുക്കൽ ചിത്രം (.bin, .zip)</b> — ഫലം ഒരു ഫയലായി സംരക്ഷിക്കുകയോ യുഎസ്ബി ഡ്രൈവിലേക്ക് എഴുതുകയോ ചെയ്യുന്നു (.bin / USB)</string>
+    <string name="select_from_storage">സംഭരണത്തിൽ നിന്നും തിരഞ്ഞെടുക്കുക</string>
+    <string name="download_dialog_title">ഇമേജ് URL നൽകുക</string>
+    <string name="download_dialog_msg">OTA · സമ്പൂർണ സിസ്റ്റം അപ്ഡേറ്റ് അല്ലെങ്കിൽ ഫാക്ടറി ഇമേജ്</string>
+    <string name="download_googlebook_recovery_image">Googlebook · ഏറ്റവും പുതിയ വീണ്ടെടുക്കൽ ചിത്രം ഡൌൺലോഡ് ചെയ്യുക</string>
+    <string name="download_pixel_factory_image">Pixel · ഏറ്റവും പുതിയ ഫാക്ടറി ചിത്രം ഡൌൺലോഡ് ചെയ്യുക</string>
+    <string name="output_destination">ഫലം എവിടെ സംരക്ഷിക്കണം</string>
+    <string name="save_to_file">ഒരു ഫയലിൽ സംരക്ഷിക്കുക</string>
+    <string name="no_usb_drive_found">യുഎസ്ബി ഡ്രൈവ് കണ്ടില്ല. യുഎസ്ബി ഡിസ്ക് കണക്ട് ചെയ്യുക.</string>
+    <string name="usb_overwrite_warning">തിരഞ്ഞെടുത്ത USB ഡ്രൈവിലെ എല്ലാ ഡാറ്റയും ശാശ്വതമായി മായ്ക്കും.</string>
+    <string name="restrict">പ്രവേശനം പരിമിതപ്പെടുത്തുക</string>
+    <string name="superuser_grant">സൂപ്പർ യൂസർ ആക്സസ് അനുവദിക്കുക</string>
+    <string name="su_legacy_cmd">മുന്നറിയിപ്പ്, പിന്തുണയില്ലാത്ത കമാൻഡ് ലൈൻ.</string>
+    <string name="notification">അറിയിപ്പ്</string>
+    <string name="back">പിന്നിലേക്ക്</string>
+    <string name="log_save_failed">ലോഗ് സംരക്ഷിക്കാൻ സാധിച്ചില്ല</string>
+    <string name="target_pid">PID · ടാർഗെറ്റ് പ്രക്രിയ ഐഡി %s</string>
+    <string name="selinux_context">SELinux · സുരക്ഷാ സന്ദര് ഭം %s</string>
+    <string name="supp_group">അധിക ഗ്രൂപ്പ് · %s</string>
+    <string name="granted">അനുവദിച്ചു</string>
+    <string name="denied">നിരസിച്ചു</string>
+    <string name="sort_by_name">പേര് അനുസരിച്ച് തരം തിരിക്കുക</string>
+    <string name="sort_by_package_name">പാക്കേജ് നാമം അനുസരിച്ച് തരംതിരിക്കുക</string>
+    <string name="sort_by_install_time">ഇൻസ്റ്റോൾ സമയം അനുസരിച്ച് തരംതിരിക്കുക</string>
+    <string name="sort_by_update_time">അപ്ഡേറ്റ് സമയം അനുസരിച്ച് തരംതിരിക്കുക</string>
+    <string name="sort_reverse">ഓർഡർ മാറ്റുക</string>
+    <string name="menu_sort">ക്രമീകരിക്കുക</string>
+    <string name="reboot_safe_mode">സുരക്ഷിത മോഡ്</string>
+    <string name="module_action">നടപടി</string>
+    <string name="confirm_install">%1$s — ഈ മൊഡ്യൂൾ ഇൻസ്റ്റാൾ ചെയ്യണോ?</string>
+    <string name="confirm_install_title">ഇൻസ്റ്റലേഷൻ സ്ഥിരീകരിക്കുക</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">ഉപയോക്തൃ സാക്ഷ്യപ്പെടുത്തൽ</string>
+    <string name="settings_su_auth_summary">സൂപ്പർ യൂസർ ആക്സസ് ആവശ്യപ്പെടുമ്പോൾ നിങ്ങളുടെ ഐഡന്റിറ്റി പരിശോധിക്കുക.</string>
+    <string name="settings_su_auth_insecure">ഉപകരണത്തിൽ ആധികാരികതയുടെ രീതി ക്രമീകരിച്ചിട്ടില്ല</string>
+    <string name="settings_su_restrict_title">സൂപ്പർ യൂസർ സവിശേഷതകൾ പരിമിതപ്പെടുത്തുക</string>
+    <string name="settings_su_restrict_summary">പുതിയ സൂപ്പർ യൂസർ ആപ്ലിക്കേഷനുകൾ സ്ഥിരമായി നിയന്ത്രിക്കുക. മുന്നറിയിപ്പ്! മിക്ക ആപ്ലിക്കേഷനുകളും പ്രവർത്തിക്കില്ല. അതിന്റെ അനന്തരഫലങ്ങൾ മനസ്സിലാക്കിയാൽ മാത്രം പ്രാപ്തമാക്കുക.</string>
+    <string name="settings_color_mode">വർണ്ണ മോഡ്</string>
+    <string name="color_mode_system">സിസ്റ്റം</string>
+    <string name="color_mode_light">ലൈറ്റ്</string>
+    <string name="color_mode_dark">ഡാർക്ക്</string>
+    <string name="color_mode_monet_system">Monet (സിസ്റ്റം)</string>
+    <string name="color_mode_monet_light">Monet (ലൈറ്റ്)</string>
+    <string name="color_mode_monet_dark">Monet (ഡാർക്ക്)</string>
+    <string name="settings_random_name_title">ക്രമരഹിതമായി ഒരു ഫയൽ നാമം ഉപയോഗിക്കുക</string>
+    <string name="settings_random_name_description">പരിഷ്കരിച്ച ചിത്രങ്ങളെയും ആർക്കൈവുകളെയും സംബന്ധിച്ച് ഒരു ക്രമരഹിത ഫയൽ നാമം ഉപയോഗിക്കുക.</string>
+    <string name="su_notification_channel">സൂപ്പർ യൂസർ അറിയിപ്പുകൾ</string>
+    <string name="su_notification_granted_title">Superuser · അനുവദിച്ചു</string>
+    <string name="su_notification_denied_title">Superuser · നിരസിച്ചു</string>
+    <string name="enabled">ഓൺ</string>
+    <string name="disabled">ഓഫ്</string>
+    <string name="close">അടയ്ക്കുക</string>
+    <string name="done_action">നടപടി പൂർത്തിയായി · %1$s</string>
+    <string name="env_full_fix_msg">മാജിക് ശരിയായി പ്രവർത്തിക്കുന്നുവെന്ന് ഉറപ്പാക്കുന്നതിന് ആപ്ലിക്കേഷനിൽ നിന്നും മാജിക് വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യുക. വീണ്ടെടുക്കൽ മോഡില് ശരിയായ ഉപകരണ വിവരങ്ങള് വായിക്കാൻ കഴിയില്ല.</string>
+    <string name="running_exit_title">നടക്കുന്ന പ്രവർത്തനം</string>
+    <string name="running_exit_msg">നിങ്ങള് ക്ക് പുറത്ത് പോകണമോ?</string>
+    <string name="review_clear">ഫിൽട്ടറുകൾ മറച്ച എൻട്രികൾ ഉൾപ്പെടെ %1$s ലോഗ് മുഴുവൻ മായ്ക്കണോ?</string>
+    <string name="review_raw">പൂർണ്ണ ലോഗിൽ വ്യക്തിഗത വിവരങ്ങൾ, ഫയൽ പാതകൾ, പരിസ്ഥിതി വേരിയബിളുകൾ, സ്വകാര്യ സന്ദേശങ്ങൾ എന്നിവ ഉണ്ടായേക്കാം. പങ്കിടുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</string>
+    <string name="review_summary">ലോഡ് ചെയ്ത ലോഗിന്റെ സംഗ്രഹത്തിൽ Android API നിലയും എൻട്രികളുടെ എണ്ണവും മാത്രം ഉൾപ്പെടുന്നു.</string>
+    <string name="review_private">സംഗ്രഹം ഉപയോഗിക്കുക</string>
+    <string name="review_full">പൂർണ്ണ രേഖ കാണിക്കുക</string>
+    <string name="review_search">ലോഗ്സ് തിരയുക</string>
+    <string name="review_all">എല്ലാം കാണിക്കുക</string>
+    <string name="review_warnings">മുന്നറിയിപ്പുകളും പിശകുകളും</string>
+    <string name="review_title">ഡിസ്പ്ലേയും രോഗനിർണയവും</string>
+    <string name="review_black">ഇരുണ്ട മോഡിൽ കറുത്ത പശ്ചാത്തലം ഉപയോഗിക്കുക</string>
+    <string name="review_contrast">ഉയർന്ന വിവേചന പശ്ചാത്തലം</string>
+    <string name="review_motion">ടാബ് ആനിമേഷനുകൾ കുറയ്ക്കുക</string>
+    <string name="review_compact">ഹോം സ്ക്രീനിൽ സ്റ്റാറ്റസ് കാർഡ് മറയ്ക്കുക</string>
+    <string name="review_size">ടെക്സ്റ്റ് വലുപ്പവും സ്പർശന മേഖലയും</string>
+    <string name="review_scope">മുകളിലെ അഞ്ച് പ്രദർശന ക്രമീകരണങ്ങൾ മാത്രം സംരക്ഷിക്കും. അനുമതികളും അക്കൗണ്ട് വിവരങ്ങളും ഉൾപ്പെടില്ല.</string>
+    <string name="review_backup">പ്രദർശന ക്രമീകരണങ്ങൾ സംരക്ഷിക്കുക</string>
+    <string name="review_restore">പ്രദർശന ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
+    <string name="review_history">അവസാന അഞ്ച് മാറ്റങ്ങൾ</string>
+    <string name="review_empty">രേഖകളില്ല</string>
+    <string name="review_hash">ഫയലിന്റെ SHA-256 പരിശോധിക്കുക</string>
+    <string name="review_expected">പ്രതീക്ഷിച്ച SHA-256</string>
+    <string name="review_match">ചെക്ക്സമ്മുകൾ പൊരുത്തപ്പെടുന്നു</string>
+    <string name="review_mismatch">ചെക്ക്സമ്മുകൾ വ്യത്യസ്തമാണ്</string>
+    <string name="review_monitor">പ്രാദേശിക രോഗനിർണയം</string>
+    <string name="review_help">സഹായം</string>
+    <string name="review_help_text">പ്രസാധകന്റെ വിശ്വസനീയമായ മൂല്യവുമായി SHA-256 താരതമ്യം ചെയ്യുക. പൊരുത്തം ഫയലിന്റെ സുരക്ഷ ഉറപ്പാക്കില്ല. Java ഹീപ്പ് മെമ്മറി മാത്രമാണ് അളക്കുന്നത്. പ്രശ്നം അറിയിക്കാൻ ലോഗുകൾ തുറന്ന് സംഗ്രഹം സംരക്ഷിക്കുക.</string>
+    <string name="review_cleanup">പഴയ റിലീസ് കുറിപ്പുകൾ മായ്ക്കുക</string>
+    <string name="review_cleanup_hint">30 ദിവസത്തിലേറെ പഴക്കമുള്ള റിലീസ് കുറിപ്പുകൾ കാഷിൽ നിന്ന് മായ്ക്കണോ? ഇത് പഴയപടിയാക്കാനാകില്ല.</string>
+    <string name="review_failed">ഓപ്പറേഷൻ പരാജയപ്പെട്ടു. അനുമതികളും ഫയൽ ഫോർമാറ്റും പരിശോധിക്കുക.</string>
+    <string name="review_saved">സംരക്ഷിച്ച പ്രദർശന ക്രമീകരണങ്ങൾ</string>
+    <string name="review_finished">ശുചീകരണം പൂർത്തിയായി</string>
+    <string name="review_api">ഔട്ട് ചരിത്രം ആൻഡ്രോയിഡ് 11 അല്ലെങ്കിൽ അതിനുശേഷമുള്ളവയുമായി ബന്ധപ്പെട്ടതാണ്. (Android 11+)</string>
+    <string name="review_crash">ആപ്പ് ക്രാഷ്</string>
+    <string name="review_space">ആന്തരിക സംഭരണത്തിലെ ഒഴിവ് · %1$d MiB</string>
+    <string name="review_low">500 MiB-ൽ താഴെ ഇടം മാത്രം ബാക്കിയുണ്ട്.</string>
+    <string name="review_heap">ഉപയോഗിച്ച Java ഹീപ്പ് മെമ്മറി · %1$d MiB</string>
+    <string name="review_exits">അവസാന പത്ത് തവണ ആപ്പ് അടച്ചപ്പോഴുണ്ടായ ക്രാഷുകളും പ്രതികരണമില്ലായ്മയും</string>
+    <string name="start_slow">സ്റ്റാർട്ടപ്പ് സാധാരണ സമയത്തേക്കാളും നീണ്ട സമയമാണ് എടുക്കുന്നത്. നിങ്ങള് ക്ക് കാത്തിരിക്കാനോ അപ്ലിക്കേഷൻ അടയ്ക്കാനോ കഴിയും.</string>
+    <string name="start_failed">ആപ്ലിക്കേഷൻ ആരംഭിക്കാന് സാധിച്ചില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="start_retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="log_operation_failed">രേഖ വായിക്കാനോ ശുദ്ധീകരിക്കാനോ കഴിയുന്നില്ല.</string>
+</resources>

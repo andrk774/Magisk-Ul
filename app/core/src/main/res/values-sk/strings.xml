@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Moduly</string>
+    <string name="superuser">Superužívateľ</string>
+    <string name="logs">Záznamy</string>
+    <string name="settings">Nastavenia</string>
+    <string name="install">Inštalovať</string>
+    <string name="section_home">Domov</string>
+    <string name="section_theme">Motívy</string>
+    <string name="denylist">Zoznam zamietnutých</string>
+
+    <!--Home-->
+    <string name="no_connection">Žiadne pripojenie</string>
+    <string name="app_changelog">Zoznam zmien</string>
+    <string name="loading">Načítava sa…</string>
+    <string name="update">Aktualizovať</string>
+    <string name="not_available">N/A</string>
+    <string name="hide">Skryť</string>
+    <string name="home_package">Balíček</string>
+    <string name="home_app_title">App</string>
+
+    <string name="home_notice_content">Magisk sťahujte IBA z oficiálnej stránky na GitHube. Súbory z neznámych zdrojov môžu byť škodlivé!</string>
+    <string name="home_support_title">Podporte nás</string>
+    <string name="home_follow_title">Sledujte nás</string>
+    <string name="home_item_source">Zdroj</string>
+    <string name="home_support_content">Magisk je a vždy bude slobodný a s otvoreným kódom. Môžete nám však dať najavo, že vám na nás záleží, tým, že nám prispejete.</string>
+    <string name="home_installed_version">Nainštalované</string>
+    <string name="home_latest_version">Posledná</string>
+    <string name="invalid_update_channel">Neplatný aktualizačný kanál</string>
+    <string name="uninstall_magisk_title">Odinštalovať Magisk</string>
+    <string name="uninstall_magisk_msg">Všetky moduly budú zakázané/odstránené!\nRoot bude odstránený!\nAkékoľvek interné úložisko nešifrované pomocou Magisku bude znovu zašifrované!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Ponechať vynútené šifrovanie</string>
+    <string name="keep_dm_verity">Ponechať AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Režim Recovery</string>
+    <string name="install_options_title">Možnosti</string>
+    <string name="install_method_title">Metóda</string>
+    <string name="install_next">Ďalej</string>
+    <string name="install_start">Poďme na to</string>
+    <string name="manager_download_install">Stlačte pre stiahnutie a inštaláciu</string>
+    <string name="direct_install">Priama inštalácia (Odporúča sa)</string>
+    <string name="install_inactive_slot">Inštalovať na neaktívny slot (Po OTA)</string>
+    <string name="install_inactive_slot_msg">Vaše zariadenie bude po reštarte PRINÚTENÉ nabootovať do aktuálne neaktívneho slotu!\nTúto voľbu použite iba po skončení OTA.\nPokračovať?</string>
+    <string name="setup_title">Ďalšie nastavenia</string>
+    <string name="reboot_delay_toast">Reštart o 5 sekúnd…</string>
+    <string name="flash_screen_title">Inštalácia</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Zamietnuť</string>
+
+    <string name="grant">Udeliť</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s boli udelené práva Superužívateľa</string>
+    <string name="su_deny_toast">%1$s boli zamietnuté práva Superužívateľa</string>
+    <string name="su_snack_grant">Práva Superužívateľa pre %1$s sú udelené</string>
+    <string name="su_snack_deny">Práva Superužívateľa pre %1$s sú zamietnuté</string>
+    <string name="su_snack_notif_on">Upozornenia pre %1$s sú povolené</string>
+    <string name="su_snack_notif_off">Upozornenia pre %1$s sú zakázané</string>
+    <string name="su_snack_log_on">Zaznamenávanie %1$s je povolené</string>
+    <string name="su_snack_log_off">Zaznamenávanie %1$s je zakázané</string>
+    <string name="su_revoke_title">Zrušiť?</string>
+    <string name="su_revoke_msg">Potvrdzujete zrušenie práv roota %1$s?</string>
+    <string name="toast">Toast</string>
+    <string name="none">Nič</string>
+
+    <string name="superuser_toggle_notification">Upozornenia</string>
+    <string name="superuser_toggle_revoke">Zrušiť</string>
+    <string name="superuser_policy_none">Žiadna aplikácia zatiaľ nepožiadala o povolenie Superužívateľa.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Nie sú žiadne záznamy, skúste nejakú appku vyžadujúcu práva superpoužívateľa</string>
+    <string name="log_data_magisk_none">Záznamy Magisku sú prázdne, to je divné</string>
+    <string name="menuSaveLog">Uložiť záznam</string>
+    <string name="menuClearLog">Odstrániť záznam</string>
+    <string name="logs_cleared">Záznam úspešne odstránený</string>
+    <string name="pid">PID:%1$d</string>
+    <string name="target_uid">Cieľové UID: %1$d</string>
+    <string name="target_pid">Pripojiť ns cieľový PID: %s</string>
+    <string name="selinux_context">SELinux kontext: %s</string>
+    <string name="supp_group">Doplnková skupina: %s</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Zobraziť systémové aplikácie</string>
+    <string name="show_os_app">Zobraziť aplikácie OS</string>
+    <string name="hide_filter_hint">Filtrovať podľa názvu</string>
+    <string name="hide_search">Vyhľadávanie</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Nie sú k dispozícii žiadne informácie)</string>
+    <string name="reboot_userspace">Softvérový reštart</string>
+    <string name="reboot_recovery">Reštartovať do Recovery</string>
+    <string name="reboot_bootloader">Reštartovať do Bootloader</string>
+    <string name="reboot_download">Reštartovať do Download</string>
+    <string name="reboot_edl">Reštartovať do EDL</string>
+    <string name="reboot_safe_mode">Núdzový režim</string>
+    <string name="module_version_author">%1$s od %2$s</string>
+    <string name="module_state_remove">Odstrániť</string>
+    <string name="module_state_restore">Obnoviť</string>
+    <string name="module_action_install_external">Inštalácia z úložiska</string>
+    <string name="update_available">Dostupná aktualizácia</string>
+    <string name="suspend_text_riru">Modul bol pozastavený, lebo %1$s je povolené</string>
+    <string name="suspend_text_zygisk">Modul bol pozastavený, lebo %1$s nie je povolené</string>
+    <string name="zygisk_module_unloaded">Modul Zygisk sa nenačítal z dôvodu nekompatibility</string>
+    <string name="module_empty">Nie je nainštalovaný žiadny modul</string>
+    <string name="confirm_install">Nainštalovať modul %1$s?</string>
+    <string name="confirm_install_title">Potvrdenie inštalácie</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Režim motívu</string>
+    <string name="settings_dark_mode_message">Vyberte režim, ktorý najlepšie vyhovuje vášmu štýlu!</string>
+    <string name="settings_dark_mode_light">Vždy svetlý</string>
+    <string name="settings_dark_mode_system">Podľa systému</string>
+    <string name="settings_dark_mode_dark">Vždy tmavý</string>
+    <string name="settings_download_path_title">Cesta na sťahovanie</string>
+    <string name="settings_download_path_message">Súbory budú uložené do %1$s</string>
+    <string name="language">Jazyk</string>
+    <string name="system_default">(Predvolený systémom)</string>
+    <string name="settings_check_update_title">Kontrolovať aktualizácie</string>
+    <string name="settings_check_update_summary">Aktualizácie sa budú pravidelne kontrolovať na pozadí</string>
+    <string name="settings_update_channel_title">Aktualizačný kanál</string>
+    <string name="settings_update_stable">Stabilný</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Vlastný kanál</string>
+    <string name="settings_update_custom_msg">Zadajte vlastnú URL</string>
+    <string name="settings_zygisk_summary">Spustiť časti Magisku v démonovi zygote</string>
+    <string name="settings_denylist_title">Vynútiť zoznam zamietnutých</string>
+    <string name="settings_denylist_summary">Pre procesy na zozname zamietnutých budú všetky úpravy Magiskom vrátené</string>
+    <string name="settings_denylist_config_title">Nastavenie zoznamu zamietnutých</string>
+    <string name="settings_denylist_config_summary">Vyberte procesy, ktoré majú byť zahrnuté do zoznamu blokovaných</string>
+    <string name="settings_hosts_title">Systemless hosts</string>
+    <string name="settings_hosts_summary">Podpora pre aplikácie na blokovanie reklamy so systemless hosts</string>
+    <string name="settings_hosts_toast">Pridaný modul systemless hosts</string>
+    <string name="superuser_notification">Upozornenia Superužívateľa</string>
+
+
+    <string name="settings_su_auth_title">Overenie používateľa</string>
+    <string name="settings_su_auth_summary">Žiadosť o overenie používateľa počas požiadaviek Superužívateľa</string>
+    <string name="settings_su_auth_insecure">V zariadení nie je nakonfigurovaná žiadna metóda overovania</string>
+    <string name="settings_customization">Prispôsobenie</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">Riešenie otravy DNS v niektorých krajinách</string>
+    <string name="settings_random_name_title">Náhodný názov výstupu</string>
+    <string name="settings_random_name_description">Na zabránenie detekcie sa vygeneruje náhodný názov výstupných zaplátaných obrazov a súborov tar</string>
+
+    <string name="multiuser_mode">Režim viacerých používateľov</string>
+    <string name="settings_owner_only">Iba majiteľ zariadenia</string>
+    <string name="settings_owner_manage">Spravuje majiteľ zariadenia</string>
+    <string name="settings_user_independent">Nezávisí od používateľa</string>
+    <string name="owner_only_summary">Root prístup má iba majiteľ zariadenia</string>
+    <string name="owner_manage_summary">Iba majiteľ zariadenia môže spravovať prístup root a prijímať žiadosti</string>
+    <string name="user_independent_summary">Každý používateľ má vlastné pravidlá pre root</string>
+
+    <string name="mount_namespace_mode">Režim Mount namespace</string>
+    <string name="settings_ns_global">Globálny namespace</string>
+    <string name="settings_ns_requester">Zdedený namespace</string>
+    <string name="settings_ns_isolate">Izolovaný namespace</string>
+    <string name="global_summary">Všetky relácie root použijú globálny mount namespace</string>
+    <string name="requester_summary">Relácie root zdedia namespace od žiadateľa</string>
+    <string name="isolate_summary">Každá relácia root bude mať vlastný izolovaný namespace</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Aktualizácie Magisku</string>
+    <string name="progress_channel">Upozornenia o priebehu</string>
+    <string name="updated_channel">Aktualizácia dokončená</string>
+    <string name="download_complete">Sťahovanie ukončené</string>
+    <string name="download_file_error">Chyba sťahovania súboru</string>
+    <string name="magisk_update_title">Je dostupná aktualizácia Magisku!</string>
+    <string name="updated_title">Magisk aktualizovaný</string>
+    <string name="updated_text">Ťuknutím otvoríte apku</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Áno</string>
+    <string name="no">Nie</string>
+    <string name="repo_install_title">Nainštalovať %1$s %2$s(%3$d)</string>
+    <string name="download">Stiahnuť</string>
+    <string name="reboot">Reštartovať</string>
+    <string name="release_notes">Poznámky k vydaniu</string>
+    <string name="flashing">Flashovanie…</string>
+    <string name="done">Hotovo!</string>
+    <string name="failure">Zlyhalo!</string>
+    <string name="open_link_failed_toast">Nepodarilo sa nájsť vhodnú aplikáciu na otvorenie odkazu</string>
+    <string name="complete_uninstall">Úplne odinštalovať</string>
+    <string name="restore_img">Obnoviť obrazy</string>
+    <string name="restore_img_msg">Obnovovanie…</string>
+    <string name="restore_done">Obnovovanie ukončené!</string>
+    <string name="restore_fail">Stock záloha neexistuje!</string>
+    <string name="setup_fail">Nastavenie zlyhalo</string>
+    <string name="env_fix_title">Vyžaduje sa ďalšie nastavenie</string>
+    <string name="env_fix_msg">Aby Magisk fungoval správne, vaše zariadenie potrebuje ďalšie nastavenie. Chcete pokračovať a reštartovať?</string>
+    <string name="env_full_fix_msg">Vaše zariadenie potrebuje na správne fungovanie reflash Magisku. Preinštalujte Magisk priamo z aplikácie, režim obnovenia nemôže získať správne informácie o zariadení.</string>
+    <string name="setup_msg">Nastavenie je spustené…</string>
+    <string name="unsupport_magisk_title">Nepodporovaná verzia Magisku</string>
+    <string name="unsupport_magisk_msg">Táto verzia aplikácie nepodporuje Magisk s verziou nižšou ako %1$s.\n\nAplikácia sa bude správať, akoby Magisk nebol nainštalový, aktualizujte Magisk čo najskôr.</string>
+    <string name="unsupport_general_title">Abnormálny stav</string>
+    <string name="unsupport_system_app_msg">Spustenie tejto apky ako systémovej nie je podporované. Preveďte apku na používateľskú.</string>
+    <string name="unsupport_other_su_msg">Bol nájdený binárny súbor \"su\", ktorý nie je pre Magisk. Odstráňte, prosím, konkurenčné root spôsoby a/alebo preinštalujte Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk je nainštalovaný na externom úložisku. Prosím, presuňte apku na interné úložisko.</string>
+    <string name="external_rw_permission_denied">Udeľte povolenie na zapnutie tejto funkcie</string>
+    <string name="post_notifications_denied">Udeľte upozorneniam povolenie na zapnutie tejto funkcie</string>
+    <string name="install_unknown_denied">Povoľte "inštaláciu neznámych aplikácii" na povolenie tejto funkcie</string>
+    <string name="app_not_found">Nenašla sa žiadna aplikácia, ktorá dokáže spracovať túto akciu</string>
+    <string name="reboot_apply_change">Reštartovať počítač, aby sa použili zmeny</string>
+    <string name="review_android_backup">Zálohovanie a prenos</string>
+    <string name="review_android_backup_summary">Android plánuje zálohy a riadi prenos. Po vypnutí zostanú nastavenia vzhľadu v telefóne. Staršie zálohy môžu zostať v cloude.</string>
+
+    <string name="not_installed">Nenainštalované</string>
+    <string name="reinstall">Preinštalovať</string>
+    <string name="patch_image">Zmeniť firmware alebo obrázok disku</string>
+    <string name="patch_image_msg">Podporované formáty súborov a výsledky\n• <b>Obrázok odstupu alebo obnovy (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Aktualizácia systému alebo výrobný balík (.zip, payload.bin)</b> — Obraz je extrahovaný a upravený → .img\n• <b>Odin · Firmware (.tar)</b> — Obraz v rámci archívu je zmenený → .tar\n• <b>Googlebook · Obrázok obnovy (.bin, .zip)</b> — Výsledok je uložený ako súbor alebo zapísaný na USB disk (.bin / USB)</string>
+    <string name="select_from_storage">Vyberte z skladovania</string>
+    <string name="download_dialog_title">Vložte URL obrázka</string>
+    <string name="download_dialog_msg">OTA · Úplné aktualizovanie systému alebo obrázok továrne</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Stiahnite najnovšie zobrazenie obnovy</string>
+    <string name="download_pixel_factory_image">Pixel · Zobraziť najnovšie obrázok továrne</string>
+    <string name="output_destination">Kde sa výsledok uloží</string>
+    <string name="save_to_file">Uloženie do súboru</string>
+    <string name="no_usb_drive_found">Nevykazovali USB disk.</string>
+    <string name="usb_overwrite_warning">Všetky údaje na vybratom USB disku sa natrvalo vymažú.</string>
+    <string name="restrict">Omezení prístupu</string>
+    <string name="superuser_grant">Grant prístup pre superpoužívateľa</string>
+    <string name="su_legacy_cmd">Upozornenie, nepodporovaná veliteľská linka.</string>
+    <string name="notification">Oznámenie</string>
+    <string name="back">Späť</string>
+    <string name="log_save_failed">Nedokázali uložiť denník</string>
+    <string name="granted">Povolené</string>
+    <string name="denied">Zamietnuté</string>
+    <string name="sort_by_name">Sortovanie podľa názvu</string>
+    <string name="sort_by_package_name">Sortovanie podľa názvu balenia</string>
+    <string name="sort_by_install_time">Určenie podľa času inštalácie</string>
+    <string name="sort_by_update_time">Sortovanie podľa času aktualizácie</string>
+    <string name="sort_reverse">Zobrať príkaz</string>
+    <string name="menu_sort">Zoradiť</string>
+    <string name="module_action">Akcia</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_restrict_title">Omeňovanie oprávnení superpoužívateľa</string>
+    <string name="settings_su_restrict_summary">Predvolene obmedziť nové aplikácie superpoužívateľov. Upozorním, väčšina aplikácií prestane fungovať.</string>
+    <string name="settings_color_mode">Farbný režim</string>
+    <string name="color_mode_system">Systém</string>
+    <string name="color_mode_light">Svetlý</string>
+    <string name="color_mode_dark">Tmavý</string>
+    <string name="color_mode_monet_system">Monet (Systém)</string>
+    <string name="color_mode_monet_light">Monet (Svetlý)</string>
+    <string name="color_mode_monet_dark">Monet (Tmavý)</string>
+    <string name="su_notification_channel">Oznámenia o superpoužívateľoch</string>
+    <string name="su_notification_granted_title">Superuser · Povolené</string>
+    <string name="su_notification_denied_title">Superuser · Zamietnuté</string>
+    <string name="enabled">Zapnuté</string>
+    <string name="disabled">Vypnuté</string>
+    <string name="close">Zavrieť</string>
+    <string name="done_action">Akcia dokončená · %1$s</string>
+    <string name="running_exit_title">Prebiehajúca činnosť</string>
+    <string name="running_exit_msg">Ak chcete odísť, súčasná operácia nemusí byť dokončená.</string>
+    <string name="review_clear">Vymazať celý denník %1$s vrátane položiek skrytých filtrami?</string>
+    <string name="review_raw">Úplný denník môže obsahovať osobné údaje, cesty, premenné prostredia a súkromné správy. Pred zdieľaním ho skontrolujte.</string>
+    <string name="review_summary">Súhrn celého načítaného denníka obsahuje len úroveň API Androidu a počty položiek.</string>
+    <string name="review_private">Použite súhrn</string>
+    <string name="review_full">Ukáž plný denník</string>
+    <string name="review_search">Prehľadávajte v denníku</string>
+    <string name="review_all">Zobraziť všetko</string>
+    <string name="review_warnings">Varovania a chyby</string>
+    <string name="review_title">Displej a diagnostiky</string>
+    <string name="review_black">Použite čierny pozadí v temnom režime</string>
+    <string name="review_contrast">Vysoký kontrastný pozadie</string>
+    <string name="review_motion">Zníženie animácií v tabuľke</string>
+    <string name="review_compact">Ukryť statusovú kartu na domovskom ekrane</string>
+    <string name="review_size">Veľkosť textu a dotyková plocha</string>
+    <string name="review_scope">Ukladá sa iba päť nastavení vzhľadu uvedených vyššie, bez povolení a údajov účtu.</string>
+    <string name="review_backup">Uložte nastavenia zobrazenia</string>
+    <string name="review_restore">Vrátiť nastavenia zobrazenia</string>
+    <string name="review_history">Posledné päť zmien</string>
+    <string name="review_empty">Žiadne záznamy</string>
+    <string name="review_hash">Overiť SHA-256 súboru</string>
+    <string name="review_expected">Očakávaný SHA-256</string>
+    <string name="review_match">Kontrolné súčty sa zhodujú</string>
+    <string name="review_mismatch">Kontrolné súčty sú rôzne</string>
+    <string name="review_monitor">Lokálna diagnostika</string>
+    <string name="review_help">Pomocník</string>
+    <string name="review_help_text">Porovnajte SHA-256 s dôveryhodnou hodnotou vydavateľa. Zhoda nezaručuje bezpečnosť súboru. Meria sa iba halda Java. Na nahlásenie problému otvorte denníky a uložte súhrn.</string>
+    <string name="review_cleanup">Vymazať staré poznámky k vydaniu</string>
+    <string name="review_cleanup_hint">Odstrániť z vyrovnávacej pamäte poznámky staršie ako 30 dní? Akciu nemožno vrátiť späť.</string>
+    <string name="review_failed">Operácia zlyhala, skontrolujte povolenia a formát súboru.</string>
+    <string name="review_saved">Uložené nastavenia zobrazenia</string>
+    <string name="review_finished">Vykonalo sa čistenie</string>
+    <string name="review_api">História výstupu vyžaduje Android 11 alebo novšiu.</string>
+    <string name="review_crash">Pád aplikácie</string>
+    <string name="review_space">Voľné miesto v internom úložisku · %1$d MiB</string>
+    <string name="review_low">Zostáva menej ako 500 MiB.</string>
+    <string name="review_heap">Využitá halda Java · %1$d MiB</string>
+    <string name="review_exits">Pády a zamrznutia pri posledných desiatich ukončeniach aplikácie</string>
+    <string name="start_slow">Začatie trvá dlhšie ako zvyčajne.</string>
+    <string name="start_failed">Aplikácia nezačala, skúste znova alebo ju zatvorte.</string>
+    <string name="start_retry">Skúsiť znova</string>
+    <string name="log_operation_failed">Nevedel som čítať alebo vyčistiť denník.</string>
+</resources>

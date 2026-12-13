@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Moduliai</string>
+    <string name="superuser">Supernaudotojas</string>
+    <string name="logs">Žurnalas</string>
+    <string name="settings">Nustatymai</string>
+    <string name="install">Įdiegti</string>
+    <string name="section_home">Pagrindinis</string>
+    <string name="section_theme">Temos</string>
+    <string name="denylist">DenyList</string>
+
+    <!--Home-->
+    <string name="no_connection">Nėra ryšio</string>
+    <string name="app_changelog">Keitimų sąrašas</string>
+    <string name="loading">Įkeliama…</string>
+    <string name="update">Naujinti</string>
+    <string name="not_available">Neįdiegta</string>
+    <string name="hide">Slėpti</string>
+    <string name="home_package">Paketas</string>
+    <string name="home_app_title">Programėlė</string>
+
+    <string name="home_notice_content">Magisk siųskites TIK iš oficialiojo GitHub puslapio. Failai iš nežinomų šaltinių gali būti kenkėjiški!</string>
+    <string name="home_support_title">Palaikykite mus</string>
+    <string name="home_follow_title">Sekite mus</string>
+    <string name="home_item_source">Pirminis kodas</string>
+    <string name="home_support_content">Magisk yra ir visada bus nemokamas, atvirojo kodo. Tačiau galite paaukoti pinigų, jei norite parodyti, kad jums rūpi.</string>
+    <string name="home_installed_version">Įdiegta versija</string>
+    <string name="home_latest_version">Naujausia versija</string>
+    <string name="invalid_update_channel">Neteisingas naujinimų kanalas</string>
+    <string name="uninstall_magisk_title">Pašalinti Magisk</string>
+    <string name="uninstall_magisk_msg">Visi moduliai bus išjungti/pašalinti!\nRoot prieiga bus pašalinta!\nVidinė atmintis, iššifruota su Magisk, bus iš naujo užšifruota!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Neišjungti priverstinio šifravimo</string>
+    <string name="keep_dm_verity">Neišjungti AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Atkūrimo režimas</string>
+    <string name="install_options_title">Parinktys</string>
+    <string name="install_method_title">Būdas</string>
+    <string name="install_next">Toliau</string>
+    <string name="install_start">Įdiegti</string>
+    <string name="manager_download_install">Spustelėkite, kad atsisiųstumėte ir įdiegtumėte</string>
+    <string name="direct_install">Tiesioginis įdiegimas (rekomenduojama)</string>
+    <string name="install_inactive_slot">Įdiegti į antrąją vietą (po OTA naujinimo)</string>
+    <string name="install_inactive_slot_msg">Jūsų įremginys bus PRIVERSTAS pasileisti į dabartinę neaktyvią vietą po paleidimo iš naujo!\nNaudokite šią parinktį, kai OTA naujinimas yra baigtas.\nTęsti?</string>
+    <string name="setup_title">Išplėstinė sąranka</string>
+    <string name="reboot_delay_toast">Paleidžiama iš naujo po 5 sekundžių…</string>
+    <string name="flash_screen_title">Įdiegimas</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Atmesti</string>
+
+    <string name="grant">Leisti</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s suteiktos supernaudotojo teisės</string>
+    <string name="su_deny_toast">%1$s atmestos supernaudotojo teisės</string>
+    <string name="su_snack_grant">%1$s supernaudotojo teisės yra suteiktos</string>
+    <string name="su_snack_deny">%1$s supernaudotojo teisės yra atmestos</string>
+    <string name="su_snack_notif_on">%1$s pranešimai yra įjungti</string>
+    <string name="su_snack_notif_off">%1$s pranešimai yra išjungti</string>
+    <string name="su_snack_log_on">%1$s registravimas yra įjungtas</string>
+    <string name="su_snack_log_off">%1$s registravimas yra išjungtas</string>
+    <string name="su_revoke_title">Atšaukti?</string>
+    <string name="su_revoke_msg">Patvirtinkite %1$s supernaudotojo teisių atšaukimą</string>
+    <string name="toast">Iššokantys pranešimai</string>
+    <string name="none">Nėra</string>
+
+    <string name="superuser_toggle_notification">Pranešimai</string>
+    <string name="superuser_toggle_revoke">Atšaukti</string>
+    <string name="superuser_policy_none">Kol kas jokia programėlė neprašė supernaudotojo teisių.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Žurnalas tuščias</string>
+    <string name="log_data_magisk_none">Magisk žurnalas yra tuščias, keistoka</string>
+    <string name="menuSaveLog">Išsaugoti žurnalą</string>
+    <string name="menuClearLog">Valyti žurnalą</string>
+    <string name="logs_cleared">Žurnalas išvalytas</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Tikslinis UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Rodyti sistemos programėles</string>
+    <string name="show_os_app">Rodyti OS programėles</string>
+    <string name="hide_filter_hint">Filtruoti pagal pavadinimą</string>
+    <string name="hide_search">Ieškoti</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Nėra informacijos)</string>
+    <string name="reboot_userspace">Paleidimas neišjungus</string>
+    <string name="reboot_recovery">Paleidimas į Recovery</string>
+    <string name="reboot_bootloader">Paleidimas į Bootloader</string>
+    <string name="reboot_download">Paleidimas į Download</string>
+    <string name="reboot_edl">Paleidimas į EDL</string>
+    <string name="module_version_author">%1$s nuo %2$s</string>
+    <string name="module_state_remove">Šalinti</string>
+    <string name="module_state_restore">Atkurti</string>
+    <string name="module_action_install_external">Įdiegti iš saugyklos</string>
+    <string name="update_available">Prieinamas naujinimas</string>
+    <string name="suspend_text_riru">Modulis išjungtas, nes %1$s yra įjungtas</string>
+    <string name="suspend_text_zygisk">Modulis išjungtas, nes %1$s nėra įjungtas</string>
+    <string name="zygisk_module_unloaded">Zygisk moduis neįkeltas dėl nesuderinamumo</string>
+    <string name="module_empty">Modulių nėra</string>
+    <string name="confirm_install">Įdiegti modulį %1$s?</string>
+    <string name="confirm_install_title">Įdiegimo patvirtinimas</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Temos režimas</string>
+    <string name="settings_dark_mode_message">Pasirinkite režimą, kuris geriausiai atitinka jūsų stilių!</string>
+    <string name="settings_dark_mode_light">Visada šviesi</string>
+    <string name="settings_dark_mode_system">Sistemos</string>
+    <string name="settings_dark_mode_dark">Visada tamsi</string>
+    <string name="settings_download_path_title">Atsisiuntimo kelias</string>
+    <string name="settings_download_path_message">Failai bus išsaugoti %1$s</string>
+    <string name="language">Kalba</string>
+    <string name="system_default">(Sistemos numatytoji)</string>
+    <string name="settings_check_update_title">Naujinimų tikrinimas</string>
+    <string name="settings_check_update_summary">Periodiškai fone tikrinti, ar nėra naujinimų</string>
+    <string name="settings_update_channel_title">Naujinimų kanalas</string>
+    <string name="settings_update_stable">Stabilus</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Tinkintas</string>
+    <string name="settings_update_custom_msg">Įdėkite tinkinto kanalo URL</string>
+    <string name="settings_zygisk_summary">Vykdyti Magisk dalis zygote tarnyboje</string>
+    <string name="settings_denylist_title">Aktyvinti DenyList</string>
+    <string name="settings_denylist_summary">Visos procesų, esančių denylist, Magisk modifikacijos bus atkurtos</string>
+    <string name="settings_denylist_config_title">Konfigūruoti DenyList</string>
+    <string name="settings_denylist_config_summary">Pasirinkite procesus, kuriuos norite įtraukti į denylist</string>
+    <string name="settings_hosts_title">Basisteminis hosts</string>
+    <string name="settings_hosts_summary">Basisteminis hosts palaiko reklamų blokatorių programėlėms</string>
+    <string name="settings_hosts_toast">Pridėtas besisteminio hosts modulis</string>
+    <string name="superuser_notification">Supernaudotojo pranešimas</string>
+
+
+    <string name="settings_customization">Tinkinimas</string>
+    <string name="settings_doh_title">DNS virš HTTPS</string>
+    <string name="settings_doh_description">Aktyvinti DoH (naudokite, jei kyla problemų jungiantis prie tinklo</string>
+
+    <string name="multiuser_mode">Daugelio naudotojų režimas</string>
+    <string name="settings_owner_only">Tik įrenginio savininkas</string>
+    <string name="settings_owner_manage">Valdoma įrenginio savininko</string>
+    <string name="settings_user_independent">Naudotojų taisyklės</string>
+    <string name="owner_only_summary">Tik savininkas turi root prieigą</string>
+    <string name="owner_manage_summary">Tik savininkas gali tvarkyti root prieigą ir gauti užklausas</string>
+    <string name="user_independent_summary">Kiekvienas naudotojas turi savo atskiras root taisykles</string>
+
+    <string name="mount_namespace_mode">Pavadinimų erdvės režimas</string>
+    <string name="settings_ns_global">Bendra pavadinimų erdvė</string>
+    <string name="settings_ns_requester">Paveldima pavadinimų erdvė</string>
+    <string name="settings_ns_isolate">Izoliuota pavadinimų erdvė</string>
+    <string name="global_summary">Visos root sesijos naudos bendrą pavainimų erdvę</string>
+    <string name="requester_summary">Root sesijos paveldės prašytojų pavadinimų erdvę</string>
+    <string name="isolate_summary">Kiekviena root sesija turės savo izoliuotą pavadinimų erdvę</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk naujinimai</string>
+    <string name="progress_channel">Progreso pranešimai</string>
+    <string name="updated_channel">Naujinimas baigtas</string>
+    <string name="download_complete">Atsisiuntimas baigtas</string>
+    <string name="download_file_error">Klaida atsisiunčiant failą</string>
+    <string name="magisk_update_title">Prieinamas Magisk naujinimas!</string>
+    <string name="updated_title">Magisk atnaujintas</string>
+    <string name="updated_text">Bakstelėkite, kad atidarytumėte programėlę</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Taip</string>
+    <string name="no">Ne</string>
+    <string name="repo_install_title">Įdiegimas %1$s %2$s(%3$d)</string>
+    <string name="download">Atsisiųsti</string>
+    <string name="reboot">Paleisti iš naujo</string>
+    <string name="release_notes">Laidos informacija</string>
+    <string name="flashing">Diegiama…</string>
+    <string name="done">Baigta!</string>
+    <string name="failure">Nepavyko!</string>
+    <string name="open_link_failed_toast">Nerasta programėlių nuorodos atidarymui</string>
+    <string name="complete_uninstall">Visiškas pašalinimas</string>
+    <string name="restore_img">Atkurti vaizdą</string>
+    <string name="restore_img_msg">Atkuriama…</string>
+    <string name="restore_done">Atkūrimas baigtas!</string>
+    <string name="restore_fail">Nėra atsarginės kopijos!</string>
+    <string name="setup_fail">Sąranka nepavyko</string>
+    <string name="env_fix_title">Reikalinga išplėstinė sąranka</string>
+    <string name="env_fix_msg">Jūsų įrenginiui reikalinga išplėstinė sąranka, kad Magisk veiktų tinkamai. Norite tęsti ir įrenginį paleisti iš naujo?</string>
+    <string name="env_full_fix_msg">Jūsų įrenginiui reikia iš naujo įdiegti Magisk, kad jis veiktų tinkamai. Iš naujo įdiekite Magisk su programėle, atkūrimo režimas negali gauti teisingos įrenginio informacijos.</string>
+    <string name="setup_msg">Vykdoma Running aplinkos sąranka…</string>
+    <string name="unsupport_magisk_title">Nepalaikoma Magisk versija</string>
+    <string name="unsupport_magisk_msg">Ši programėlės versija nepalaiko Magisk versijų, žemesnių už %1$s.\n\nProgramėlė veiks taip, lyg Magisk yra neįdiegtas. Kuo greičiau atnaujinkite Magisk.</string>
+    <string name="unsupport_general_title">Nenormali būsena</string>
+    <string name="unsupport_system_app_msg">Šios programėlės vykdymas kaip sistemos programėlės yra nepalaikomas. Nustatykite ją atgal į naudotojo programėlę.</string>
+    <string name="unsupport_other_su_msg">Aptiktas dvejetainis failas \"su\" ne iš Magisk. Pašalinkite pašalinį root teisių tiekėją ir/arba iš naujo įdiekite Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk yra įdiegtas išorinėje saugykloje. Perkelkite programėlę į vidinę saugyklą.</string>
+    <string name="external_rw_permission_denied">Suteikti prieigą prie saugyklos</string>
+    <string name="post_notifications_denied">Suteikti prieigą prie pranešimų</string>
+    <string name="install_unknown_denied">Suteikti prieigą prie įdiegimo iš nežinomų šaltinių</string>
+    <string name="app_not_found">Nerasta programėlė, galinti atlikti šį veiksmą</string>
+    <string name="reboot_apply_change">Paleiskite iš naujo, kad pritaikytumėte pakeitimus</string>
+    <string name="review_android_backup">Atsarginės kopijos ir perkėlimas</string>
+    <string name="review_android_backup_summary">„Android“ planuoja kopijavimą ir valdo perkėlimą. Išjungus išvaizdos nuostatos lieka telefone. Senos kopijos gali likti debesyje.</string>
+
+    <string name="not_installed">Neįdiegta</string>
+    <string name="reinstall">Įdiegti iš naujo</string>
+    <string name="patch_image">Pasikeiskite firmware arba diskų vaizdu</string>
+    <string name="patch_image_msg">Paslaugų formatų ir rezultatų palaikymas\n• <b>Atkurimo ar atkurimo vaizdas (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Sistemos atnaujinimas arba gamyklos paketas (.zip, payload.bin)</b> — Įrankis ištraukiamas ir keičiamas → .img\n• <b>Odin · Įrenginiai (.tar)</b> — Archyvo viduje esančio paveikslo pakeitimas → .tar\n• <b>Googlebook · Atkurimas (.bin, .zip)</b> — Rezultatas išsaugotas kaip failas arba įrašytas į USB diską (.bin / USB)</string>
+    <string name="select_from_storage">Pasirink iš saugojimo</string>
+    <string name="download_dialog_title">Įveskite vaizdo adresą (URL)</string>
+    <string name="download_dialog_msg">OTA · Visa sistemos atnaujinimas arba gamyklos vaizdas</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Atsisiųsti naujausią atkūrimo vaizdą</string>
+    <string name="download_pixel_factory_image">Pixel · Atsisiųsti naujausią gamyklos vaizdą</string>
+    <string name="output_destination">Kur išsaugoti rezultatą</string>
+    <string name="save_to_file">Paslaikyti į failą</string>
+    <string name="no_usb_drive_found">Nėra USB diskų.</string>
+    <string name="usb_overwrite_warning">Visi pasirinkto USB disko duomenys bus visam laikui ištrinti.</string>
+    <string name="restrict">Prieigos apribojimas</string>
+    <string name="superuser_grant">Paslaugoti prieigą prie superlanko</string>
+    <string name="su_legacy_cmd">Įstojimas, nepalaikoma komandos linija.</string>
+    <string name="notification">Pranešimas</string>
+    <string name="back">Atgal</string>
+    <string name="log_save_failed">Nesugebėjo išsaugoti žurnalo</string>
+    <string name="target_pid">PID · Taikantį proceso ID %s</string>
+    <string name="selinux_context">SELinux · Saugumo kontekstas %s</string>
+    <string name="supp_group">Papildoma grupė · %s</string>
+    <string name="granted">Leista</string>
+    <string name="denied">Atmesta</string>
+    <string name="sort_by_name">Sortiruoti pagal pavadinimą</string>
+    <string name="sort_by_package_name">Sortiruoti pagal pakuotės pavadinimą</string>
+    <string name="sort_by_install_time">Sortiruoti pagal įrengimo laiką</string>
+    <string name="sort_by_update_time">Sortiruoti pagal atnaujinimo laiką</string>
+    <string name="sort_reverse">Įsakymas atšaukti</string>
+    <string name="menu_sort">Rikiuoti</string>
+    <string name="reboot_safe_mode">Saugi režimas</string>
+    <string name="module_action">Veiksmas</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">Naudotojo autentifikacija</string>
+    <string name="settings_su_auth_summary">Įsitikinkite savo tapatybę, kai prašoma prieigos prie superlanko.</string>
+    <string name="settings_su_auth_insecure">Įtaisyje nėra konfigūruotas autentifikavimo metodas</string>
+    <string name="settings_su_restrict_title">Apribokite superlankių naudotojų privilegijas</string>
+    <string name="settings_su_restrict_summary">Pagal numatomą nustatymą apriboti naujus superlankių programų naudojimą. Įvertinkite, dauguma programų nustoja veikti, tik jei suprasite pasekmes.</string>
+    <string name="settings_color_mode">spalvų režimas</string>
+    <string name="color_mode_system">Sistema</string>
+    <string name="color_mode_light">Šviesi</string>
+    <string name="color_mode_dark">Tamsi</string>
+    <string name="color_mode_monet_system">Monet (Sistema)</string>
+    <string name="color_mode_monet_light">Monet (Šviesi)</string>
+    <string name="color_mode_monet_dark">Monet (Tamsi)</string>
+    <string name="settings_random_name_title">Naudokite atsitiktinį failų pavadinimą</string>
+    <string name="settings_random_name_description">Naudokite modifikuotus vaizdus ir archyvus atsitiktiniu failų pavadinimu.</string>
+    <string name="su_notification_channel">Informacijos apie naudotojus</string>
+    <string name="su_notification_granted_title">Superuser · Leista</string>
+    <string name="su_notification_denied_title">Superuser · Atmesta</string>
+    <string name="enabled">Įjungta</string>
+    <string name="disabled">Išjungta</string>
+    <string name="close">Užverti</string>
+    <string name="done_action">Įgyvendintas veiksmas · %1$s</string>
+    <string name="running_exit_title">Darbo procesas</string>
+    <string name="running_exit_msg">Ar norite išeiti?</string>
+    <string name="review_clear">Išvalyti visą žurnalą %1$s, įskaitant filtrų paslėptus įrašus?</string>
+    <string name="review_raw">Visame žurnale gali būti tapatybės duomenų, failų kelių, aplinkos kintamųjų ir privačių žinučių. Prieš bendrindami patikrinkite.</string>
+    <string name="review_summary">Viso įkelto žurnalo santraukoje pateikiamas tik „Android“ API lygis ir įrašų skaičius.</string>
+    <string name="review_private">Naudokite santrauką</string>
+    <string name="review_full">Parodykite visą įrašą</string>
+    <string name="review_search">Pažiūrėkite į žurnalistiką</string>
+    <string name="review_all">Rodyti viską</string>
+    <string name="review_warnings">Įstatymai ir klaidos</string>
+    <string name="review_title">Parodos ir diagnostikos</string>
+    <string name="review_black">Naudokite juodą fone tamsiame režime</string>
+    <string name="review_contrast">Aukšto kontrasto fone</string>
+    <string name="review_motion">Sumažinti įrankių animacijas</string>
+    <string name="review_compact">Paslėpti statusą pagrindiniame ekrane</string>
+    <string name="review_size">Teksto dydis ir kontaktinė sritis</string>
+    <string name="review_scope">Išsaugomos tik penkios nurodytos išvaizdos nuostatos be leidimų ir paskyros duomenų.</string>
+    <string name="review_backup">Paslaikyti ekranų nustatymus</string>
+    <string name="review_restore">Atkurti ekranų nustatymus</string>
+    <string name="review_history">Paskutiniai penki pakeitimai</string>
+    <string name="review_empty">Nėra įrašų</string>
+    <string name="review_hash">Tikrinti failo SHA-256</string>
+    <string name="review_expected">Numatoma SHA-256 reikšmė</string>
+    <string name="review_match">Kontrolinės sumos sutampa</string>
+    <string name="review_mismatch">Kontrolinės sumos skiriasi</string>
+    <string name="review_monitor">Vietinės diagnostikos</string>
+    <string name="review_help">Pagalba</string>
+    <string name="review_help_text">Palyginkite SHA-256 su patikima leidėjo reikšme. Sutapimas negarantuoja failo saugumo. Matuojama tik „Java“ kaupo atmintis. Norėdami pranešti apie problemą, atverkite žurnalus ir išsaugokite santrauką.</string>
+    <string name="review_cleanup">Pašalinti senas laidų pastabas</string>
+    <string name="review_cleanup_hint">Pašalinti iš podėlio senesnes nei 30 dienų laidų pastabas? Šio veiksmo negalėsite atšaukti.</string>
+    <string name="review_failed">Operacija nesulaužė, patikrinkite leidimus ir failų formatą.</string>
+    <string name="review_saved">Paslauginti ekranų nustatymus</string>
+    <string name="review_finished">Išvalymas baigtas</string>
+    <string name="review_api">Išėjimo istorija reikalauja \"Android 11\" ar vėlesnės versijos.</string>
+    <string name="review_crash">Programos strigtis</string>
+    <string name="review_space">Laisva vieta vidinėje saugykloje · %1$d MiB</string>
+    <string name="review_low">Liko mažiau nei 500 MiB.</string>
+    <string name="review_heap">Panaudota „Java“ kaupo atmintis · %1$d MiB</string>
+    <string name="review_exits">Strigtys ir užstrigimai per paskutinius dešimt programos uždarymų</string>
+    <string name="start_slow">Pradėti užtrunka ilgiau nei įprastai. Gali palaukti arba uždaryti programą.</string>
+    <string name="start_failed">Paraiškė nesukartė. Paklausyk dar kartą arba uždaryk.</string>
+    <string name="start_retry">Bandyti dar kartą</string>
+    <string name="log_operation_failed">Negaliu perskaityti ar išvalyti žurnalo.</string>
+</resources>

@@ -1,0 +1,307 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Mòduls</string>
+    <string name="superuser">Superusuari</string>
+    <string name="logs">Registre</string>
+    <string name="settings">Configuració</string>
+    <string name="install">Instal·lar</string>
+    <string name="section_home">Inici</string>
+    <string name="section_theme">Temes</string>
+
+    <!--Home-->
+    <string name="no_connection">Connexió no disponible</string>
+    <string name="app_changelog">Registre de canvis</string>
+    <string name="loading">Carregant…</string>
+    <string name="update">Actualització</string>
+    <string name="not_available">N/A</string>
+    <string name="hide">Amagar</string>
+    <string name="home_package">Paquet</string>
+    <string name="home_app_title">App</string>
+
+    <string name="home_notice_content">Descarregui Magisk NOMÉS des de la pàgina oficial de GitHub. Fitxers d\'altres fonts desconegudes poden ser maliciosos!</string>
+    <string name="home_support_title">Doni suport</string>
+    <string name="home_item_source">Codi font</string>
+    <string name="home_support_content">Magisk és, i sempre serà, gratis i codi lliure. De totes maneres, pot mostrar el seu interès fent una petita donació.</string>
+    <string name="home_installed_version">Instal·lat</string>
+    <string name="home_latest_version">Última</string>
+    <string name="invalid_update_channel">Canal d\'actualització invàlid</string>
+    <string name="uninstall_magisk_title">Desinstal·lar Magisk</string>
+    <string name="uninstall_magisk_msg">Tots els mòduls seran desactivats i eliminats! L\'accés d\'arrel s\'eliminarà i, possiblement, xifrarà totes les dades (si no estan ja xifrades).</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Mantenir el xifrat forçat</string>
+    <string name="keep_dm_verity">Mantenir AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Mode de Recuperació</string>
+    <string name="install_options_title">Opcions</string>
+    <string name="install_method_title">Mètode</string>
+    <string name="install_next">Següent</string>
+    <string name="install_start">Endavant</string>
+    <string name="manager_download_install">Premi per baixar i instal·lar</string>
+    <string name="direct_install">Instal·lació directa (Recomanat)</string>
+    <string name="install_inactive_slot">Instal·la a la ranura inactiva (Després d\'una OTA)</string>
+    <string name="install_inactive_slot_msg">El teu dispositiu serà FORÇAT a arrancar en l\'actual ranura inactiva després del reinici!\nUtilitza aquesta opció NOMÉS quan l\'OTA s\'hagi fet.\nContinuar?</string>
+    <string name="setup_title">Instal·lació addicional</string>
+    <string name="reboot_delay_toast">Reinici en 5 segons…</string>
+    <string name="flash_screen_title">Instal·lació</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Denegar</string>
+
+    <string name="grant">Permetre</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">Permesos els drets de superusuari de %1$s</string>
+    <string name="su_deny_toast">Denegats els drets de superusuari de %1$s</string>
+    <string name="su_snack_grant">Drets de superusuari de %1$s permesos</string>
+    <string name="su_snack_deny">Drets de superusuari de %1$s denegats</string>
+    <string name="su_snack_notif_on">Notificacions de %1$s habilitades</string>
+    <string name="su_snack_notif_off">Notificacions de %1$s deshabilitades</string>
+    <string name="su_snack_log_on">Registres de %1$s habilitats</string>
+    <string name="su_snack_log_off">Registres de %1$s deshabilitats</string>
+    <string name="su_revoke_title">Revocar?</string>
+    <string name="su_revoke_msg">Confirmi per revocar drets de %1$s</string>
+    <string name="toast">Avís</string>
+    <string name="none">Cap</string>
+
+    <string name="superuser_toggle_notification">Notificacions</string>
+    <string name="superuser_toggle_revoke">Revocar</string>
+    <string name="superuser_policy_none">Cap aplicació ha demanat permisos de superusuari.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">No hi ha cap registre. Provi d\'utilitzar aplicacions que requereixen permisos de superusuari.</string>
+    <string name="log_data_magisk_none">Els registres de Magisk estan buits. Això és estrany.</string>
+    <string name="menuSaveLog">Desar registre</string>
+    <string name="menuClearLog">Netejar registre ara</string>
+    <string name="logs_cleared">Registre netejat correctament.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">UID de l\'objectiu: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!-- MagiskHide -->
+    <string name="show_system_app">Mostra aplicacions del sistema</string>
+    <string name="show_os_app">Mostra aplicacions del SO</string>
+    <string name="hide_filter_hint">Filtra per nom</string>
+    <string name="hide_search">Cerca</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(No hi ha informació)</string>
+    <string name="reboot_userspace">Reinici suau</string>
+    <string name="reboot_recovery">Reiniciar en Mode Recuperació</string>
+    <string name="reboot_bootloader">Reiniciar en Mode Bootloader</string>
+    <string name="reboot_download">Reiniciar en Mode Download</string>
+    <string name="reboot_edl">Reiniciar a EDL</string>
+    <string name="module_version_author">%1$s per %2$s</string>
+    <string name="module_state_remove">Eliminar</string>
+    <string name="module_state_restore">Recuperar</string>
+    <string name="module_action_install_external">Instal·lar des de l\'emmagatzematge</string>
+    <string name="update_available">Actualització Disponible</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Mode del tema</string>
+    <string name="settings_dark_mode_message">Seleccioni el mode que més s\'adeqüi al seu estil!</string>
+    <string name="settings_dark_mode_light">Sempre clar</string>
+    <string name="settings_dark_mode_system">Seguir al sistema</string>
+    <string name="settings_dark_mode_dark">Sempre fosc</string>
+    <string name="settings_download_path_title">Directori de baixades</string>
+    <string name="settings_download_path_message">Els arxius es desaran a %1$s</string>
+    <string name="language">Idioma</string>
+    <string name="system_default">(Idioma del sistema)</string>
+    <string name="settings_check_update_title">Comprovar Actualitzacions</string>
+    <string name="settings_check_update_summary">Comprovar periòdicament en segon pla si existeixen actualitzacions</string>
+    <string name="settings_update_channel_title">Canal d\'Actualitzacions</string>
+    <string name="settings_update_stable">Estable</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Canal personalitzat</string>
+    <string name="settings_update_custom_msg">Inserta un URL personalitzada</string>
+    <string name="settings_hosts_title">Systemless Hosts</string>
+    <string name="settings_hosts_summary">Suport per aplicacions tipus Adblock fora de la partició del sistema</string>
+    <string name="settings_hosts_toast">Agregat el mòdul Systemless Hosts</string>
+    <string name="superuser_notification">Notificació de superusuari</string>
+
+
+    <string name="settings_customization">Personalització</string>
+    <string name="settings_doh_title">DNS sobre HTTPS</string>
+    <string name="settings_doh_description">Solució per enverinament de DNS en algunes nacions</string>
+
+    <string name="multiuser_mode">Mode Multiusuari</string>
+    <string name="settings_owner_only">Només Administrador del Dispositiu</string>
+    <string name="settings_owner_manage">Administrador del Dispositiu</string>
+    <string name="settings_user_independent">Usuari Independent</string>
+    <string name="owner_only_summary">Només l\'administrador té accés d\'arrel</string>
+    <string name="owner_manage_summary">Només l\'administrador pot supervisar l\'accés d\'arrel i rebre sol·licituds d\'altres usuaris</string>
+    <string name="user_independent_summary">Tots els usuaris tenen separades les seves pròpies regles d\'arrel</string>
+
+    <string name="mount_namespace_mode">Muntar Namespace </string>
+    <string name="settings_ns_global">Namespace Global</string>
+    <string name="settings_ns_requester">Heretar Namespace</string>
+    <string name="settings_ns_isolate">Aïllar Namespace</string>
+    <string name="global_summary">Totes les sessions d\'arrel utilitzen el suport Namespace Global</string>
+    <string name="requester_summary">Les sessions d\'arrel heretaran les peticions Namespace</string>
+    <string name="isolate_summary">Totes les sessions d\'arrel tindran la seva pròpia Namespace</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Actualització de Magisk</string>
+    <string name="progress_channel">Notificacions de progrés</string>
+    <string name="download_complete">Baixada completada</string>
+    <string name="download_file_error">Error en baixar l\'arxiu</string>
+    <string name="magisk_update_title">Actualització de Magisk disponible!</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="repo_install_title">Instal·lar %1$s %2$s(%3$d)</string>
+    <string name="download">Baixar</string>
+    <string name="reboot">Reiniciar</string>
+    <string name="release_notes">Notes de llançament</string>
+    <string name="flashing">Arranjament…</string>
+    <string name="done">Fet!</string>
+    <string name="failure">Fallit</string>
+    <string name="open_link_failed_toast">No s\'ha trobat una aplicació per obrir l\'enllaç</string>
+    <string name="complete_uninstall">Desinstal·lació completa</string>
+    <string name="restore_img">Restaura imatges</string>
+    <string name="restore_img_msg">Restaurant…</string>
+    <string name="restore_done">Restauració feta!</string>
+    <string name="restore_fail">La còpia de seguretat de Estock no existeix!</string>
+    <string name="setup_fail">Instal·lació fallida</string>
+    <string name="env_fix_title">Es requereix instal·lació addicional</string>
+    <string name="env_fix_msg">El teu dispositiu necessita instal·lació addicional per Magisk per funcionar correctament. Es baixarà el ZIP d\'instal·lació de Magisk, vol procedir a la instal·lació ara?</string>
+    <string name="setup_msg">S\'està executant la configuració de l\'entorn…</string>
+    <string name="unsupport_magisk_title">Versió de Magisk incompatible</string>
+    <string name="unsupport_magisk_msg">Aquesta versió de Magisk Manager no suporta versions de Magisk més petites que la %1$s.\n\nL\'aplicació es comportarà com si Magisk no estigués instal·lat, si us plau actualitzi Magisk com més aviat millor.</string>
+    <string name="external_rw_permission_denied">Ha de donar permís d\'emmagatzematge per activar aquesta funcionalitat</string>
+    <string name="app_not_found">No s\'ha trobat una aplicació per emprar aquesta acció</string>
+
+    <string name="review_android_backup">Còpia de seguretat i transferència</string>
+    <string name="review_android_backup_summary">Android programa les còpies i gestiona la transferència. Si desactives aquesta opció, els ajustos de visualització es conserven al telèfon. Les còpies anteriors poden quedar al núvol.</string>
+
+    <string name="denylist">DenyList</string>
+    <string name="not_installed">No instal·lat</string>
+    <string name="reinstall">Torna a instal·lar</string>
+    <string name="home_follow_title">Seguim-nos</string>
+    <string name="patch_image">Modificar firmware o imatge de disc</string>
+    <string name="patch_image_msg">Formates i resultats de fitxer suportats\n• <b>Imatge de arrancament o recuperació (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Actualització del sistema o paquete d\'empresa (.zip, payload.bin)</b> — L\'imatge es extracta i es modifica. Format de sortida → .img\n• <b>Odin · Programari de fixació (.tar)</b> — L\' imatge dins de l\'arxiu s\'ha modificat. Format de sortida → .tar\n• <b>Googlebook · Imatge de recuperació (.bin, .zip)</b> — El resultat es guarda com a fitxer o escrit en una unitat USB (.bin / USB)</string>
+    <string name="select_from_storage">Seleccionar des del seu emmagatzematge</string>
+    <string name="download_dialog_title">Introdueix l\'URL de la imatge</string>
+    <string name="download_dialog_msg">OTA · Actualització completa del sistema o imatge de l\'empresa</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Descarrega l\'última imatge de recuperació</string>
+    <string name="download_pixel_factory_image">Pixel · Descarrega l\'última imatge de la fàbrica</string>
+    <string name="output_destination">On guardar el resultat</string>
+    <string name="save_to_file">Escondeix en un fitxer</string>
+    <string name="no_usb_drive_found">No hi ha cap drive USB detectat.</string>
+    <string name="usb_overwrite_warning">Se suprimiran permanentment totes les dades de la unitat USB seleccionada.</string>
+    <string name="restrict">Restringir l\'accés</string>
+    <string name="superuser_grant">Grant d\'accés a superusuari</string>
+    <string name="su_legacy_cmd">Avís, línia de comandament no suportada.</string>
+    <string name="notification">Notificació</string>
+    <string name="back">Enrere</string>
+    <string name="log_save_failed">No es va salvar el registre</string>
+    <string name="target_pid">PID · Identificació de procés objectiu %s</string>
+    <string name="selinux_context">SELinux · Contextu de seguretat %s</string>
+    <string name="supp_group">Grup addicional · %s</string>
+    <string name="granted">Permès</string>
+    <string name="denied">Denegat</string>
+    <string name="sort_by_name">Sort per nom</string>
+    <string name="sort_by_package_name">Sort per nom de paquete</string>
+    <string name="sort_by_install_time">Sort per temps d\'instal·lació</string>
+    <string name="sort_by_update_time">Sort per hora de actualització</string>
+    <string name="sort_reverse">Reverteix l\'ordre</string>
+    <string name="menu_sort">Ordena</string>
+    <string name="reboot_safe_mode">Mode segur</string>
+    <string name="module_action">Acció</string>
+    <string name="suspend_text_riru">Módul pausat perquè la següent característica està activada · %1$s</string>
+    <string name="suspend_text_zygisk">Modul pausat perquè la següent característica està desactivada · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · El mòdul no es pot carregar perquè és incompatible.</string>
+    <string name="module_empty">No s\'instal·la un mòdul</string>
+    <string name="confirm_install">%1$s — Vols instal·lar aquest mòdul?</string>
+    <string name="confirm_install_title">Confirma la instal·lació</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">Particules d\'aplicació en el procés del sistema (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">Aplicar la llista d\'exclusions (DenyList)</string>
+    <string name="settings_denylist_summary">Totes les modificacions realitzades per la sol·licitud seran anul·lades per als processos enumerats.</string>
+    <string name="settings_denylist_config_title">Configurar la llista d\'exclusions (DenyList)</string>
+    <string name="settings_denylist_config_summary">Seleccionar processos per afegir a la llista d\'exclusions</string>
+    <string name="settings_su_auth_title">Autenticació de l\'usuari</string>
+    <string name="settings_su_auth_summary">Verificar la seva identitat quan es sol·liciti l\'accés del superusuari.</string>
+    <string name="settings_su_auth_insecure">No s\'ha configurat cap mètode d\'autenticació en el dispositiu</string>
+    <string name="settings_su_restrict_title">Restringir els privilegis dels superusuari</string>
+    <string name="settings_su_restrict_summary">Restringir les noves aplicacions de superusuari per defecte. Avís, la majoria de les aplicacions deixaran de funcionar.</string>
+    <string name="settings_color_mode">Mode de color</string>
+    <string name="color_mode_system">Sistema</string>
+    <string name="color_mode_light">Clar</string>
+    <string name="color_mode_dark">Fosc</string>
+    <string name="color_mode_monet_system">Monet (Sistema)</string>
+    <string name="color_mode_monet_light">Monet (Clar)</string>
+    <string name="color_mode_monet_dark">Monet (Fosc)</string>
+    <string name="settings_random_name_title">Utilitzar un nom de fixiu aleat</string>
+    <string name="settings_random_name_description">Utilitzeu un nom de fitxer aleatòric per a les imatges i arxius modificats.</string>
+    <string name="updated_channel">Actualització completa</string>
+    <string name="su_notification_channel">Notificacions dels superusuari</string>
+    <string name="updated_title">Magisk · Actualització de la aplicació</string>
+    <string name="updated_text">Toca per obrir l\'aplicació</string>
+    <string name="su_notification_granted_title">Superuser · Permès</string>
+    <string name="su_notification_denied_title">Superuser · Denegat</string>
+    <string name="enabled">Activat</string>
+    <string name="disabled">Desactivat</string>
+    <string name="close">Tanca</string>
+    <string name="done_action">Acció completada · %1$s</string>
+    <string name="env_full_fix_msg">Reinstalar Magisk de l\'aplicació per assegurar que funciona correctament. El mode de recuperació no pot llegir la informació correcta del dispositiu.</string>
+    <string name="unsupport_general_title">Estat anormal</string>
+    <string name="unsupport_system_app_msg">Aquesta aplicació no pot funcionar com una aplicació de sistema. Reinstal·la com una aplicacion d\'usuari.</string>
+    <string name="unsupport_other_su_msg">Eliminar l\' altra aplicació superusuari o reinstal·lar Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk està instal·lat en el almacenament extern. Si us plau, traslladar l\'aplicació a l\'emmagatzematge intern.</string>
+    <string name="post_notifications_denied">Permet de notificacions de concessió per permetre aquesta funcionalitat</string>
+    <string name="install_unknown_denied">Permet la instal·lació d\'aplicacions desconegudes per permetre aquesta característica.</string>
+    <string name="reboot_apply_change">Reiniciar per aplicar canvis</string>
+    <string name="running_exit_title">Operació en curs</string>
+    <string name="running_exit_msg">L\'operació actual pot no acabar.</string>
+    <string name="review_clear">Vols esborrar tot el registre %1$s, incloses les entrades amagades pels filtres?</string>
+    <string name="review_raw">El registre complet pot contenir dades personals, camins, variables d’entorn i missatges privats. Revisa’l abans de compartir-lo.</string>
+    <string name="review_summary">El resum del registre carregat sencer només inclou el nivell d’API d’Android i el recompte d’entrades.</string>
+    <string name="review_private">Utilitzar el resum</string>
+    <string name="review_full">Mostre el registre complet</string>
+    <string name="review_search">Buscar en els registres</string>
+    <string name="review_all">Mostra-ho tot</string>
+    <string name="review_warnings">Avís i errors</string>
+    <string name="review_title">Display i diagnòstics</string>
+    <string name="review_black">Utilitzeu un fons negre en mode fosc</string>
+    <string name="review_contrast">Un fons de gran contrast</string>
+    <string name="review_motion">Reducir animacions de fitxes</string>
+    <string name="review_compact">Escondir la targeta d\'estat a l\'ecran d\'inici</string>
+    <string name="review_size">Dimensió del text i zona de toc</string>
+    <string name="review_scope">Només es desen els cinc ajustos de visualització anteriors, sense permisos ni dades de comptes.</string>
+    <string name="review_backup">Salvar configuracions de visualització</string>
+    <string name="review_restore">Restaurar la configuració de l\'afís</string>
+    <string name="review_history">Els últims cinc canvis</string>
+    <string name="review_empty">No hi ha entries</string>
+    <string name="review_hash">Comprova el SHA-256 del fitxer</string>
+    <string name="review_expected">SHA-256 esperat</string>
+    <string name="review_match">Les sumes de verificació coincideixen</string>
+    <string name="review_mismatch">Les sumes de verificació no coincideixen</string>
+    <string name="review_monitor">Diagnòstiques locals</string>
+    <string name="review_help">Ajuda</string>
+    <string name="review_help_text">Compara el SHA-256 amb el valor fiable de l’editor. Una coincidència no garanteix que el fitxer sigui segur. Només es mesura la memòria dinàmica de Java. Per informar d’un problema, obre els registres i desa un resum.</string>
+    <string name="review_cleanup">Esborra notes de versions antigues</string>
+    <string name="review_cleanup_hint">Vols suprimir de la memòria cau les notes de versions de fa més de 30 dies? No es pot desfer.</string>
+    <string name="review_failed">L\'operació no va funcionar, comprova els permisos i el format del fixi.</string>
+    <string name="review_saved">Configuracions d\'afirmació guardades</string>
+    <string name="review_finished">L\'esborració finalitzada</string>
+    <string name="review_api">L\'histori de sortida requereix Android 11 o més tard.</string>
+    <string name="review_crash">Fallada de l’aplicació</string>
+    <string name="review_space">Espai intern disponible · %1$d MiB</string>
+    <string name="review_low">Queden menys de 500 MiB.</string>
+    <string name="review_heap">Memòria dinàmica de Java utilitzada · %1$d MiB</string>
+    <string name="review_exits">Fallades i bloquejos en els deu darrers tancaments de l’aplicació</string>
+    <string name="start_slow">La inicialització dura més temps que de costum. Pots esperar o tancar l\'aplicació.</string>
+    <string name="start_failed">La aplicació no va començar.</string>
+    <string name="start_retry">Torna-ho a provar</string>
+    <string name="log_operation_failed">No podia llegir ni netejar el registre.</string>
+</resources>

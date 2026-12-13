@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Modulok</string>
+    <string name="superuser">Superuser</string>
+    <string name="logs">Naplók</string>
+    <string name="settings">Beállítások</string>
+    <string name="install">Telepítés</string>
+    <string name="section_home">Kezdőlap</string>
+    <string name="section_theme">Témák</string>
+    <string name="denylist">Tiltólista</string>
+
+    <!--Home-->
+    <string name="no_connection">Nincs elérhető kapcsolat</string>
+    <string name="app_changelog">Változási napló</string>
+    <string name="loading">Betöltés…</string>
+    <string name="update">Frissít</string>
+    <string name="not_available">N/A</string>
+    <string name="hide">Elrejt</string>
+    <string name="home_package">Csomag</string>
+    <string name="home_app_title">App</string>
+
+    <string name="home_notice_content">A Magisk-et CSAK a hivatalos GitHub oldalról töltsd le. Az ismeretlen forrásból származó fájlok rosszindulatúak lehetnek!</string>
+    <string name="home_support_title">Támogass minket</string>
+    <string name="home_follow_title">Kövess minket</string>
+    <string name="home_item_source">Forrás</string>
+    <string name="home_support_content">A Magisk ingyenes, nyílt forráskódú és mindig az is marad. Adományoddal azonban jelezheted, hogy törődsz vele.</string>
+    <string name="home_installed_version">Telepítve</string>
+    <string name="home_latest_version">Legújabb</string>
+    <string name="invalid_update_channel">Érvénytelen frissítési csatorna</string>
+    <string name="uninstall_magisk_title">A Magisk eltávolítása</string>
+    <string name="uninstall_magisk_msg">Az összes modul le lesz tiltva/eltávolítva!\nA root eltávolításra kerül!\nA Magisk használatával titkosítatlan belső tárhely újra titkosításra kerül!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Az erőltetett titkosítás megőrzése</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity megőrzése</string>
+    <string name="recovery_mode">Recovery mód</string>
+    <string name="install_options_title">Lehetőségek</string>
+    <string name="install_method_title">Módszer</string>
+    <string name="install_next">Tovább</string>
+    <string name="install_start">Hajrá</string>
+    <string name="manager_download_install">Nyomd a letöltéshez és telepítéshez</string>
+    <string name="direct_install">Közvetlen telepítés (ajánlott)</string>
+    <string name="install_inactive_slot">Telepítés inaktív slot-ba (OTA után)</string>
+    <string name="install_inactive_slot_msg">Eszközöd újraindítás után KÉNYSZERÍTVE az aktuális inaktív slot-ból indulásra!\nEzt az opciót csak az OTA befejezése után használd.\nFolytatod?</string>
+    <string name="setup_title">További beállítások</string>
+    <string name="reboot_delay_toast">Újraindítás 5 másodpercen belül…</string>
+    <string name="flash_screen_title">Telepítés</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Elutasít</string>
+
+    <string name="grant">Megenged</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s - Superuser jogokat kapott</string>
+    <string name="su_deny_toast">%1$s - Superuser jogok megtagadva</string>
+    <string name="su_snack_grant">%1$s - Superuser jogok megadva</string>
+    <string name="su_snack_deny">%1$s - Superuser jogok megtagadva</string>
+    <string name="su_snack_notif_on">%1$s értesítései bekapcsolva</string>
+    <string name="su_snack_notif_off">%1$s értesítései kikapcsolva</string>
+    <string name="su_snack_log_on">%1$s naplózása bekapcsolva</string>
+    <string name="su_snack_log_off">%1$s naplózása kikapcsolva</string>
+    <string name="su_revoke_title">Visszavonod?</string>
+    <string name="su_revoke_msg">Erősítsd meg %1$s Superuser jogainak visszavonását</string>
+    <string name="toast">Felbukkanó</string>
+    <string name="none">Egyik sem</string>
+
+    <string name="superuser_toggle_notification">Értesítések</string>
+    <string name="superuser_toggle_revoke">Visszavonás</string>
+    <string name="superuser_policy_none">Még egyetlen alkalmazás sem kért Superuser engedélyt.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Nincs naplózás, próbáld többet használni a root alkalmazásokat</string>
+    <string name="log_data_magisk_none">A Magisk naplók üresek, ez furcsa</string>
+    <string name="menuSaveLog">Napló mentés</string>
+    <string name="menuClearLog">Napló törlése most</string>
+    <string name="logs_cleared">A napló sikeresen törölve</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Cél UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Rendszerappok megjelenítése</string>
+    <string name="show_os_app">OS-appok megjelenítése</string>
+    <string name="hide_filter_hint">Szűrés névre</string>
+    <string name="hide_search">Keresés</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Nincs információ)</string>
+    <string name="reboot_userspace">Lágy újraindítás</string>
+    <string name="reboot_recovery">Újraindítás - Recovery</string>
+    <string name="reboot_bootloader">Újraindítás - Bootloader</string>
+    <string name="reboot_download">Újraindítás - Download</string>
+    <string name="reboot_edl">Újraindítás - EDL</string>
+    <string name="module_version_author">%1$s / %2$s</string>
+    <string name="module_state_remove">Eltávolít</string>
+    <string name="module_state_restore">Visszaállít</string>
+    <string name="module_action_install_external">Telepítés tárhelyről</string>
+    <string name="update_available">Frissítés érhető el</string>
+    <string name="suspend_text_riru">A modul felfüggesztve, mert a %1$s engedélyezve van</string>
+    <string name="suspend_text_zygisk">A modul felfüggesztve, mert a %1$s nincs engedélyezve</string>
+    <string name="zygisk_module_unloaded">A Zygisk modul nem lett betöltve inkompatibilitás miatt</string>
+    <string name="module_empty">Nincs telepített modul</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Téma mód</string>
+    <string name="settings_dark_mode_message">Válaszd ki a stílusodhoz leginkább illő módot!</string>
+    <string name="settings_dark_mode_light">Mindig világos</string>
+    <string name="settings_dark_mode_system">Rendszer követése</string>
+    <string name="settings_dark_mode_dark">Mindig sötét</string>
+    <string name="settings_download_path_title">Letöltési útvonal</string>
+    <string name="settings_download_path_message">A fájlok a következő helyre kerülnek: %1$s</string>
+    <string name="language">Nyelv</string>
+    <string name="system_default">(Rendszer nyelve)</string>
+    <string name="settings_check_update_title">Frissítések ellenőrzése</string>
+    <string name="settings_check_update_summary">Rendszeresen ellenőrzi a frissítéseket a háttérben</string>
+    <string name="settings_update_channel_title">Frissítési csatorna</string>
+    <string name="settings_update_stable">Stabil</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Egyéni</string>
+    <string name="settings_update_custom_msg">Adj meg egy egyéni csatorna URL-t</string>
+    <string name="settings_zygisk_summary">Futtassa a Magisk egyes részeit a zigóta démonban</string>
+    <string name="settings_denylist_title">Tiltólista kényszerítés</string>
+    <string name="settings_denylist_summary">A tiltólistán lévő folyamatok minden Magisk módosítást visszaállítanak</string>
+    <string name="settings_denylist_config_title">Tiltólista konfigurálás</string>
+    <string name="settings_denylist_config_summary">Válaszd ki a tiltólistára felvenni kívánt folyamatokat</string>
+    <string name="settings_hosts_title">Systemless hosts</string>
+    <string name="settings_hosts_summary">Systemless hosts támogatás a hirdetésblokkoló alkalmazásokhoz</string>
+    <string name="settings_hosts_toast">Systemless hosts modul hozzáadva</string>
+    <string name="superuser_notification">Superuser értesítés</string>
+
+
+    <string name="settings_customization">Testreszabás</string>
+    <string name="settings_doh_title">DNS HTTPS-en keresztül</string>
+    <string name="settings_doh_description">Megoldás DNS-mérgezés esetén egyes országokban</string>
+
+    <string name="multiuser_mode">Többfelhasználós mód</string>
+    <string name="settings_owner_only">Csak az eszköz tulajdonosa</string>
+    <string name="settings_owner_manage">Az eszköz tulajdonosa kezeli</string>
+    <string name="settings_user_independent">Felhasználó-független</string>
+    <string name="owner_only_summary">Csak a tulajdonos rendelkezik root hozzáféréssel</string>
+    <string name="owner_manage_summary">Csak a tulajdonos kezelheti a root hozzáférést és fogadhatja a kéréseket</string>
+    <string name="user_independent_summary">Minden felhasználónak megvannak a saját, külön root szabályai</string>
+
+    <string name="mount_namespace_mode">Névtér felcsatolás módja</string>
+    <string name="settings_ns_global">Globális névtér</string>
+    <string name="settings_ns_requester">Örökölt névtér</string>
+    <string name="settings_ns_isolate">Elszigetelt névtér</string>
+    <string name="global_summary">Minden root szekció a globális csatolási névteret használja</string>
+    <string name="requester_summary">A root munkamenetek öröklik a kérelmező névterét</string>
+    <string name="isolate_summary">Minden root szekciónak saját, elszigetelt névtere lesz</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk frissítések</string>
+    <string name="progress_channel">Folyamat értesítések</string>
+    <string name="updated_channel">A frissítés kész</string>
+    <string name="download_complete">A letöltés kész</string>
+    <string name="download_file_error">Hiba a fájl letöltése közben</string>
+    <string name="magisk_update_title">Magisk frissítés érhető el!</string>
+    <string name="updated_title">A Magisk frissült</string>
+    <string name="updated_text">Érintsd az app megnyitásához</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Igen</string>
+    <string name="no">Nem</string>
+    <string name="repo_install_title">%1$s %2$s(%3$d) telepítése</string>
+    <string name="download">Letöltés</string>
+    <string name="reboot">Újraindítás</string>
+    <string name="release_notes">Kiadási jegyzetek</string>
+    <string name="flashing">Flashing…</string>
+    <string name="done">Kész!</string>
+    <string name="failure">Nem sikerült!</string>
+    <string name="open_link_failed_toast">Nem található alkalmazás a link megnyitásához</string>
+    <string name="complete_uninstall">Teljes eltávolítás</string>
+    <string name="restore_img">Image-ek visszaállítása</string>
+    <string name="restore_img_msg">Visszaállítás…</string>
+    <string name="restore_done">A helyreállítás megtörtént!</string>
+    <string name="restore_fail">Stock mentés nem létezik!</string>
+    <string name="setup_fail">A beállítás nem sikerült</string>
+    <string name="env_fix_title">További beállítást igényel</string>
+    <string name="env_fix_msg">A Magisk megfelelő működéséhez az eszközön további beállításokra van szükség. Folytatod és újraindítod?</string>
+    <string name="setup_msg">Futási környezet beállítása…</string>
+    <string name="unsupport_magisk_title">Nem támogatott Magisk verzió</string>
+    <string name="unsupport_magisk_msg">Az alkalmazás ezen verziója nem támogatja a %1$s-nál régebbi Magisk-verziókat.\n\nAz alkalmazás úgy fog viselkedni, mintha nem lenne telepítve a Magisk. A lehető leghamarabb frissítsd a Magisk-et..</string>
+    <string name="unsupport_general_title">Rendellenes állapot</string>
+    <string name="unsupport_system_app_msg">Az alkalmazás rendszeralkalmazásként való futtatása nem támogatott. Állítsd vissza az alkalmazást felhasználói alkalmazássá.</string>
+    <string name="unsupport_other_su_msg">Nem a Magisktől származó \"su\" binárist észleltünk. Távolíts el minden konkurens gyökérmegoldást, és/vagy telepítsd újra a Magisk-et.</string>
+    <string name="unsupport_external_storage_msg">A Magisk külső tárhelyre van telepítve. Helyezd át az alkalmazást a belső tárhelyre.</string>
+    <string name="external_rw_permission_denied">Adj tárhely engedélyt a funkció használatához</string>
+    <string name="install_unknown_denied">Engedélyezd az "Ismeretlen alkalmazások telepítése" lehetőséget a funkció használatához</string>
+    <string name="app_not_found">Nem található alkalmazás ennek a műveletnek a kezelésére</string>
+    <string name="reboot_apply_change">A változtatások alkalmazásához indítsd újra</string>
+    <string name="review_android_backup">Biztonsági mentés és átvitel</string>
+    <string name="review_android_backup_summary">Az Android ütemezi a mentéseket és kezeli az átvitelt. Kikapcsoláskor a megjelenítési beállítások a telefonon maradnak. A korábbi mentések megmaradhatnak a felhőben.</string>
+
+    <string name="not_installed">Nincs telepítve</string>
+    <string name="reinstall">Újratelepítés</string>
+    <string name="patch_image">A firmware vagy a lemez kép módosítása</string>
+    <string name="patch_image_msg">Támogatott fájlformátumok és eredmények\n• <b>Lépés vagy helyreállítási kép (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Rendszerfrissítés vagy gyárcsomag (.zip, payload.bin)</b> — A kép kivonásra kerül és módosul → .img\n• <b>Odin · A készülék (.tar)</b> — A kép a felvételekben módosult → .tar\n• <b>Googlebook · Visszaállítási kép (.bin, .zip)</b> — A eredmény fájlként menthető meg vagy írható egy USB-meghajtóra (.bin / USB)</string>
+    <string name="select_from_storage">A tárolásból kiválasztott</string>
+    <string name="download_dialog_title">Adja be a kép URL-jét</string>
+    <string name="download_dialog_msg">OTA · Teljes rendszerfrissítés vagy gyárkép</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Letöltsd le a legújabb helyreállítási képet</string>
+    <string name="download_pixel_factory_image">Pixel · Letöltsd le a legújabb gyárképeket</string>
+    <string name="output_destination">A eredményeket hol tárolni</string>
+    <string name="save_to_file">Adatokat tárol</string>
+    <string name="no_usb_drive_found">Nem találtak USB-meghajtót.</string>
+    <string name="usb_overwrite_warning">A kiválasztott USB-meghajtó összes adata véglegesen törlődik.</string>
+    <string name="restrict">A hozzáférés korlátozása</string>
+    <string name="superuser_grant">A Superuser hozzáférés</string>
+    <string name="su_legacy_cmd">Figyelmeztetés, nem támogatott parancsnokság.</string>
+    <string name="notification">Értesítés</string>
+    <string name="back">Vissza</string>
+    <string name="log_save_failed">Nem sikerült megmenteni a naplót</string>
+    <string name="target_pid">PID · Célprocessziód %s</string>
+    <string name="selinux_context">SELinux · Biztonsági kontextus %s</string>
+    <string name="supp_group">További csoport · %s</string>
+    <string name="granted">Engedélyezve</string>
+    <string name="denied">Elutasítva</string>
+    <string name="sort_by_name">Név szerint sorolva</string>
+    <string name="sort_by_package_name">A csomagnév szerint sorolva</string>
+    <string name="sort_by_install_time">A telepítés idő szerint sorol</string>
+    <string name="sort_by_update_time">A frissítés idő szerint sorol</string>
+    <string name="sort_reverse">Vissza kell térni a sorrendet</string>
+    <string name="menu_sort">Rendezés</string>
+    <string name="reboot_safe_mode">Biztonságos mód</string>
+    <string name="module_action">Cselekmény</string>
+    <string name="confirm_install">%1$s — Szeretnéd telepíteni ezt a modulot?</string>
+    <string name="confirm_install_title">A telepítés megerősítése</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">Felhasználó hitelesítése</string>
+    <string name="settings_su_auth_summary">A személyiségét ellenőrizze, ha a felhasználó hozzáférését kérik.</string>
+    <string name="settings_su_auth_insecure">A készülékben nem állított be hitelesítési módszert</string>
+    <string name="settings_su_restrict_title">A szuperfelhasználó jogosultságainak korlátozása</string>
+    <string name="settings_su_restrict_summary">A rendszerben az új felhasználói alkalmazások szabványos korlátozása. A legtöbb alkalmazás nem működik, csak akkor engedélyezze, ha megérti a következményeket.</string>
+    <string name="settings_color_mode">Színező mód</string>
+    <string name="color_mode_system">Rendszer</string>
+    <string name="color_mode_light">Világos</string>
+    <string name="color_mode_dark">Sötét</string>
+    <string name="color_mode_monet_system">Monet (Rendszer)</string>
+    <string name="color_mode_monet_light">Monet (Világos)</string>
+    <string name="color_mode_monet_dark">Monet (Sötét)</string>
+    <string name="settings_random_name_title">Használjon egy véletlenszerű fájlnevet</string>
+    <string name="settings_random_name_description">Használjon egy véletlenszerű fájlnev a módosított képek és archívumok számára.</string>
+    <string name="su_notification_channel">A felügyeleti felhasználók értesítései</string>
+    <string name="su_notification_granted_title">Superuser · Engedélyezve</string>
+    <string name="su_notification_denied_title">Superuser · Elutasítva</string>
+    <string name="enabled">Bekapcsolva</string>
+    <string name="disabled">Kikapcsolva</string>
+    <string name="close">Bezárás</string>
+    <string name="done_action">Az intézkedés befejeződött · %1$s</string>
+    <string name="env_full_fix_msg">Újra telepítse a Magisk-ot a alkalmazásból, hogy biztosítson, hogy megfelelően működik. A helyreállítási mód nem olvassa el a megfelelő eszközinformációt.</string>
+    <string name="post_notifications_denied">Adási értesítések engedélye ennek a funkcionalitásnak a lehetővé tétele érdekében</string>
+    <string name="running_exit_title">A folyamatban lévő művelet</string>
+    <string name="running_exit_msg">A jelenlegi művelet talán nem ér véget.</string>
+    <string name="review_clear">Törli a teljes %1$s naplót a szűrőkkel elrejtett bejegyzésekkel együtt?</string>
+    <string name="review_raw">A teljes napló személyes adatokat, elérési utakat, környezeti változókat és privát üzeneteket tartalmazhat. Megosztás előtt ellenőrizze.</string>
+    <string name="review_summary">A teljes betöltött napló összesítése csak az Android API-szintjét és a bejegyzések számát tartalmazza.</string>
+    <string name="review_private">Használd a összefoglalót</string>
+    <string name="review_full">A teljes naplót mutassa</string>
+    <string name="review_search">Keressük a naplókat</string>
+    <string name="review_all">Összes megjelenítése</string>
+    <string name="review_warnings">Figyelmeztetések és hibák</string>
+    <string name="review_title">A kijelző és a diagnosztika</string>
+    <string name="review_black">Fekete háttérben a sötét módban</string>
+    <string name="review_contrast">A magas kontrasztú háttér</string>
+    <string name="review_motion">Csökkentse a táblák animációit</string>
+    <string name="review_compact">Elrejtse a status kártyát a belképernyőn</string>
+    <string name="review_size">A szöveg mérete és érintő terület</string>
+    <string name="review_scope">Csak a fenti öt megjelenítési beállítást mentjük, engedélyek és fiókadatok nélkül.</string>
+    <string name="review_backup">A kijelző beállításait tárolja</string>
+    <string name="review_restore">Visszaállítása a kijelző beállításai</string>
+    <string name="review_history">Az utolsó öt változás</string>
+    <string name="review_empty">Nem bejegyzések</string>
+    <string name="review_hash">Fájl SHA-256 értékének ellenőrzése</string>
+    <string name="review_expected">Várt SHA-256</string>
+    <string name="review_match">Az ellenőrző összegek egyeznek</string>
+    <string name="review_mismatch">Az ellenőrző összegek eltérnek</string>
+    <string name="review_monitor">Helyi diagnosztika</string>
+    <string name="review_help">Súgó</string>
+    <string name="review_help_text">Hasonlítsa össze a SHA-256 értékét a kiadó megbízható adatával. Az egyezés nem garantálja a fájl biztonságát. A mérés csak a Java-kupacra vonatkozik. Hibajelentéshez nyissa meg a naplókat, és mentse az összesítést.</string>
+    <string name="review_cleanup">Régi kiadási megjegyzések törlése</string>
+    <string name="review_cleanup_hint">Törli a 30 napnál régebbi kiadási megjegyzéseket a gyorsítótárból? Ez nem vonható vissza.</string>
+    <string name="review_failed">A művelet nem sikerült, ellenőrizze a jogosultságokat és a fájlformátumot.</string>
+    <string name="review_saved">Megtartott kijelző beállítások</string>
+    <string name="review_finished">A tisztítás befejeződött</string>
+    <string name="review_api">A kijárati történelemhez Android 11 vagy újabb szükséges.</string>
+    <string name="review_crash">Alkalmazásösszeomlás</string>
+    <string name="review_space">Szabad belső tárhely · %1$d MiB</string>
+    <string name="review_low">Kevesebb mint 500 MiB hely maradt.</string>
+    <string name="review_heap">Felhasznált Java-kupac · %1$d MiB</string>
+    <string name="review_exits">Összeomlások és lefagyások az alkalmazás utolsó tíz kilépésekor</string>
+    <string name="start_slow">A kezdés időtartama a szokásosnál hosszabb, várhatsz vagy bezárhatod az alkalmazást.</string>
+    <string name="start_failed">Az alkalmazás nem indult el. Próbálja meg újra, vagy zárja be.</string>
+    <string name="start_retry">Újra</string>
+    <string name="log_operation_failed">Nem tudtam olvasni vagy tisztítani a naplót.</string>
+</resources>

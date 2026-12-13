@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Moduli</string>
+    <string name="superuser">Mtumiaji mkuu</string>
+    <string name="logs">Kumbukumbu</string>
+    <string name="settings">Mipangilio</string>
+    <string name="install">Sakinisha</string>
+    <string name="section_home">Nyumbanik</string>
+    <string name="section_theme">Mandhari</string>
+    <string name="denylist">DenyList</string>
+
+    <!--Home-->
+    <string name="no_connection">Hakuna muunganisho unaopatikana</string>
+    <string name="app_changelog">Kumbukumbu</string>
+    <string name="loading">Loading…</string>
+    <string name="update">Sasisha</string>
+    <string name="not_available">Haipatikani</string>
+    <string name="hide">Ficha</string>
+    <string name="home_package">Kifurushi</string>
+    <string name="home_app_title">Programu</string>
+
+    <string name="home_notice_content">Download Magisk ONLY from the official GitHub page. Files from unknown sources can be malicious!</string>
+    <string name="home_support_title">Support Us</string>
+    <string name="home_item_source">Source</string>
+    <string name="home_support_content">Magisk is, and always will be, free, and open source. You can however show us that you care by making a donation.</string>
+    <string name="home_installed_version">Installed</string>
+    <string name="home_latest_version">Latest</string>
+    <string name="invalid_update_channel">Invalid Update Channel</string>
+    <string name="uninstall_magisk_title">Uninstall Magisk</string>
+    <string name="uninstall_magisk_msg">All modules will be disabled/removed!\nRoot will be removed!\nAny internal storage unencrypted through the use of Magisk will be re-encrypted!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Preserve force encryption</string>
+    <string name="keep_dm_verity">Preserve AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Recovery Mode</string>
+    <string name="install_options_title">Options</string>
+    <string name="install_method_title">Method</string>
+    <string name="install_next">Next</string>
+    <string name="install_start">Let\'s go</string>
+    <string name="manager_download_install">Press to download and install</string>
+    <string name="direct_install">Direct Install (Recommended)</string>
+    <string name="install_inactive_slot">Install to Inactive Slot (After OTA)</string>
+    <string name="install_inactive_slot_msg">Your device will be FORCED to boot to the current inactive slot after a reboot!\nOnly use this option after OTA is done.\nContinue?</string>
+    <string name="setup_title">Additional Setup</string>
+    <string name="reboot_delay_toast">Rebooting in 5 seconds…</string>
+    <string name="flash_screen_title">Installation</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Deny</string>
+
+    <string name="grant">Grant</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s was granted Superuser rights</string>
+    <string name="su_deny_toast">%1$s was denied Superuser rights</string>
+    <string name="su_snack_grant">Superuser rights of %1$s are granted</string>
+    <string name="su_snack_deny">Superuser rights of %1$s are denied</string>
+    <string name="su_snack_notif_on">Notifications of %1$s are enabled</string>
+    <string name="su_snack_notif_off">Notifications of %1$s are disabled</string>
+    <string name="su_snack_log_on">Logging of %1$s is enabled</string>
+    <string name="su_snack_log_off">Logging of %1$s is disabled</string>
+    <string name="su_revoke_title">Revoke?</string>
+    <string name="su_revoke_msg">Confirm to revoke %1$s Superuser rights</string>
+    <string name="toast">Toast</string>
+    <string name="none">None</string>
+
+    <string name="superuser_toggle_notification">Notifications</string>
+    <string name="superuser_toggle_revoke">Revoke</string>
+    <string name="superuser_policy_none">No apps have asked for Superuser permission yet.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">You\'re log-free, try using your root apps more</string>
+    <string name="log_data_magisk_none">Magisk logs are empty, that\'s weird</string>
+    <string name="menuSaveLog">Save log</string>
+    <string name="menuClearLog">Clear log now</string>
+    <string name="logs_cleared">Log successfully cleared</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Target UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Show system apps</string>
+    <string name="show_os_app">Show OS apps</string>
+    <string name="hide_filter_hint">Filter by name</string>
+    <string name="hide_search">Search</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(No info provided)</string>
+    <string name="reboot_userspace">Soft reboot</string>
+    <string name="reboot_recovery">Reboot to Recovery</string>
+    <string name="reboot_bootloader">Reboot to Bootloader</string>
+    <string name="reboot_download">Reboot to Download</string>
+    <string name="reboot_edl">Reboot to EDL</string>
+    <string name="module_version_author">%1$s by %2$s</string>
+    <string name="module_state_remove">Remove</string>
+    <string name="module_state_restore">Restore</string>
+    <string name="module_action_install_external">Install from storage</string>
+    <string name="update_available">Update Available</string>
+    <string name="suspend_text_riru">Module suspended because %1$s is enabled</string>
+    <string name="suspend_text_zygisk">Module suspended because %1$s is not enabled</string>
+    <string name="zygisk_module_unloaded">Zygisk module not loaded due to incompatibility</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Theme Mode</string>
+    <string name="settings_dark_mode_message">Select mode which best suits your style!</string>
+    <string name="settings_dark_mode_light">Always Light</string>
+    <string name="settings_dark_mode_system">Follow System</string>
+    <string name="settings_dark_mode_dark">Always Dark</string>
+    <string name="settings_download_path_title">Download path</string>
+    <string name="settings_download_path_message">Files will be saved to %1$s</string>
+    <string name="language">Language</string>
+    <string name="system_default">(System Default)</string>
+    <string name="settings_check_update_title">Check Updates</string>
+    <string name="settings_check_update_summary">Periodically check for updates in the background</string>
+    <string name="settings_update_channel_title">Update Channel</string>
+    <string name="settings_update_stable">Stable</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Custom</string>
+    <string name="settings_update_custom_msg">Insert a custom channel URL</string>
+    <string name="settings_zygisk_summary">Run parts of Magisk in the zygote daemon</string>
+    <string name="settings_denylist_title">Enforce DenyList</string>
+    <string name="settings_denylist_summary">Processes on the denylist will have all Magisk modifications reverted</string>
+    <string name="settings_denylist_config_title">Configure DenyList</string>
+    <string name="settings_denylist_config_summary">Select the processes to be included on the denylist</string>
+    <string name="settings_hosts_title">Systemless hosts</string>
+    <string name="settings_hosts_summary">Systemless hosts support for ad blocking apps</string>
+    <string name="settings_hosts_toast">Added systemless hosts module</string>
+    <string name="superuser_notification">Superuser Notification</string>
+
+
+    <string name="settings_customization">Customization</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">Workaround DNS poisoning in some nations</string>
+
+    <string name="multiuser_mode">Multiuser Mode</string>
+    <string name="settings_owner_only">Device Owner Only</string>
+    <string name="settings_owner_manage">Device Owner Managed</string>
+    <string name="settings_user_independent">User-Independent</string>
+    <string name="owner_only_summary">Only owner has root access</string>
+    <string name="owner_manage_summary">Only owner can manage root access and receive request prompts</string>
+    <string name="user_independent_summary">Each user has their own separate root rules</string>
+
+    <string name="mount_namespace_mode">Mount Namespace Mode</string>
+    <string name="settings_ns_global">Global Namespace</string>
+    <string name="settings_ns_requester">Inherit Namespace</string>
+    <string name="settings_ns_isolate">Isolated Namespace</string>
+    <string name="global_summary">All root sessions use the global mount namespace</string>
+    <string name="requester_summary">Root sessions will inherit their requester\'s namespace</string>
+    <string name="isolate_summary">Each root session will have its own isolated namespace</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk Updates</string>
+    <string name="progress_channel">Progress Notifications</string>
+    <string name="updated_channel">Update Complete</string>
+    <string name="download_complete">Download complete</string>
+    <string name="download_file_error">Error downloading file</string>
+    <string name="magisk_update_title">Magisk Update Available!</string>
+    <string name="updated_title">Magisk Updated</string>
+    <string name="updated_text">Tap to open app</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="repo_install_title">Install %1$s %2$s(%3$d)</string>
+    <string name="download">Download</string>
+    <string name="reboot">Reboot</string>
+    <string name="release_notes">Release notes</string>
+    <string name="flashing">Flashing…</string>
+    <string name="done">Done!</string>
+    <string name="failure">Failed!</string>
+    <string name="open_link_failed_toast">No app found to open the link</string>
+    <string name="complete_uninstall">Complete Uninstall</string>
+    <string name="restore_img">Restore Images</string>
+    <string name="restore_img_msg">Restoring…</string>
+    <string name="restore_done">Restoration done!</string>
+    <string name="restore_fail">Stock backup does not exist!</string>
+    <string name="setup_fail">Setup failed</string>
+    <string name="env_fix_title">Requires Additional Setup</string>
+    <string name="env_fix_msg">Your device needs additional setup for Magisk to work properly. Do you want to proceed and reboot?</string>
+    <string name="setup_msg">Running environment setup…</string>
+    <string name="unsupport_magisk_title">Unsupported Magisk Version</string>
+    <string name="unsupport_magisk_msg">This version of the app does not support Magisk versions lower than %1$s.\n\nThe app will behave as if no Magisk is installed, please upgrade Magisk as soon as possible.</string>
+    <string name="unsupport_general_title">Abnormal State</string>
+    <string name="unsupport_system_app_msg">Running this app as a system app is not supported. Please revert the app to a user app.</string>
+    <string name="unsupport_other_su_msg">A \"su\" binary not from Magisk has been detected. Please remove any competing root solution and/or reinstall Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk is installed to external storage. Please move the app to internal storage.</string>
+    <string name="external_rw_permission_denied">Grant storage permission to enable this functionality</string>
+    <string name="install_unknown_denied">Allow "install unknown apps" to enable this functionality</string>
+    <string name="app_not_found">No app found to handle this action</string>
+    <string name="reboot_apply_change">Reboot to apply changes</string>
+    <string name="review_android_backup">Kuhifadhi nakala na kuhamisha</string>
+    <string name="review_android_backup_summary">Android huratibu uhifadhi wa nakala na kudhibiti uhamisho. Ukizima chaguo hili, mipangilio ya mwonekano itabaki kwenye simu. Nakala za zamani zinaweza kubaki kwenye wingu.</string>
+
+    <string name="not_installed">Haijasakinishwa</string>
+    <string name="reinstall">Sakinisha tena</string>
+    <string name="home_follow_title">Tufuate</string>
+    <string name="patch_image">Badilisha firmware au picha ya diski</string>
+    <string name="patch_image_msg">Maumbizo na matokeo ya faili zinazoungwa mkono\n• <b>Picha ya kuanza au kupona (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Usanidi wa mfumo au mfuko wa kiwanda (.zip, payload.bin)</b> — Picha ni kuchukuliwa na kubadilishwa → .img\n• <b>Odin · Programu ya kudumu (.tar)</b> — Picha ndani ya kumbukumbu ni iliyopita → .tar\n• <b>Googlebook · Picha ya kupona (.bin, .zip)</b> — Matokeo ni kuhifadhiwa kama faili au kuandika kwenye gari USB (.bin / USB)</string>
+    <string name="select_from_storage">Chagua kutoka kuhifadhi</string>
+    <string name="download_dialog_title">Ingiza URL ya picha</string>
+    <string name="download_dialog_msg">OTA · update kamili ya mfumo au picha ya kiwanda</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Pakua picha ya mwisho ya kupona</string>
+    <string name="download_pixel_factory_image">Pixel · Pakua picha ya kiwanda ya karibuni</string>
+    <string name="output_destination">Ambapo kuhifadhi matokeo</string>
+    <string name="save_to_file">Hifadhi kwenye faili</string>
+    <string name="no_usb_drive_found">Hakuna gari la USB aligundua.</string>
+    <string name="usb_overwrite_warning">Data yote kwenye hifadhi ya USB iliyochaguliwa itafutwa kabisa.</string>
+    <string name="restrict">Kuzuia ufikiaji</string>
+    <string name="superuser_grant">Kutoa upatikanaji wa mtumiaji mkuu</string>
+    <string name="su_legacy_cmd">Onyo!</string>
+    <string name="notification">Arifa</string>
+    <string name="back">Rudi</string>
+    <string name="log_save_failed">Kushindwa kuhifadhi rekodi</string>
+    <string name="target_pid">PID · ID ya mchakato wa lengo %s</string>
+    <string name="selinux_context">SELinux · Mazingira ya usalama %s</string>
+    <string name="supp_group">Kundi la ziada · %s</string>
+    <string name="granted">Imeruhusiwa</string>
+    <string name="denied">Imekataliwa</string>
+    <string name="sort_by_name">Kufanyiwa marekebisho ya majina</string>
+    <string name="sort_by_package_name">Kugawanywa kwa jina la kifurushi</string>
+    <string name="sort_by_install_time">Kuamua kwa muda wa kufunga</string>
+    <string name="sort_by_update_time">Kuamua kwa muda wa update</string>
+    <string name="sort_reverse">Rudi nyuma</string>
+    <string name="menu_sort">Panga</string>
+    <string name="reboot_safe_mode">Njia salama</string>
+    <string name="module_action">Hatua</string>
+    <string name="module_empty">Hakuna moduli imewekwa</string>
+    <string name="confirm_install">%1$s — Je, unataka kufunga moduli hii?</string>
+    <string name="confirm_install_title">Uthibitisho wa ufungaji</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">Uthibitisho wa mtumiaji</string>
+    <string name="settings_su_auth_summary">Thibitisha utambulisho wako wakati wa superuser kupata ili kuomba.</string>
+    <string name="settings_su_auth_insecure">Hakuna njia ya uthibitisho imewekwa kwenye kifaa</string>
+    <string name="settings_su_restrict_title">Kupanua haki za mtumiaji mkuu</string>
+    <string name="settings_su_restrict_summary">Kuzuia programu mpya superuser kwa default. Onyo! Maombi mengi yataacha kufanya kazi.</string>
+    <string name="settings_color_mode">Njia ya rangi</string>
+    <string name="color_mode_system">Mfumo</string>
+    <string name="color_mode_light">Angavu</string>
+    <string name="color_mode_dark">Nyeusi</string>
+    <string name="color_mode_monet_system">Monet (Mfumo)</string>
+    <string name="color_mode_monet_light">Monet (Angavu)</string>
+    <string name="color_mode_monet_dark">Monet (Nyeusi)</string>
+    <string name="settings_random_name_title">Tumia jina la faili la random</string>
+    <string name="settings_random_name_description">Tumia jina la faili la random kwa picha na kumbukumbu zilizobadilishwa.</string>
+    <string name="su_notification_channel">Ujumbe wa watumiaji wa juu</string>
+    <string name="su_notification_granted_title">Superuser · Imeruhusiwa</string>
+    <string name="su_notification_denied_title">Superuser · Imekataliwa</string>
+    <string name="enabled">Imewashwa</string>
+    <string name="disabled">Imezimwa</string>
+    <string name="close">Funga</string>
+    <string name="done_action">Hatua imekamilika · %1$s</string>
+    <string name="env_full_fix_msg">Weka tena Magisk kutoka programu ili kuhakikisha kazi yake ni sahihi. Njia ya kupona haiwezi kusoma habari sahihi ya kifaa.</string>
+    <string name="post_notifications_denied">ruhusa ya kutoa taarifa ili kuwezesha utendaji huu</string>
+    <string name="running_exit_title">Operesheni inayoendelea</string>
+    <string name="running_exit_msg">Je, unataka kuondoka?</string>
+    <string name="review_clear">Ungependa kufuta kumbukumbu yote ya %1$s, pamoja na maingizo yaliyofichwa na vichujio?</string>
+    <string name="review_raw">Kumbukumbu kamili inaweza kuwa na taarifa za utambulisho, njia za faili, vigezo vya mazingira na ujumbe binafsi. Ikague kabla ya kushiriki.</string>
+    <string name="review_summary">Muhtasari wa kumbukumbu yote iliyopakiwa una kiwango cha API ya Android na idadi ya maingizo pekee.</string>
+    <string name="review_private">Tumia muhtasari</string>
+    <string name="review_full">Onyesha rekodi kamili</string>
+    <string name="review_search">Tafuta katika rekodi</string>
+    <string name="review_all">Onyesha zote</string>
+    <string name="review_warnings">Maonyo na makosa</string>
+    <string name="review_title">Kuonyesha na utambuzi</string>
+    <string name="review_black">Tumia background nyeusi katika mode giza</string>
+    <string name="review_contrast">Msingi wa tofauti kubwa</string>
+    <string name="review_motion">Kupunguza viwambo vya picha</string>
+    <string name="review_compact">Ficha ya hali kwenye screen ya nyumbani</string>
+    <string name="review_size">Ukubwa wa maandishi na eneo la kugusa</string>
+    <string name="review_scope">Mipangilio mitano tu ya mwonekano iliyo hapo juu huhifadhiwa, bila ruhusa au data ya akaunti.</string>
+    <string name="review_backup">Hifadhi mipangilio ya kuonyesha</string>
+    <string name="review_restore">Rudi kwenye mipangilio ya kuonyesha</string>
+    <string name="review_history">Mabadiliko matano ya mwisho</string>
+    <string name="review_empty">Hakuna vifungu</string>
+    <string name="review_hash">Kagua SHA-256 ya faili</string>
+    <string name="review_expected">SHA-256 inayotarajiwa</string>
+    <string name="review_match">Jumla za ukaguzi zinalingana</string>
+    <string name="review_mismatch">Jumla za ukaguzi zinatofautiana</string>
+    <string name="review_monitor">Utambuzi wa ndani</string>
+    <string name="review_help">Usaidizi</string>
+    <string name="review_help_text">Linganisha SHA-256 na thamani inayoaminika ya mchapishaji. Kulingana hakuhakikishi usalama wa faili. Kumbukumbu ya Java heap pekee hupimwa. Ili kuripoti tatizo, fungua kumbukumbu na uhifadhi muhtasari.</string>
+    <string name="review_cleanup">Futa maelezo ya matoleo ya zamani</string>
+    <string name="review_cleanup_hint">Ufute maelezo ya matoleo ya zaidi ya siku 30 kutoka kwenye akiba? Hatua hii haiwezi kutenduliwa.</string>
+    <string name="review_failed">Operesheni imeshindwa, angalia ruhusa na muundo wa faili.</string>
+    <string name="review_saved">Mipangilio ya kuonyesha iliyohifadhiwa</string>
+    <string name="review_finished">Kusafisha kukamilika</string>
+    <string name="review_api">Historia ya kutoka inahitaji Android 11 au baadaye.</string>
+    <string name="review_crash">Programu imeacha kufanya kazi</string>
+    <string name="review_space">Nafasi iliyobaki katika hifadhi ya ndani · %1$d MiB</string>
+    <string name="review_low">Nafasi iliyobaki ni chini ya 500 MiB.</string>
+    <string name="review_heap">Kumbukumbu ya Java heap iliyotumika · %1$d MiB</string>
+    <string name="review_exits">Kuacha kufanya kazi na kutokujibu katika mara kumi za mwisho za kufunga programu</string>
+    <string name="start_slow">Kuanzisha inachukua muda mrefu kuliko kawaida. Unaweza kusubiri au kufunga programu.</string>
+    <string name="start_failed">Maombi hayakuanza, jaribu tena au ufunge.</string>
+    <string name="start_retry">Jaribu tena</string>
+    <string name="log_operation_failed">Sikuweza kusoma au kuondoa rekodi.</string>
+</resources>

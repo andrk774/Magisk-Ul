@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Module</string>
+    <string name="superuser">Superuser</string>
+    <string name="logs">Protokolle</string>
+    <string name="settings">Einstellungen</string>
+    <string name="install">Installieren</string>
+    <string name="section_home">Startseite</string>
+    <string name="section_theme">Themen</string>
+    <string name="denylist">Ausnahmeliste</string>
+
+    <!--Home-->
+    <string name="no_connection">Keine Verbindung verfügbar</string>
+    <string name="app_changelog">Änderungen</string>
+    <string name="loading">Laden …</string>
+    <string name="update">Aktualisieren</string>
+    <string name="not_available">Nicht verfügbar</string>
+    <string name="hide">Verstecken</string>
+    <string name="home_package">Paket</string>
+    <string name="home_app_title">App</string>
+
+    <string name="home_notice_content">Laden Sie Magisk NUR von der offiziellen Github Seite herunter. Dateien aus unbekannten Quellen können bösartig sein!</string>
+    <string name="home_support_title">Unterstütze uns</string>
+    <string name="home_follow_title">Folge uns</string>
+    <string name="home_item_source">Quelle</string>
+    <string name="home_support_content">Magisk ist und wird immer frei und quelloffen sein. Du kannst uns jedoch jederzeit mit einer kleinen Spende unterstützen.</string>
+    <string name="home_installed_version">Installiert</string>
+    <string name="home_latest_version">Neueste</string>
+    <string name="invalid_update_channel">Ungültiger Update-Kanal</string>
+    <string name="uninstall_magisk_title">Magisk deinstallieren</string>
+    <string name="uninstall_magisk_msg">Alle Module werden deaktiviert/entfernt!\nRoot wird entfernt!\nDeine Daten werden potentiell verschlüsselt, wenn sie nicht bereits verschlüsselt sind!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Erzwungene Verschlüsselung beibehalten</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity beibehalten</string>
+    <string name="recovery_mode">Recovery Modus</string>
+    <string name="install_options_title">Optionen</string>
+    <string name="install_method_title">Methode</string>
+    <string name="install_next">Nächster Schritt</string>
+    <string name="install_start">Los geht\'s</string>
+    <string name="manager_download_install">Tippen zum Herunterladen und Installieren</string>
+    <string name="direct_install">Direkte Installation (empfohlen)</string>
+    <string name="install_inactive_slot">In inaktiven Slot installieren (nach OTA)</string>
+    <string name="install_inactive_slot_msg">Dein Gerät wird gezwungen, nach einem Neustart in den inaktiven Slot zu booten! Diese Option nur verwenden, wenn OTA abgeschlossen ist.\nWeiter?</string>
+    <string name="setup_title">Zusätzliche Einstellungen</string>
+    <string name="reboot_delay_toast">Neustart in 5 Sekunden …</string>
+    <string name="flash_screen_title">Installieren</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Verweigern</string>
+
+    <string name="grant">Gewähren</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s wurden Superuser-Rechte gewährt</string>
+    <string name="su_deny_toast">%1$s wurden Superuser-Rechte verweigert</string>
+    <string name="su_snack_grant">Superuser-Rechte für %1$s gewährt</string>
+    <string name="su_snack_deny">Superuser-Rechte für %1$s verweigert</string>
+    <string name="su_snack_notif_on">Benachrichtigungen für %1$s sind an</string>
+    <string name="su_snack_notif_off">Benachrichtigungen für %1$s sind aus</string>
+    <string name="su_snack_log_on">Protokollierung für %1$s ist an</string>
+    <string name="su_snack_log_off">Protokollierung für %1$s ist aus</string>
+    <string name="su_revoke_title">Widerrufen?</string>
+    <string name="su_revoke_msg">Bestätigen, dass %1$s-Rechte widerufen werden?</string>
+    <string name="toast">Toast</string>
+    <string name="none">Keine</string>
+
+    <string name="superuser_toggle_notification">Benachrichtigungen</string>
+    <string name="superuser_toggle_revoke">Widerruf</string>
+    <string name="superuser_policy_none">Bisher hat noch keine App um die Erlaubnis des Superusers gebeten.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Du bist protokollfrei, versuche deine SU-fähigen Apps mehr zu nutzen.</string>
+    <string name="log_data_magisk_none">Magisk-Protokolle sind leer, das ist seltsam.</string>
+    <string name="menuSaveLog">Protokoll speichern</string>
+    <string name="menuClearLog">Protokoll jetzt löschen</string>
+    <string name="logs_cleared">Protokoll erfolgreich gelöscht.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Ziel-UID: %1$d</string>
+    <string name="target_pid">NS Target PID einbinden: %s</string>
+    <string name="selinux_context">SELinux Kontext: %s</string>
+    <string name="supp_group">Ergänzende Gruppe: %s</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">System-Apps anzeigen</string>
+    <string name="show_os_app">OS-Apps anzeigen</string>
+    <string name="hide_filter_hint">Nach Namen filtern</string>
+    <string name="hide_search">Suche</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Keine Informationen verfügbar)</string>
+    <string name="reboot_userspace">Sanfter Neustart</string>
+    <string name="reboot_recovery">Neustart zum Recovery</string>
+    <string name="reboot_bootloader">Neustart zum Bootloader</string>
+    <string name="reboot_download">Neustart zum Download</string>
+    <string name="reboot_edl">Neustart zum EDL</string>
+    <string name="module_version_author">%1$s von %2$s</string>
+    <string name="module_state_remove">Entfernen</string>
+    <string name="module_state_restore">Wiederherstellen</string>
+    <string name="module_action_install_external">Aus dem Speicher installieren</string>
+    <string name="update_available">Update verfügbar</string>
+    <string name="suspend_text_riru">Modul ausgesetzt, weil %1$s aktiviert ist</string>
+    <string name="suspend_text_zygisk">Modul ausgesetzt, weil %1$s nicht aktiviert ist</string>
+    <string name="zygisk_module_unloaded">Zygisk-Modul aufgrund von Inkompatibilität nicht geladen</string>
+    <string name="module_empty">Kein Modul installiert</string>
+    <string name="confirm_install">Modul %1$s installieren?</string>
+    <string name="confirm_install_title">Installation bestätigen</string>
+ 
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Themen-Modus</string>
+    <string name="settings_dark_mode_message">Modus auswählen, der am besten zu deinem Stil passt!</string>
+    <string name="settings_dark_mode_light">Immer hell</string>
+    <string name="settings_dark_mode_system">System folgen</string>
+    <string name="settings_dark_mode_dark">Immer dunkel</string>
+    <string name="settings_download_path_title">Download-Verzeichnis</string>
+    <string name="settings_download_path_message">Dateien werden in %1$s gespeichert</string>
+    <string name="language">Sprache</string>
+    <string name="system_default">Systemstandard</string>
+    <string name="settings_check_update_title">Auf Updates prüfen</string>
+    <string name="settings_check_update_summary">Regelmäßig im Hintergrund auf Aktualisierungen prüfen</string>
+    <string name="settings_update_channel_title">Aktualisierungs-Kanal</string>
+    <string name="settings_update_stable">Stabil</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Benutzerdefiniert</string>
+    <string name="settings_update_custom_msg">Benutzerdefinierte URL einfügen</string>
+    <string name="settings_zygisk_summary">Teile von Magisk im Zygoten-Daemon ausführen</string>
+    <string name="settings_denylist_title">Ausnahmeliste erzwingen</string>
+    <string name="settings_denylist_summary">Bei Prozessen, die auf der Ausnahmeliste stehen, werden alle Magisk-Änderungen rückgängig gemacht.</string>
+    <string name="settings_denylist_config_title">Ausnahmeliste konfigurieren</string>
+    <string name="settings_denylist_config_summary">Auswahl der Prozesse, die in die Ausnahmeliste aufgenommen werden sollen</string>
+    <string name="settings_hosts_title">Systemlose Hosts-Datei</string>
+    <string name="settings_hosts_summary">Systemlose Unterstützung für Werbeblocker</string>
+    <string name="settings_hosts_toast">Systemloses Hosts-Modul hinzugefügt</string>
+    <string name="superuser_notification">Superuser-Benachrichtigung</string>
+
+
+    <string name="settings_su_auth_title">Benutzerauthentifizierung</string>
+    <string name="settings_su_auth_summary">Nachfrage nach Benutzerauthentifizierung bei Superuser-Anfragen</string>
+    <string name="settings_su_auth_insecure">Auf dem Gerät ist keine Authentifizierungsmethode konfiguriert</string>>
+    <string name="settings_customization">Personalisierung</string>
+    <string name="settings_doh_title">DNS über HTTPS</string>
+    <string name="settings_doh_description">Umgehung des DNS-Poisoning in einigen Ländern</string>
+
+    <string name="multiuser_mode">Mehrbenutzermodus</string>
+    <string name="settings_owner_only">Nur der Gerätebesitzer</string>
+    <string name="settings_owner_manage">Durch Gerätebesitzer verwaltet</string>
+    <string name="settings_user_independent">Benutzerunabhängig</string>
+    <string name="owner_only_summary">Nur der Besitzer hat Root-Zugriff</string>
+    <string name="owner_manage_summary">Nur der Besitzer verwaltet den Root-Zugriff und erhält Zugriffsanfragen</string>
+    <string name="user_independent_summary">Jeder Nutzer hat seine eigenen Root-Regeln</string>
+
+    <string name="mount_namespace_mode">Mount Namespace Modus</string>
+    <string name="settings_ns_global">Globaler Namespace</string>
+    <string name="settings_ns_requester">Geerbter Namespace</string>
+    <string name="settings_ns_isolate">Isolierter Namespace</string>
+    <string name="global_summary">Alle Root-Sitzungen benutzen den global angelegten Namespace</string>
+    <string name="requester_summary">Root-Sitzungen erben den Namespace des Abfragenden</string>
+    <string name="isolate_summary">Jede Root-Sitzung hat ihren isolierten Namespace</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk Updates</string>
+    <string name="progress_channel">Fortschrittsmitteilungen</string>
+    <string name="updated_channel">Update abgeschlossen</string>
+    <string name="download_complete">Download abgeschlossen</string>
+    <string name="download_file_error">Fehler beim Herunterladen der Datei</string>
+    <string name="magisk_update_title">Magisk Update verfügbar!</string>
+    <string name="updated_title">Magisk aktualisiert</string>
+    <string name="updated_text">Tippen, um die App zu öffnen</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="repo_install_title">%1$s installieren %2$s(%3$d)</string>
+    <string name="download">Herunterladen</string>
+    <string name="reboot">Neustart</string>
+    <string name="release_notes">Anmerkungen zur Veröffentlichung</string>
+    <string name="flashing">Flashen …</string>
+    <string name="done">Fertig!</string>
+    <string name="failure">Fehlgeschlagen</string>
+    <string name="open_link_failed_toast">Keine App zum öffnen des Links gefunden</string>
+    <string name="complete_uninstall">Vollständig deinstallieren</string>
+    <string name="restore_img">Image wiederherstellen</string>
+    <string name="restore_img_msg">Wiederherstellen …</string>
+    <string name="restore_done">Wiederherstellen fertig!</string>
+    <string name="restore_fail">Stock-Sicherung existiert nicht!</string>
+    <string name="setup_fail">Setup fehlgeschlagen</string>
+    <string name="env_fix_title">Zusätzliche Einrichtung erforderlich</string>
+    <string name="env_fix_msg">Magisk braucht ein zusätzliches Setup, um auf deinem Gerät zu funktionieren. Willst du fortfahren und dein Gerät neustarten?</string>
+    <string name="env_full_fix_msg">Dein Gerät benötigt einen Reflash von Magisk, um richtig zu funktionieren. Bitte Magisk innerhalb der App neu installieren, der Wiederherstellungsmodus kann keine korrekten Geräteinformationen abrufen.</string>
+    <string name="setup_msg">Laufzeitumgebung einrichten …</string>
+    <string name="unsupport_magisk_title">Nicht unterstützte Magisk-Version</string>
+    <string name="unsupport_magisk_msg">Diese App-Version unterstützt keine Magisk-Version kleiner als %1$s.\n\nDie App verhält sich so, als ob kein Magisk installiert wäre. Bitte Magisk so bald wie möglich aktualisieren.</string>
+    <string name="unsupport_general_title">Abnormaler Zustand</string>
+    <string name="unsupport_system_app_msg">Ausführung dieser App als System-App wird nicht unterstützt. App bitte in eine Benutzer-App umwandeln.</string>
+    <string name="unsupport_other_su_msg">Es wurde ein \"su\"-Befehl erkannt, der nicht zu Magisk gehört. Das andere nicht unterstützte \"su\" bitte entfernen.</string>
+    <string name="unsupport_external_storage_msg">Magisk ist auf einem externen Speicher installiert. Die App bitte in internen Speicher verschieben.</string>
+    <string name="external_rw_permission_denied">Speichererlaubnis erteilen, um diese Funktion zu aktivieren</string>
+    <string name="install_unknown_denied">Unbekannte Apps installieren erlauben, um diese Funktion zu aktivieren</string>
+    <string name="post_notifications_denied">Benachrichtigungen die Berechtigung erteilen, diese Funktion zu aktivieren</string>
+    <string name="app_not_found">Keine App gefunden, die diese Aktion verarbeitet</string>
+    <string name="reboot_apply_change">Neustart zum Änderungen übernehmen</string>
+    <string name="review_android_backup">Sichern und übertragen</string>
+    <string name="review_android_backup_summary">Android plant Sicherungen und verwaltet die Übertragung. Beim Ausschalten bleiben die Anzeigeeinstellungen auf dem Gerät erhalten. Ältere Kopien können in der Cloud verbleiben.</string>
+
+    <string name="not_installed">Nicht installiert</string>
+    <string name="reinstall">Neu installieren</string>
+    <string name="patch_image">Firmware oder Festplattenbild ändern</string>
+    <string name="patch_image_msg">Unterstützte Dateiformate und Ergebnisse\n• <b>Bild des Boot- oder Wiederherstellungs- (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · System-Update oder Fabrikpaket (.zip, payload.bin)</b> — Das Bild wird extrahiert und modifiziert → .img\n• <b>Odin · Firmware (.tar)</b> — Das Bild im Archiv wurde geändert → .tar\n• <b>Googlebook · Wiederherstellungsbild (.bin, .zip)</b> — Das Ergebnis wird als Datei gespeichert oder auf einen USB-Laufwerk geschrieben (.bin / USB)</string>
+    <string name="select_from_storage">Aus dem Speicher auswählen</string>
+    <string name="download_dialog_title">Geben Sie die URL des Bildes ein</string>
+    <string name="download_dialog_msg">OTA · Vollständige System-Update oder Fabrikbild</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Laden Sie das neueste Bild herunter</string>
+    <string name="download_pixel_factory_image">Pixel · Laden Sie das neueste Bild der Fabrik herunter</string>
+    <string name="output_destination">Wo kann das Ergebnis gespeichert werden</string>
+    <string name="save_to_file">In Datei speichern</string>
+    <string name="no_usb_drive_found">Keine USB-Laufwerk erkannt.</string>
+    <string name="usb_overwrite_warning">Alle Daten auf dem ausgewählten USB-Laufwerk werden unwiderruflich gelöscht.</string>
+    <string name="restrict">Beschränkung des Zugangs</string>
+    <string name="superuser_grant">Zugriff auf Superbenutzer</string>
+    <string name="su_legacy_cmd">Warnung, nicht unterstützte Kommandoleine.</string>
+    <string name="notification">Benachrichtigung</string>
+    <string name="back">Zurück</string>
+    <string name="log_save_failed">Das Protokoll konnte nicht gespeichert werden</string>
+    <string name="granted">Erlaubt</string>
+    <string name="denied">Abgelehnt</string>
+    <string name="sort_by_name">Nach Namen sortiert</string>
+    <string name="sort_by_package_name">Sortierung nach Paketnamen</string>
+    <string name="sort_by_install_time">Sortieren nach Installationszeit</string>
+    <string name="sort_by_update_time">Sortiert nach Aktualisierungszeit</string>
+    <string name="sort_reverse">Umgekehrte Reihenfolge</string>
+    <string name="menu_sort">Sortieren</string>
+    <string name="reboot_safe_mode">Sicherer Modus</string>
+    <string name="module_action">Aktion</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_restrict_title">Beschränken Sie die Privilegien von Superbenutzern</string>
+    <string name="settings_su_restrict_summary">Neue Super-Benutzer-Anwendungen standardmäßig einschränken. Die meisten Anwendungen werden nicht mehr funktionieren, nur dann aktivieren, wenn Sie die Konsequenzen verstehen.</string>
+    <string name="settings_color_mode">Farbmodus</string>
+    <string name="color_mode_system">System</string>
+    <string name="color_mode_light">Hell</string>
+    <string name="color_mode_dark">Dunkel</string>
+    <string name="color_mode_monet_system">Monet (System)</string>
+    <string name="color_mode_monet_light">Monet (Hell)</string>
+    <string name="color_mode_monet_dark">Monet (Dunkel)</string>
+    <string name="settings_random_name_title">Benutzen Sie einen zufälligen Dateinamen</string>
+    <string name="settings_random_name_description">Verwenden Sie einen zufälligen Dateinamen für die modifizierten Bilder und Archive.</string>
+    <string name="su_notification_channel">Mitteilungen über den Benutzer</string>
+    <string name="su_notification_granted_title">Superuser · Erlaubt</string>
+    <string name="su_notification_denied_title">Superuser · Abgelehnt</string>
+    <string name="enabled">Aktiviert</string>
+    <string name="disabled">Deaktiviert</string>
+    <string name="close">Schließen</string>
+    <string name="done_action">Abschluss der Aktion · %1$s</string>
+    <string name="running_exit_title">Laufende Tätigkeit</string>
+    <string name="running_exit_msg">Die aktuelle Operation ist möglicherweise nicht zu Ende.</string>
+    <string name="review_clear">Das gesamte Protokoll %1$s einschließlich der durch Filter ausgeblendeten Einträge löschen?</string>
+    <string name="review_raw">Das vollständige Protokoll kann persönliche Daten, Pfade, Umgebungsvariablen und private Nachrichten enthalten. Vor dem Teilen prüfen.</string>
+    <string name="review_summary">Die Zusammenfassung des gesamten geladenen Protokolls enthält nur die Android-API-Stufe und die Anzahl der Einträge.</string>
+    <string name="review_private">Zusammenfassung verwenden</string>
+    <string name="review_full">Vollständiges Protokoll anzeigen</string>
+    <string name="review_search">Protokolle durchsuchen</string>
+    <string name="review_all">Alle anzeigen</string>
+    <string name="review_warnings">Warnungen und Fehler</string>
+    <string name="review_title">Anzeige und Diagnose</string>
+    <string name="review_black">Schwarzer Hintergrund im dunklen Modus</string>
+    <string name="review_contrast">Hoher Kontrast</string>
+    <string name="review_motion">Tab-Animationen reduzieren</string>
+    <string name="review_compact">Statuskarte auf der Startseite ausblenden</string>
+    <string name="review_size">Textgröße und Berührungsflächen</string>
+    <string name="review_scope">Nur die fünf obigen Anzeigeeinstellungen werden gesichert. Berechtigungen und Kontodaten bleiben ausgeschlossen.</string>
+    <string name="review_backup">Anzeigeeinstellungen speichern</string>
+    <string name="review_restore">Anzeigeeinstellungen wiederherstellen</string>
+    <string name="review_history">Die letzten fünf Änderungen</string>
+    <string name="review_empty">Keine Einträge</string>
+    <string name="review_hash">SHA-256 der Datei prüfen</string>
+    <string name="review_expected">Erwarteter SHA-256-Wert</string>
+    <string name="review_match">Prüfsummen stimmen überein</string>
+    <string name="review_mismatch">Prüfsummen stimmen nicht überein</string>
+    <string name="review_monitor">Lokale Diagnose</string>
+    <string name="review_help">Hilfe</string>
+    <string name="review_help_text">Vergleichen Sie den SHA-256-Wert mit einer vertrauenswürdigen Angabe des Herausgebers. Eine Übereinstimmung garantiert keine sichere Datei. Die Messung erfasst nur den Java-Heap. Für einen Fehlerbericht öffnen Sie die Protokolle und speichern eine Zusammenfassung.</string>
+    <string name="review_cleanup">Alte Versionshinweise löschen</string>
+    <string name="review_cleanup_hint">Zwischengespeicherte Versionshinweise löschen, die älter als 30 Tage sind? Dies lässt sich nicht rückgängig machen.</string>
+    <string name="review_failed">Die Operation ist gescheitert, überprüfen Sie die Berechtigungen und das Dateiformat.</string>
+    <string name="review_saved">Anzeigeeinstellungen gespeichert</string>
+    <string name="review_finished">Bereinigung abgeschlossen</string>
+    <string name="review_api">Die Ausgangsgeschichte erfordert Android 11 oder neuere.</string>
+    <string name="review_crash">App-Absturz</string>
+    <string name="review_space">Freier interner Speicher · %1$d MiB</string>
+    <string name="review_low">Weniger als 500 MiB verfügbar.</string>
+    <string name="review_heap">Belegter Java-Heap · %1$d MiB</string>
+    <string name="review_exits">Abstürze und Hänger bei den letzten zehn Beendigungen der App</string>
+    <string name="start_slow">Das Starten dauert länger als üblich.</string>
+    <string name="start_failed">Die Anwendung ist nicht gestartet. Versuchen Sie es noch einmal oder schließen Sie sie.</string>
+    <string name="start_retry">Erneut versuchen</string>
+    <string name="log_operation_failed">Ich konnte das Protokoll nicht lesen oder löschen.</string>
+</resources>

@@ -1,0 +1,307 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Moduler</string>
+    <string name="superuser">Superbruker</string>
+    <string name="logs">Logg</string>
+    <string name="settings">Innstillinger</string>
+    <string name="install">Install</string>
+    <string name="section_home">Hjem</string>
+    <string name="section_theme">Drakter</string>
+
+    <!--Home-->
+    <string name="no_connection">Mangler tilkobling</string>
+    <string name="app_changelog">Endringslogg</string>
+    <string name="loading">Laster inn…</string>
+    <string name="update">Oppgrader</string>
+    <string name="not_available">I/T</string>
+    <string name="hide">Skjul</string>
+    <string name="home_package">Pakke</string>
+    <string name="home_app_title">Program</string>
+
+    <string name="home_notice_content">Kun last ned Magisk fra den offisielle GitHub siden. Filer fra ukjente kilder kan være skadelige!</string>
+    <string name="home_support_title">Kronerulling</string>
+    <string name="home_item_source">Kildekode</string>
+    <string name="home_support_content">Magisk er og vil alltid forbli fritt.\nDu kan vise at du setter pris på programmet ved å sende en slant.</string>
+    <string name="home_installed_version">Installert</string>
+    <string name="home_latest_version">Seneste</string>
+    <string name="invalid_update_channel">Ugyldig installasjonskanal</string>
+    <string name="uninstall_magisk_title">Avinstaller Magisk</string>
+    <string name="uninstall_magisk_msg">Alle moduler vil bli avskrudd/fjernet.\nRot-tigang vil bli fjernet!\nKrypter din data hvis den ikke er det allerede.</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Bevar påvunget kryptering</string>
+    <string name="keep_dm_verity">Bevar AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Gjenopprettingsmodus</string>
+    <string name="install_options_title">Innstillinger</string>
+    <string name="install_method_title">Metode</string>
+    <string name="install_next">Neste</string>
+    <string name="install_start">Start</string>
+    <string name="manager_download_install">Trykk for å laste ned og installere</string>
+    <string name="direct_install">Direkte installasjon (anbefalt)</string>
+    <string name="install_inactive_slot">Installer til inaktiv plass (etter OTA)</string>
+    <string name="install_inactive_slot_msg">Din enhet vil bli tvunget til å starte opp i inaktiv plass etter omstart!\nKun bruk dette etter at OTA er ferdig.\Fortsett?</string>
+    <string name="setup_title">Ytterligere oppsett</string>
+    <string name="reboot_delay_toast">Starter på ny om 5 sek …</string>
+    <string name="flash_screen_title">Installasjon</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Avslå</string>
+
+    <string name="grant">Innvilg</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s ble innvilget superbruker-rettigheter</string>
+    <string name="su_deny_toast">%1$s ble nektet superbruker-rettigheter</string>
+    <string name="su_snack_grant">Superbruker-rettigheter for %1$s ble innvilget</string>
+    <string name="su_snack_deny">Superbruker-rettigheter for %1$s ble nektet</string>
+    <string name="su_snack_notif_on">Merknader for %1$s er påskrudd</string>
+    <string name="su_snack_notif_off">Merknader for %1$s er avskrudd</string>
+    <string name="su_snack_log_on">Logging av %1$s er påskrudd</string>
+    <string name="su_snack_log_off">Logging av %1$s er avskrudd</string>
+    <string name="su_revoke_title">Trekk tilbake?</string>
+    <string name="su_revoke_msg">Bekreft tilbaketrekking av %1$s-rettigheter?</string>
+    <string name="toast">Oppsprettsmerknad</string>
+    <string name="none">Ingen</string>
+
+    <string name="superuser_toggle_notification">Merknader</string>
+    <string name="superuser_toggle_revoke">Tilbakekall</string>
+    <string name="superuser_policy_none">Ingen programmer har forespurt superbrukertilgang enda.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Ingen loggføring. Prøv å bruke superbrukerprogrammene dine oftere.</string>
+    <string name="log_data_magisk_none">Magisk-loggene er tomme, det er rart</string>
+    <string name="menuSaveLog">Lagre logg</string>
+    <string name="menuClearLog">Tøm logg nå</string>
+    <string name="logs_cleared">Loggføring tømt</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Mål-UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Vis systemprogrammer</string>
+    <string name="show_os_app">Vis systemprogrammer</string>
+    <string name="hide_filter_hint">Filtrer etter navn</string>
+    <string name="hide_search">Søk</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Ingen info angitt)</string>
+    <string name="reboot_userspace">Myk omstart</string>
+    <string name="reboot_recovery">Omstart til gjenoppretting</string>
+    <string name="reboot_bootloader">Omstart til oppstartslaster</string>
+    <string name="reboot_download">Omstart til nedlasting</string>
+    <string name="reboot_edl">Omstart til EDL</string>
+    <string name="module_version_author">%1$s av %2$s</string>
+    <string name="module_state_remove">Fjern</string>
+    <string name="module_state_restore">Gjenopprett</string>
+    <string name="module_action_install_external">Installer fra lagring</string>
+    <string name="update_available">Oppgradering tilgjengelig</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Draktmodus</string>
+    <string name="settings_dark_mode_message">Velg det snittet som kler deg best.</string>
+    <string name="settings_dark_mode_light">Alltid lys</string>
+    <string name="settings_dark_mode_system">Følg systemet</string>
+    <string name="settings_dark_mode_dark">Alltid mørk</string>
+    <string name="settings_download_path_title">Nedlastingssti</string>
+    <string name="settings_download_path_message">Filer vil lagres i %1$s</string>
+    <string name="language">Språk</string>
+    <string name="system_default">(Systemforvalg)</string>
+    <string name="settings_check_update_title">Finn nye versjoner</string>
+    <string name="settings_check_update_summary">Periodisk søken etter nye oppgraderinger i bakgrunnen</string>
+    <string name="settings_update_channel_title">Oppgraderingskanal</string>
+    <string name="settings_update_stable">Stabil</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Egendefinert kanal</string>
+    <string name="settings_update_custom_msg">Sett inn en egendefinert nettadresse</string>
+    <string name="settings_hosts_title">Systemløs vertsfil</string>
+    <string name="settings_hosts_summary">Systemløs vertsfilstøtte for reklameblokkeringsprogrammer</string>
+    <string name="settings_hosts_toast">La til modul for systemløs vertsfil</string>
+    <string name="superuser_notification">Superbruker-merknad</string>
+
+
+    <string name="settings_customization">Tilpasning</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">Unngåelse av DNS-forgiftelse i noen land</string>
+
+    <string name="multiuser_mode">Multibrukermodus</string>
+    <string name="settings_owner_only">Kun for enhetseier</string>
+    <string name="settings_owner_manage">Enhetseier, håndtert</string>
+    <string name="settings_user_independent">Brukeruavhengig</string>
+    <string name="owner_only_summary">Rot-tilgang kun for eier</string>
+    <string name="owner_manage_summary">Kun eier kan håndtere rot-tilgang og motta forespørsler</string>
+    <string name="user_independent_summary">Hver bruker har egne rot-regler</string>
+
+    <string name="mount_namespace_mode">Modus for montering av navnerom</string>
+    <string name="settings_ns_global">Omspennede navnerom</string>
+    <string name="settings_ns_requester">Nedarv navnerom</string>
+    <string name="settings_ns_isolate">Isolert navnerom</string>
+    <string name="global_summary">Alle rot-økter bruker det omspennende monteringsnavnerommet</string>
+    <string name="requester_summary">Rot-økter nedarver forespørrers navnerom</string>
+    <string name="isolate_summary">Hver rot-økt får eget isolert navnerom</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk-oppgraderinger</string>
+    <string name="progress_channel">Framdriftsmerknader</string>
+    <string name="download_complete">Nedlasting fullført</string>
+    <string name="download_file_error">Kunne ikke laste ned fil</string>
+    <string name="magisk_update_title">Ny versjon av Magisk tilgjengelig.</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Ja</string>
+    <string name="no">Nei</string>
+    <string name="repo_install_title">Installer %1$s %2$s(%3$d)</string>
+    <string name="download">Last ned</string>
+    <string name="reboot">Omstart</string>
+    <string name="release_notes">Utgivelsesnotater</string>
+    <string name="flashing">Innbrenner …</string>
+    <string name="done">Ferdig!</string>
+    <string name="failure">Mislykket!</string>
+    <string name="open_link_failed_toast">Ingen programmer kunne åpne lenken</string>
+    <string name="complete_uninstall">Fullfør avinstallasjon</string>
+    <string name="restore_img">Gjenopprett avtrykk</string>
+    <string name="restore_img_msg">Gjenoppretter …</string>
+    <string name="restore_done">Gjenoppretting fullført.</string>
+    <string name="restore_fail">Fabrikk-sikkerhetskopi finnes ikke!</string>
+    <string name="setup_fail">Oppsett mislyktes</string>
+    <string name="env_fix_title">Krever ytterligere oppsett</string>
+    <string name="env_fix_msg">Enheten din krever ytterligere oppsett for at Magisk skal fungere rett. Fortsett med omstart?</string>
+    <string name="setup_msg">Kjører oppsett av miljø…</string>
+    <string name="unsupport_magisk_title">Ustøttet Magisk-versjon</string>
+    <string name="unsupport_magisk_msg">Denne versjonen av programmet støtter ikke Magisk før versjon %1$s.\n\nProgrammet vil oppføre seg som om Magisk ikke er installert. Oppgrader Magisk så snart som mulig.</string>
+    <string name="unsupport_general_title">Unormal tilstand</string>
+    <string name="unsupport_system_app_msg">Kjøring av dette programmet som systemprogram støttes ikke. Gjør om programmet til et brukerprogram igjen.</string>
+    <string name="unsupport_other_su_msg">En \"su\"-kommando som ikke tilhører Magisk ble oppdaget. Fjern dette andre ustøttede opphavet.</string>
+    <string name="unsupport_external_storage_msg">Magisk er installert på eksternlagring. Flytt det til internlagring.</string>
+    <string name="external_rw_permission_denied">Innvilg lagringstilgang for å skru på denne funksjonaliteten</string>
+    <string name="app_not_found">Ingen programmer kan håndtere denne forespørselen</string>
+
+    <string name="review_android_backup">Sikkerhetskopiering og overføring</string>
+    <string name="review_android_backup_summary">Android planlegger sikkerhetskopiering og styrer overføringen. Når du slår av dette, beholdes visningsinnstillingene på telefonen. Eldre kopier kan bli liggende i skyen.</string>
+
+    <string name="denylist">DenyList</string>
+    <string name="not_installed">Ikke installert</string>
+    <string name="reinstall">Installer på nytt</string>
+    <string name="home_follow_title">Følg oss</string>
+    <string name="patch_image">Endre firmware eller diskbilde</string>
+    <string name="patch_image_msg">Støtte filformat og resultater\n• <b>Bort- eller gjenopprettingsbilde (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Systemoppdatering eller fabrikkpakke (.zip, payload.bin)</b> — Bildet er utvunnet og endret → .img\n• <b>Odin · Firmware (.tar)</b> — Bildet inne i arkivet er endret → .tar\n• <b>Googlebook · Utvinning av bilde (.bin, .zip)</b> — Resultatet blir lagret som en fil eller skrevet til en USB-enhet (.bin / USB)</string>
+    <string name="select_from_storage">Velg fra lagring</string>
+    <string name="download_dialog_title">Skriv inn billed-URL</string>
+    <string name="download_dialog_msg">OTA · Full systemoppdatering eller fabrikkbilde</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Last ned det siste gjenopprettingsbildet</string>
+    <string name="download_pixel_factory_image">Pixel · Last ned det siste fabrikkbildet</string>
+    <string name="output_destination">Hvor du kan lagre resultatet</string>
+    <string name="save_to_file">Lagre i en fil</string>
+    <string name="no_usb_drive_found">Ingen USB-enhet oppdaget.</string>
+    <string name="usb_overwrite_warning">Alle data på den valgte USB-stasjonen slettes permanent.</string>
+    <string name="restrict">Begrens tilgang</string>
+    <string name="superuser_grant">Gi overbrukertilgang</string>
+    <string name="su_legacy_cmd">Ustøttede kommandolinjer.</string>
+    <string name="notification">Varsel</string>
+    <string name="back">Tilbake</string>
+    <string name="log_save_failed">Uddriftslån</string>
+    <string name="target_pid">PID · Målet prosess-ID %s</string>
+    <string name="selinux_context">SELinux · Sikkerhetskontekst %s</string>
+    <string name="supp_group">Ytterligere gruppe · %s</string>
+    <string name="granted">Tillatt</string>
+    <string name="denied">Avvist</string>
+    <string name="sort_by_name">Sortet etter navn</string>
+    <string name="sort_by_package_name">Sortet etter pakkenavnet</string>
+    <string name="sort_by_install_time">Sorting etter installasjonstid</string>
+    <string name="sort_by_update_time">Sortert etter oppdateringstid</string>
+    <string name="sort_reverse">Avviker ordningen</string>
+    <string name="menu_sort">Sorter</string>
+    <string name="reboot_safe_mode">Sikker tilstand</string>
+    <string name="module_action">Handling</string>
+    <string name="suspend_text_riru">Modul pauser fordi følgende funksjon er aktivert · %1$s</string>
+    <string name="suspend_text_zygisk">Modul pauser fordi følgende funksjon er inaktivert · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · Modulen kunne ikke lastes fordi den er inkompatibel.</string>
+    <string name="module_empty">Ingen modul installert</string>
+    <string name="confirm_install">%1$s — Vil du installere denne modulen?</string>
+    <string name="confirm_install_title">Bekreft installasjon</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">Kjør deler av applikasjonen i systemprosessen (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">Krav på utelukkelsesliste (DenyList)</string>
+    <string name="settings_denylist_summary">Alle endringer som er gjort i søknaden, vil bli annullert for de oppførte prosessene.</string>
+    <string name="settings_denylist_config_title">Konfigurere utelukkelseslisten (DenyList)</string>
+    <string name="settings_denylist_config_summary">Velg prosesser som skal legges til liste over utelukkelser</string>
+    <string name="settings_su_auth_title">Brukerverifikasjon</string>
+    <string name="settings_su_auth_summary">Verifisere identiteten din når overbrukertilgang blir bedt om.</string>
+    <string name="settings_su_auth_insecure">Ingen autentiseringsmethod er konfigurert på enheten</string>
+    <string name="settings_su_restrict_title">Begrens superbrukerprivilegier</string>
+    <string name="settings_su_restrict_summary">Begrens nye superbrukerapplikasjoner som standard. De fleste applikasjoner vil ikke fungere.</string>
+    <string name="settings_color_mode">Fargemodus</string>
+    <string name="color_mode_system">System</string>
+    <string name="color_mode_light">Lys</string>
+    <string name="color_mode_dark">Mørk</string>
+    <string name="color_mode_monet_system">Monet (System)</string>
+    <string name="color_mode_monet_light">Monet (Lys)</string>
+    <string name="color_mode_monet_dark">Monet (Mørk)</string>
+    <string name="settings_random_name_title">Bruk et tilfeldig filnavn</string>
+    <string name="settings_random_name_description">Bruk et tilfeldig filnavn for de modifiserte bildene og arkivene.</string>
+    <string name="updated_channel">Oppdatering fullført</string>
+    <string name="su_notification_channel">Meddelelser til overbrukere</string>
+    <string name="updated_title">Magisk · Oppdatert søknad</string>
+    <string name="updated_text">Trykk på å åpne appen</string>
+    <string name="su_notification_granted_title">Superuser · Tillatt</string>
+    <string name="su_notification_denied_title">Superuser · Avvist</string>
+    <string name="enabled">Aktivert</string>
+    <string name="disabled">Deaktivert</string>
+    <string name="close">Lukk</string>
+    <string name="done_action">Handling fullført · %1$s</string>
+    <string name="env_full_fix_msg">Installere Magisk fra programmet for å sikre at det fungerer riktig. Recovery-modus kan ikke lese riktig enhetsinformasjon.</string>
+    <string name="post_notifications_denied">Tillatelse til å gi innmeldinger for å aktivere denne funksjonen</string>
+    <string name="install_unknown_denied">Tillate installasjon av ukjente applikasjoner for å aktivere denne funksjonen.</string>
+    <string name="reboot_apply_change">Omstart for å bruke endringer</string>
+    <string name="running_exit_title">Operasjon i gang</string>
+    <string name="running_exit_msg">Kan ikke operasjonen være ferdig?</string>
+    <string name="review_clear">Tømme hele loggen %1$s, inkludert oppføringer som er skjult av filtre?</string>
+    <string name="review_raw">Hele loggen kan inneholde personopplysninger, filstier, miljøvariabler og private meldinger. Sjekk den før du deler den.</string>
+    <string name="review_summary">Sammendraget av hele den innlastede loggen inneholder bare Androids API-nivå og antall oppføringer.</string>
+    <string name="review_private">Bruk oppsummingen</string>
+    <string name="review_full">Vis hele loggen</string>
+    <string name="review_search">Søk i loggene</string>
+    <string name="review_all">Vis alle</string>
+    <string name="review_warnings">Advarsler og feil</string>
+    <string name="review_title">Display og diagnostikk</string>
+    <string name="review_black">Bruk svart bakgrunn i mørk modus</string>
+    <string name="review_contrast">Høy kontrast bakgrunn</string>
+    <string name="review_motion">Redusere fan-animasjoner</string>
+    <string name="review_compact">Skjold statuskortet på startskjermen</string>
+    <string name="review_size">Tekstststørrelse og berøringsområde</string>
+    <string name="review_scope">Bare de fem visningsinnstillingene ovenfor lagres, uten tillatelser eller kontodata.</string>
+    <string name="review_backup">Lagre innstillinger</string>
+    <string name="review_restore">Restaurer visning innstillinger</string>
+    <string name="review_history">De siste fem endringene</string>
+    <string name="review_empty">Ingen innlegg</string>
+    <string name="review_hash">Kontroller filens SHA-256</string>
+    <string name="review_expected">Forventet SHA-256</string>
+    <string name="review_match">Kontrollsummene stemmer</string>
+    <string name="review_mismatch">Kontrollsummene er ulike</string>
+    <string name="review_monitor">Lokal diagnostikk</string>
+    <string name="review_help">Hjelp</string>
+    <string name="review_help_text">Sammenlign SHA-256 med en pålitelig verdi fra utgiveren. Samsvar garanterer ikke at filen er trygg. Bare Java-heapen måles. Åpne loggene og lagre et sammendrag for å melde et problem.</string>
+    <string name="review_cleanup">Slett gamle versjonsmerknader</string>
+    <string name="review_cleanup_hint">Slette mellomlagrede versjonsmerknader som er eldre enn 30 dager? Dette kan ikke angres.</string>
+    <string name="review_failed">Operasjonen mislykkes.</string>
+    <string name="review_saved">Skjerminnstillingene lagret</string>
+    <string name="review_finished">Rengjøring fullført</string>
+    <string name="review_api">Utgangshistorikken krever Android 11 eller nyere.</string>
+    <string name="review_crash">Appkrasj</string>
+    <string name="review_space">Ledig intern lagringsplass · %1$d MiB</string>
+    <string name="review_low">Mindre enn 500 MiB ledig.</string>
+    <string name="review_heap">Brukt Java-heap · %1$d MiB</string>
+    <string name="review_exits">Krasj og låsninger de siste ti gangene appen ble avsluttet</string>
+    <string name="start_slow">Du kan vente eller lukke appen.</string>
+    <string name="start_failed">Søknaden gikk ikke i gang. Prøv igjen eller lukk den.</string>
+    <string name="start_retry">Prøv igjen</string>
+    <string name="log_operation_failed">Jeg kunne ikke lese eller rydde opp loggen.</string>
+</resources>

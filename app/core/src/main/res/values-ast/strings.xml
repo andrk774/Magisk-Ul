@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Sections-->
+    <string name="modules">Módulos</string>
+    <string name="superuser">Superusuariu</string>
+    <string name="logs">Rexistru</string>
+    <string name="settings">Configuración</string>
+    <string name="install">Instalar</string>
+    <string name="section_home">Aniciu</string>
+    <string name="section_theme">Estilos</string>
+    <string name="denylist">Llista d\'esclusión</string>
+    <!--Home-->
+    <string name="no_connection">L\'accesu a internet nun ta disponible</string>
+    <string name="app_changelog">Rexistru de cambeos</string>
+    <string name="loading">Cargando…</string>
+    <string name="update">Anovar</string>
+    <string name="not_available">N/D</string>
+    <string name="hide">Esconder</string>
+    <string name="home_package">Paquete</string>
+    <string name="home_app_title">Aplicación</string>
+    <string name="home_notice_content">Baxa Magisk NAMÁS dende la páxina oficial de GitHub. ¡Los ficheros de fontes desconocíes puen ser maliciosos!</string>
+    <string name="home_support_title">Collaboración</string>
+    <string name="home_follow_title">Redes sociales</string>
+    <string name="home_item_source">Códigu fonte</string>
+    <string name="home_support_content">Magisk ye y va ser de códigu abiertu y gratuitu. Sicasí, pues ayudanos faciendo una donación o collaborando.</string>
+    <string name="home_installed_version">Versión instalada</string>
+    <string name="home_latest_version">Última versión</string>
+    <string name="invalid_update_channel">La canal d\'anovamientu nun ye válida</string>
+    <string name="uninstall_magisk_title">Desinstalar Magisk</string>
+    <string name="uninstall_magisk_msg">¡Van quitase y desactivase tolos módulos y l\'accesu root!\nCualesquier almacenamientu internu ensin cifrar pente l\'usu de Magisk va volver cifrase.</string>
+    <!--Install-->
+    <string name="keep_force_encryption">Caltener el cifráu forciáu</string>
+    <string name="keep_dm_verity">Caltener l\'AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Mou de recuperación</string>
+    <string name="install_options_title">Opciones</string>
+    <string name="install_method_title">Métodu</string>
+    <string name="install_next">Siguiente</string>
+    <string name="install_start">Siguir</string>
+    <string name="manager_download_install">Primi equí pa baxalu ya instalalu</string>
+    <string name="direct_install">Instalación direuta (aconséyase)</string>
+    <string name="install_inactive_slot">Instalar na ralura inactiva (darréu del OTA)</string>
+    <string name="install_inactive_slot_msg">¡El preséu va arrincar OBLIGATORIAMENTE na ralura inactiva dempués de reaniciar!\nUsa esta opción namás dempués d\'acabar l\'anovamientu per OTA.\n¿Quies siguir?</string>
+    <string name="setup_title">Configuración adicional</string>
+    <string name="reboot_delay_toast">Reaniciando en 5 segundos…</string>
+    <string name="flash_screen_title">Instalación</string>
+    <!--Superuser-->
+
+
+    <string name="deny">Negar</string>
+
+    <string name="grant">Conceder</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">A %1$s concediéronse-y los derechos de superusuariu</string>
+    <string name="su_deny_toast">A %1$s negáronse-y los derechos de superusuariu</string>
+    <string name="su_snack_grant">Concediéronse los derechos de superusuariu a %1$s</string>
+    <string name="su_snack_deny">Negáronse los derechos de superusuariu a %1$s</string>
+    <string name="su_snack_notif_on">Activáronse los avisos de: %1$s</string>
+    <string name="su_snack_notif_off">Desactiváronse los avisos de: %1$s</string>
+    <string name="su_snack_log_on">Activóse\'l rexistru de: %1$s</string>
+    <string name="su_snack_log_off">Desactivóse\'l rexistru de: %1$s</string>
+    <string name="su_revoke_title">Revocación de derechos</string>
+    <string name="su_revoke_msg">Confirma la revocación de los derechos de superusuariu pa «%1$s»</string>
+    <string name="toast">Burbuya d\'avisu emerxente</string>
+    <string name="none">Nada</string>
+    <string name="superuser_toggle_notification">Avisos</string>
+    <string name="superuser_toggle_revoke">Revocar</string>
+    <string name="superuser_policy_none">Pel momentu, nenguna aplicación pidió\'l permisu de superusuariu.</string>
+    <!--Logs-->
+    <string name="log_data_none">El rexistru ta baleru. Prueba a usar más aplicaciones de root</string>
+    <string name="log_data_magisk_none">El rexistru de Magisk ta baleru. ¡Qué raro!</string>
+    <string name="menuSaveLog">Guardar el rexistru</string>
+    <string name="menuClearLog">Llimpiar el rexistru</string>
+    <string name="logs_cleared">El rexistru borróse correutamente</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">UID de destín: %1$d</string>
+    <string name="target_pid">Mount ns target PID: %s</string>
+    <string name="selinux_context">Contestu de SELinux: %s</string>
+    <string name="supp_group">Grupu suplementariu: %s</string>
+    <!--SafetyNet-->
+    <!--MagiskHide-->
+    <string name="show_system_app">Aplicaciones del sistema</string>
+    <string name="show_os_app">Aplicaciones del SO</string>
+    <string name="hide_filter_hint">Peñerar pol nome</string>
+    <string name="hide_search">Buscar</string>
+    <!--Module-->
+    <string name="no_info_provided">(Nun s\'apurrió nenguna información)</string>
+    <string name="reboot_userspace">Reaniciu del sistema</string>
+    <string name="reboot_recovery">Reaniciar al recovery</string>
+    <string name="reboot_bootloader">Reaniciar al cargador d\'arrinque</string>
+    <string name="reboot_download">Reaniciar al mou de descarga</string>
+    <string name="reboot_edl">Reaniciar al mou EDL</string>
+    <string name="reboot_safe_mode">Mou seguru</string>
+    <string name="module_version_author">%1$s por %2$s</string>
+    <string name="module_state_remove">Quitar</string>
+    <string name="module_action">Aición</string>
+    <string name="module_state_restore">Restaurar</string>
+    <string name="module_action_install_external">Instalar dende l\'almacenamientu</string>
+    <string name="update_available">Hai un anovamientu disponible</string>
+    <string name="suspend_text_riru">Suspendióse\'l módulu porque s\'activó «%1$s»</string>
+    <string name="suspend_text_zygisk">Suspendióse\'l módulu porque nun s\'activó «%1$s»</string>
+    <string name="zygisk_module_unloaded">El módulu de Zygisk nun cargó por haber incompatibilidaes</string>
+    <string name="module_empty">Nun hai nengún módulu instaláu</string>
+    <string name="confirm_install">¿Quies instalar el módulu «%1$s»?</string>
+    <string name="confirm_install_title">Confirmación de la instalación</string>
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Mou del estilu</string>
+    <string name="settings_dark_mode_message">¡Seleiciona\'l mou que meyor s\'adaute al to estilu!</string>
+    <string name="settings_dark_mode_light">Claridá</string>
+    <string name="settings_dark_mode_system">L\'estilu del sistema</string>
+    <string name="settings_dark_mode_dark">Escuridá</string>
+    <string name="settings_download_path_title">Camín de les descargues</string>
+    <string name="settings_download_path_message">Los ficheros van guardase en «%1$s»</string>
+    <string name="language">Llingua</string>
+    <string name="system_default">(Lo predeterminao)</string>
+    <string name="settings_check_update_title">Comprobación d\'anovamientos</string>
+    <string name="settings_check_update_summary">Comprueba si hai anovamientos en segundu planu</string>
+    <string name="settings_update_channel_title">Canal d\'anovamientu</string>
+    <string name="settings_update_stable">Estable</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Canal personalizada</string>
+    <string name="settings_update_custom_msg">Inxerta la URL d\'una canal personalizada</string>
+    <string name="settings_zygisk_summary">Executa partes de Magisk nel degorriu de Zygote</string>
+    <string name="settings_denylist_title">Forciar la llista d\'esclusión</string>
+    <string name="settings_denylist_summary">Los procesos de la llista d\'esclusión tienen toles modificaciones de Magisk anulaes</string>
+    <string name="settings_denylist_config_title">Configurar la llista d\'esclusión</string>
+    <string name="settings_denylist_config_summary">Seleiciona los procesos que s\'inclúin na llista d\'esclusión</string>
+    <string name="settings_hosts_title">Módulu «Systemless Hosts»</string>
+    <string name="settings_hosts_summary">Un módulu pa les aplicaciones que bloquien anuncios</string>
+    <string name="settings_hosts_toast">Amestóse\'l módulu «Systemless Hosts»</string>
+    <string name="superuser_notification">Avisu de superusuariu</string>
+
+
+    <string name="settings_su_auth_title">Autenticación d\'usuariu</string>
+    <string name="settings_su_auth_summary">Pide l\'autenticación demientres les solicitúes de superusuariu</string>
+    <string name="settings_su_auth_insecure">Nun se configuró nengún métodu d\'autenticación nel preséu</string>
+    <string name="settings_customization">Personalización</string>
+    <string name="settings_doh_title">DNS per HTTPS</string>
+    <string name="settings_doh_description">Una igua alternativa pal envelenamientu de DNS en dalgunos países</string>
+    <string name="settings_random_name_title">Nome de la salida aleatoriu</string>
+    <string name="settings_random_name_description">Fai que\'l nome de ficheru de la salida de les imáxenes parchiaes y los ficheros tar seya aleatoriu pa impidir la deteición</string>
+    <string name="multiuser_mode">Mou de multiusuariu</string>
+    <string name="settings_owner_only">Namás el propietariu del preséu</string>
+    <string name="settings_owner_manage">El propietariu xestionáu del preséu</string>
+    <string name="settings_user_independent">Con independencia del usuariu</string>
+    <string name="owner_only_summary">Namás el propietariu tien accesu de root</string>
+    <string name="owner_manage_summary">Namás el propietariu pue xestionar l\'accesu de root y recibir solicitúes</string>
+    <string name="user_independent_summary">Cada usuariu tien les sos regles de root individuales</string>
+    <string name="mount_namespace_mode">Mou del montaxe del espaciu de nomes</string>
+    <string name="settings_ns_global">Espaciu de nomes global</string>
+    <string name="settings_ns_requester">Espaciu de nomes heredáu</string>
+    <string name="settings_ns_isolate">Espaciu de nomes aisláu</string>
+    <string name="global_summary">Toles sesiones de root usen l\'espaciu de nomes global</string>
+    <string name="requester_summary">Les sesiones de root herieden l\'espaciu de nomes de los solicitantes</string>
+    <string name="isolate_summary">Cada sesión de root tien el so espaciu de nomes propiu</string>
+    <!--Notifications-->
+    <string name="update_channel">Anovamientos de Magisk</string>
+    <string name="progress_channel">Avisos de progresos</string>
+    <string name="updated_channel">Anovamientu completáu</string>
+    <string name="download_complete">Completóse la descarga</string>
+    <string name="download_file_error">Hebo un fallu al baxar el ficheru</string>
+    <string name="magisk_update_title">¡Hai un anovamientu pa Magisk!</string>
+    <string name="updated_title">Magisk anovóse</string>
+    <string name="updated_text">Toca equí p\'abrir l\'aplicación</string>
+    <!--Toasts, Dialogs-->
+    <string name="yes">Sí</string>
+    <string name="no">Non</string>
+    <string name="repo_install_title">Instalación de: %1$s %2$s (%3$d)</string>
+    <string name="download">Baxar</string>
+    <string name="reboot">Reaniciar</string>
+    <string name="close">Zarrar</string>
+    <string name="release_notes">Notes de la versión</string>
+    <string name="flashing">Flaxando…</string>    <string name="done">¡Fecho!</string>
+    <string name="done_action">Completóse l\'aición de: %1$s</string>
+    <string name="failure">¡Falló!</string>
+    <string name="open_link_failed_toast">Nun s\'atopó nenguna aplicación p\'abrir l\'enllaz</string>
+    <string name="complete_uninstall">Desinstalar dafechu</string>
+    <string name="restore_img">Restaurar les imáxenes</string>
+    <string name="restore_img_msg">Restaurando…</string>
+    <string name="restore_done">¡Restauración fecha!</string>
+    <string name="restore_fail">¡La copia de seguranza de la imaxe de fábrica nun esiste!</string>
+    <string name="setup_fail">La configuración falló</string>
+    <string name="env_fix_title">Configuración adicional</string>
+    <string name="env_fix_msg">El preséu precisa una configuración adicional pa que Magisk funcione afayadizamente. ¿Quies siguir y reaniciar?</string>
+    <string name="env_full_fix_msg">El preséu precisa volver flaxar Magisk pa que funcione afayadizamente. Volvi instalar Magisk dientro de l\'aplicación porque\'l mou de recuperación nun pue consiguir la información correuta del preséu.</string>
+    <string name="setup_msg">Executando la configuración del entornu…</string>
+    <string name="unsupport_magisk_title">Versión non compatible</string>
+    <string name="unsupport_magisk_msg">Esta versión de l\'aplicación nun ye compatible coles versiones de Magisk anteriores a la %1$s.\n\nL\'aplicación va comportase como si Magisk nun tuviere instaláu, anueva Magisk namás que puedas.</string>
+    <string name="unsupport_general_title">Estáu anormal</string>
+    <string name="unsupport_system_app_msg">Esta aplicación nun se pue executar nel espaciu del sistema. Volvi instalala mas nel espaciu del usuariu.</string>
+    <string name="unsupport_other_su_msg">Detectóse un binariu «su» que nun ye de Magisk. Quita cualesquier solución de root y/o volvi instalar Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk ta instaláu nel almacenamientu esternu. Movi l\'aplicación al almacenamientu internu, por favor.</string>
+    <string name="external_rw_permission_denied">Concede\'l permisu d\'almacenamientu p\'activar esta funcionalidá</string>
+    <string name="post_notifications_denied">Concede\'l permisu de los avisos p\'activar esta función</string>
+    <string name="install_unknown_denied">Permite la instalación d\'aplicaciones desconocíes p\'activar esta funcionalidá</string>
+    <string name="app_not_found">Nun s\'atopó nenguna aplicación pa remanar esta aición</string>
+    <string name="reboot_apply_change">Reanicia p\'aplicar los cambeos</string>
+    <string name="review_android_backup">Copia de seguranza y tresferencia</string>
+    <string name="review_android_backup_summary">Android programa les copies y xestiona la tresferencia. Al desactivar esta opción, los axustes de pantalla caltiénense nel teléfonu y les copies anteriores puen quedar na nube.</string>
+
+    <string name="not_installed">Nun ta instaláu</string>
+    <string name="reinstall">Reinstalar</string>
+    <string name="patch_image">Modificar firmware o imaxe de disco</string>
+    <string name="patch_image_msg">Formatos y resultaos de archivos compatibles\n• <b>Imáxenes de arranque o recuperación (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · La actualización del sistema o paquete de fábrica (.zip, payload.bin)</b> — La imaxe ye extrayida y modificada → .img\n• <b>Odin · Software firmware (.tar)</b> — La imaxe nel archivu foi modificada → .tar\n• <b>Googlebook · Imáxenes de recuperación (.bin, .zip)</b> — El resultáu ye guardáu como un archivu o escritos nun USB (.bin / USB)</string>
+    <string name="select_from_storage">Seleccionar dende\'l almacenamientu</string>
+    <string name="download_dialog_title">Introdució la URL de la imaxe</string>
+    <string name="download_dialog_msg">OTA · La actualización completa del sistema o imaxe de fábrica</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Descargar la última imaxe de recuperación</string>
+    <string name="download_pixel_factory_image">Pixel · Descargar la última imaxe de la fábrica</string>
+    <string name="output_destination">¿Dónde guardar el resultáu?</string>
+    <string name="save_to_file">Archiváu nun archivu</string>
+    <string name="no_usb_drive_found">Nun detectó un USB.</string>
+    <string name="usb_overwrite_warning">Van desaniciase pa siempres tolos datos de la unidá USB escoyida.</string>
+    <string name="restrict">Restricción de l\'accesu</string>
+    <string name="superuser_grant">Grant de superusuariu accesu</string>
+    <string name="su_legacy_cmd">Alerta, non tán colgando.</string>
+    <string name="notification">Avisu</string>
+    <string name="back">Atrás</string>
+    <string name="log_save_failed">Nun pudo salvar el rexistru</string>
+    <string name="granted">Permitíu</string>
+    <string name="denied">Denegáu</string>
+    <string name="sort_by_name">Sortar por nome</string>
+    <string name="sort_by_package_name">Sortíu por nome del paquete</string>
+    <string name="sort_by_install_time">Sortando según el tiempu d\'instalación</string>
+    <string name="sort_by_update_time">Sortando según el tiempu de actualización</string>
+    <string name="sort_reverse">Revertir l\' orde</string>
+    <string name="menu_sort">Ordenar</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_restrict_title">Restrinxir los privilexos de superusuariu</string>
+    <string name="settings_su_restrict_summary">Restrinxir les aplicaciones de superusuarios por defectu. La mayoría de les aplicaciones nun funcionarán, solo si entiendes les consecuencias.</string>
+    <string name="settings_color_mode">El mode coloráu</string>
+    <string name="color_mode_system">Sistema</string>
+    <string name="color_mode_light">Claru</string>
+    <string name="color_mode_dark">Escuru</string>
+    <string name="color_mode_monet_system">Monet (Sistema)</string>
+    <string name="color_mode_monet_light">Monet (Claru)</string>
+    <string name="color_mode_monet_dark">Monet (Escuru)</string>
+    <string name="su_notification_channel">Notificaciones de superusuarios</string>
+    <string name="su_notification_granted_title">Superuser · Permitíu</string>
+    <string name="su_notification_denied_title">Superuser · Denegáu</string>
+    <string name="enabled">Activáu</string>
+    <string name="disabled">Desactiváu</string>
+    <string name="running_exit_title">Operación en cursu</string>
+    <string name="running_exit_msg">La operación actual nun puede terminar.</string>
+    <string name="review_clear">¿Desaniciar tol rexistru %1$s, incluyíes les entraes tapecíes polos filtros?</string>
+    <string name="review_raw">El rexistru completu pue contener datos personales, rutes, variables d’entornu y mensaxes privaos. Revísalu enantes de compartilu.</string>
+    <string name="review_summary">El resume de tol rexistru cargáu namái inclúi’l nivel d’API d’Android y el númberu d’entraes.</string>
+    <string name="review_private">Utilizar el resumen</string>
+    <string name="review_full">Mostrar el rexistru enteru</string>
+    <string name="review_search">Buscar nel rexistru</string>
+    <string name="review_all">Amosar too</string>
+    <string name="review_warnings">Alcuerdos y errores</string>
+    <string name="review_title">Pantalla y diagnósticu</string>
+    <string name="review_black">Utiliza un fondu negru en mode escuru</string>
+    <string name="review_contrast">El contraste de fondo ye altu</string>
+    <string name="review_motion">Reducir les animaciones de pestañes</string>
+    <string name="review_compact">Esconder la tarxeta de status na pantalla d\' inicio</string>
+    <string name="review_size">Tamañu del testu y área de toque</string>
+    <string name="review_scope">Namái se guarden los cinco axustes de pantalla anteriores, ensin permisos nin datos de cuentes.</string>
+    <string name="review_backup">Salvando les configuraciones d\'afirmación</string>
+    <string name="review_restore">Restaurar les configuraciones d\'afirmación</string>
+    <string name="review_history">Les últimes cinco modificaciones</string>
+    <string name="review_empty">Nun hai entraes</string>
+    <string name="review_hash">Comprobar el SHA-256 del ficheru</string>
+    <string name="review_expected">SHA-256 esperáu</string>
+    <string name="review_match">Les sumes coinciden</string>
+    <string name="review_mismatch">Les sumes nun coinciden</string>
+    <string name="review_monitor">La so capacidá de diagnósticu local</string>
+    <string name="review_help">Ayuda</string>
+    <string name="review_help_text">Compara’l SHA-256 col valor de confianza del editor. Una coincidencia nun garantiza la seguridá del ficheru. Namái se mide’l montículu de Java. Pa informar d’un problema, abre Rexistros y guarda un resume.</string>
+    <string name="review_cleanup">Desaniciar notes de versiones antigües</string>
+    <string name="review_cleanup_hint">¿Desaniciar les notes de versiones guardaes na caché de más de 30 díes? Nun se pue desfacer.</string>
+    <string name="review_failed">La operación fallaron, compruebe los permisos y el formatu de ficheru.</string>
+    <string name="review_saved">Archiváu pa la configuración de pantalla</string>
+    <string name="review_finished">L\'esploración finalizada</string>
+    <string name="review_api">El historial de salida requiere Android 11 o versiones posteriores.</string>
+    <string name="review_crash">Fallu de l’aplicación</string>
+    <string name="review_space">Espaciu internu disponible · %1$d MiB</string>
+    <string name="review_low">Queden menos de 500 MiB.</string>
+    <string name="review_heap">Memoria usada del heap de Java · %1$d MiB</string>
+    <string name="review_exits">Fallos y bloqueos nos diez últimos zarros de l’aplicación</string>
+    <string name="start_slow">La creación tarda más que d\'habitu.</string>
+    <string name="start_failed">La aplicación nun empezó.</string>
+    <string name="start_retry">Volver tentalo</string>
+    <string name="log_operation_failed">Nun podía leer o despexar el rexistru.</string>
+</resources>

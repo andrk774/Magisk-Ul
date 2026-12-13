@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7–11. Include only the optional, sanitized display snapshot. -->
+<full-backup-content>
+    <include domain="sharedpref" path="display_backup.xml" />
+</full-backup-content>

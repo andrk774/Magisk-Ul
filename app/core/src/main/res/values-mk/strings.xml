@@ -1,0 +1,309 @@
+<resources>
+
+    <!--Welcome Activity-->
+    <string name="modules">Модули</string>
+    <string name="superuser">Супер-корисник</string>
+    <string name="logs">Записник</string>
+    <string name="settings">Поставки</string>
+    <string name="install">Инсталирај</string>
+    <string name="unsupport_magisk_title">Неподдржана верзија на Magisk</string>
+
+    <!--Status Fragment-->
+    <string name="invalid_update_channel">Невалиден канал за ажурирања</string>
+    <string name="keep_force_encryption">Задржи ја присилната енкрипција</string>
+    <string name="keep_dm_verity">Задржи AVB 2.0/dm-verity</string>
+    <string name="uninstall_magisk_title">Деинсталирај го Magisk</string>
+    <string name="uninstall_magisk_msg">Сите модули ќе бидат оневозможени/oтстранети. Рут привилегиите ќе бидат отстранети, а вашите податоци може да се енкриптираат ако моментално не се.</string>
+    <string name="update">Ажурирај</string>
+
+    <!--Module Fragment-->
+    <string name="no_info_provided">(Нема информации)</string>
+    <string name="reboot_recovery">Рестартирај во Recovery режим</string>
+    <string name="reboot_bootloader">Рестартирај во Bootloader режим</string>
+    <string name="reboot_download">Рестартирај во Download режим</string>
+
+    <!--Repo Fragment-->
+    <string name="update_available">Достапно е ажурирање</string>
+    <string name="home_installed_version">Инсталирано</string>
+
+    <!--Log Fragment-->
+    <string name="menuSaveLog">Зачувај записник</string>
+    <string name="menuClearLog">Исчисти го записникот сега</string>
+    <string name="logs_cleared">Записникот е успешно исчистен.</string>
+
+    <!--About Activity-->
+    <string name="app_changelog">Листа на промени</string>
+
+    <!-- System Components, Notifications -->
+    <string name="update_channel">Magisk Ажурирања</string>
+    <string name="progress_channel">Известувања за прогресот</string>
+    <string name="download_complete">Преземањето е завршено</string>
+    <string name="download_file_error">Грешка при преземање на фајлот</string>
+    <string name="magisk_update_title">Достапно е ажурирање на Magisk!</string>
+
+    <!-- Installation -->
+    <string name="manager_download_install">Притисни за преземање и инсталирање.</string>
+    <string name="direct_install">Директна инсталација (Препорачано)</string>
+    <string name="install_inactive_slot">Инсталирај во неактивен слот (по ОТА)</string>
+    <string name="install_inactive_slot_msg">Вашиот уред ќе биде ПРИНУДЕН да се подигне на тековниот неактивен слот по рестартирањето!\nОваа опција користете ја само откако OTA ажурирање е направено.\nПродолжи?</string>
+    <string name="setup_title">Дополнителни подесувања</string>
+    <string name="reboot_delay_toast">Рестартирање за 5 секунди…</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="repo_install_title">Инсталирај %1$s %2$s(%3$d)</string>
+    <string name="download">Преземи</string>
+    <string name="reboot">Рестартирај</string>
+    <string name="release_notes">Белешки за изданието</string>
+
+    <string name="flashing">Применувам</string>
+    <string name="open_link_failed_toast">Не е пронајдена апликација за отворање на врската.</string>
+    <string name="complete_uninstall">Целосно деинсталирање</string>
+    <string name="restore_img">Врати image датотеки</string>
+    <string name="restore_img_msg">Враќање…</string>
+    <string name="restore_done">Враќањето заврши!</string>
+    <string name="restore_fail">Не постои оригинална резервна копија!</string>
+    <string name="setup_fail">Поставувањето е неуспешно.</string>
+    <string name="env_fix_title">Потребни е дополнително поставување</string>
+    <string name="setup_msg">Надградба на работната околина…</string>
+
+    <!--Settings Activity -->
+    <string name="language">Јазик</string>
+    <string name="system_default">(Стандарден системски)</string>
+    <string name="settings_check_update_title">Провери за ажурирања</string>
+    <string name="settings_check_update_summary">Периодично проверувај за ажурирања во позадина.</string>
+    <string name="settings_update_channel_title">Канал за ажурирања</string>
+    <string name="settings_update_stable">Стабилен</string>
+    <string name="settings_update_beta">Бета</string>
+    <string name="settings_update_custom">Прилагодено</string>
+    <string name="settings_update_custom_msg">Внеси прилагоден URL линк</string>
+    <string name="settings_hosts_title">Несистемски хостови</string>
+    <string name="settings_hosts_summary">Поддршка за несистемски хостови за Adblock апликации.</string>
+    <string name="settings_hosts_toast">Додаден е модул за несистемски хостови</string>
+
+
+    <string name="superuser_notification">Супер-корисник известување</string>
+
+    <string name="multiuser_mode">Режим на повеќе корисници</string>
+    <string name="settings_owner_only">Само сопственикот на уредот</string>
+    <string name="settings_owner_manage">Управувано од сопственикот на уредот</string>
+    <string name="settings_user_independent">Независно од корисникот</string>
+    <string name="owner_only_summary">Само сопственикот има рут пристап.</string>
+    <string name="owner_manage_summary">Само сопственикот може да управува со рут пристапот и да ги прима барања за рут пристап.</string>
+    <string name="user_independent_summary">Секој корисник има сопствени рут правила.</string>
+
+    <string name="mount_namespace_mode">Поставете го режимот на именски простор</string>
+    <string name="settings_ns_global">Глобален именски простор</string>
+    <string name="settings_ns_requester">Наследи именски простор</string>
+    <string name="settings_ns_isolate">Изолиран именски простор</string>
+    <string name="global_summary">Сите рут сесии го користат глобалниот именски простор.</string>
+    <string name="requester_summary">Рут сесиите ќе го наследат именскиот простор на нивниот барател.</string>
+    <string name="isolate_summary">Секоја рут сесија ќе има свој изолиран именски простор.</string>
+
+    <!--Superuser-->
+
+    <string name="deny">Одбиј</string>
+
+    <string name="grant">Одобри</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">На %1$s се доделени правата на супер-корисник</string>
+    <string name="su_deny_toast">На %1$s се одбиени правата на супер-корисник</string>
+    <string name="su_snack_grant">Правата за супер-корисник од %1$s се одобрени</string>
+    <string name="su_snack_deny">Правата за супер-корисник од %1$s се одбиени</string>
+    <string name="su_snack_notif_on">Известувањата од %1$s се овозможени</string>
+    <string name="su_snack_notif_off">Известувањата од %1$s се оневозможени</string>
+    <string name="su_snack_log_on">Записникот на настани е овозможен за %1$s</string>
+    <string name="su_snack_log_off">Записникот на настани е оневозможен %1$s</string>
+    <string name="su_revoke_title">Анулирај?</string>
+    <string name="su_revoke_msg">Дали потврдувате анулирање на поставките за пристап на %1$s?</string>
+    <string name="toast">Тост</string>
+    <string name="none">Ниеден</string>
+
+    <!--Superuser logs-->
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Целен UID: %1$d</string>
+
+    <!-- MagiskHide -->
+    <string name="show_system_app">Прикажи ги системските апликации</string>
+
+    <string name="review_android_backup">Резервна копија и пренос</string>
+    <string name="review_android_backup_summary">Android управува со распоредот за копирање и со преносот. По исклучувањето, поставките за изгледот остануваат на телефонот. Старите копии може да останат во облакот.</string>
+
+    <string name="section_home">Почетна</string>
+    <string name="section_theme">Теми</string>
+    <string name="denylist">DenyList</string>
+    <string name="no_connection">Нема достапна врска</string>
+    <string name="loading">Се вчитува…</string>
+    <string name="not_available">Не е достапна</string>
+    <string name="not_installed">Не е инсталирано</string>
+    <string name="hide">Скриј</string>
+    <string name="home_package">Пакет</string>
+    <string name="home_app_title">Апликација</string>
+    <string name="reinstall">Инсталирај повторно</string>
+    <string name="home_notice_content">Преземајте Magisk само од официјалната страница на GitHub. Датотеките од непознати извори може да бидат злонамерни!</string>
+    <string name="home_support_title">Поддржете нѐ</string>
+    <string name="home_follow_title">Следете нѐ</string>
+    <string name="home_item_source">Извор</string>
+    <string name="home_support_content">Магиск е и секогаш ќе биде слободен и отворен извор.</string>
+    <string name="home_latest_version">Најнова</string>
+    <string name="recovery_mode">Режим на враќање</string>
+    <string name="install_options_title">Опции</string>
+    <string name="install_method_title">Метод</string>
+    <string name="install_next">Следно</string>
+    <string name="install_start">Започни</string>
+    <string name="patch_image">Модификувајте фирмавер или сликата на дискот</string>
+    <string name="patch_image_msg">Поддръжени формати на датотеките и резултати\n• <b>Извед за покретање или за враќање (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Ажурирање на системот или фабрички пакет (.zip, payload.bin)</b> — Извлечено е и модифицирано → .img\n• <b>Odin · Фирмавер (.tar)</b> — Изликата во архивот е модифицирана → .tar\n• <b>Googlebook · Излаз за враќање (.bin, .zip)</b> — Резултатот се чува како датотека или запишан на USB диск (.bin / USB)</string>
+    <string name="select_from_storage">Изберете од складирањето</string>
+    <string name="download_dialog_title">Внесете URL на сликата</string>
+    <string name="download_dialog_msg">OTA · Целосна актуализација на системот или производствен слика</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Скачајте го најновиот сликар на повлекување</string>
+    <string name="download_pixel_factory_image">Pixel · Скачајте го најновиот производствен сликар</string>
+    <string name="output_destination">Каде да го зачувате резултатот</string>
+    <string name="save_to_file">Зачувајте во датотека</string>
+    <string name="no_usb_drive_found">Не е откриен USB диск.</string>
+    <string name="usb_overwrite_warning">Сите податоци на избраниот USB уред ќе бидат трајно избришани.</string>
+    <string name="flash_screen_title">Инсталација</string>
+    <string name="restrict">Ограничување на пристапот</string>
+    <string name="superuser_grant">Достапница на супер корисникот</string>
+    <string name="su_legacy_cmd">Предупредување, неподдржана команда.</string>
+    <string name="notification">Известување</string>
+    <string name="back">Назад</string>
+    <string name="superuser_toggle_notification">Нотификации</string>
+    <string name="superuser_toggle_revoke">Отмена</string>
+    <string name="superuser_policy_none">Нема апликации кои се поканиле за дозвола на суперузерот.</string>
+    <string name="log_data_none">Сè уште нема записи.</string>
+    <string name="log_data_magisk_none">Дометник за аплицирање е празен.</string>
+    <string name="log_save_failed">Не успеа да го спасат дневник</string>
+    <string name="target_pid">PID · ID на процесот на цел %s</string>
+    <string name="selinux_context">SELinux · Контекст на безбедноста %s</string>
+    <string name="supp_group">Дополнителна група · %s</string>
+    <string name="granted">Дозволено</string>
+    <string name="denied">Одбиено</string>
+    <string name="show_os_app">Покажете јадра апликации</string>
+    <string name="hide_filter_hint">Филтер по име</string>
+    <string name="sort_by_name">Соредување по име</string>
+    <string name="sort_by_package_name">Сортирање по име на пакетот</string>
+    <string name="sort_by_install_time">Соредување по време на инсталирање</string>
+    <string name="sort_by_update_time">Средирање по време на актуализација</string>
+    <string name="sort_reverse">Обратно нареди</string>
+    <string name="menu_sort">Подреди</string>
+    <string name="hide_search">Пребарување</string>
+    <string name="reboot_userspace">Презацвртете го корисничкиот интерфејс</string>
+    <string name="reboot_edl">Презацвртете во режим на итно преземање</string>
+    <string name="reboot_safe_mode">Безбеден режим</string>
+    <string name="module_version_author">%1$s · %2$s</string>
+    <string name="module_state_remove">Отстрани</string>
+    <string name="module_action">Акција</string>
+    <string name="module_state_restore">Врати</string>
+    <string name="module_action_install_external">Инсталирање од складиште</string>
+    <string name="suspend_text_riru">Модулот е паузен бидејќи следната функција е вклучена · %1$s</string>
+    <string name="suspend_text_zygisk">Модулот паузира бидејќи следното карактеристика е оневозможена · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · Модулот не може да се зареди бидејќи е несовместен.</string>
+    <string name="module_empty">Нема инсталиран модул</string>
+    <string name="confirm_install">%1$s — Сакате да го инсталирате овој модул?</string>
+    <string name="confirm_install_title">Потврдете ја инсталацијата</string>
+    <string name="settings_dark_mode_title">Мод на темата</string>
+    <string name="settings_dark_mode_message">Изберете режим кој најдобро одговара на вашиот стил!</string>
+    <string name="settings_dark_mode_light">Секогаш светло</string>
+    <string name="settings_dark_mode_system">Според системот</string>
+    <string name="settings_dark_mode_dark">Секогаш темно</string>
+    <string name="settings_download_path_title">Патеката за преземање</string>
+    <string name="settings_download_path_message">Файловите ќе бидат чувани тука · %1$s</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">Извршете делови од апликацијата во системскиот процес (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">Приврзување на списокот за исклучување (DenyList)</string>
+    <string name="settings_denylist_summary">Сите промени направени со апликацијата ќе бидат отфрлени за описените процеси.</string>
+    <string name="settings_denylist_config_title">Конфигурирање на списокот за исклучување (DenyList)</string>
+    <string name="settings_denylist_config_summary">Изберете процеси за додавање на списокот за исклучување</string>
+    <string name="settings_su_auth_title">Аутентификација на корисникот</string>
+    <string name="settings_su_auth_summary">Проверувајте го вашиот идентитет кога ќе се побара пристап на супер корисникот.</string>
+    <string name="settings_su_auth_insecure">Нема конфигуриран метод за аутентификација на уредот</string>
+    <string name="settings_su_restrict_title">Ограничување на привилегија на супер корисникот</string>
+    <string name="settings_su_restrict_summary">Ограничете ги новите апликации на супер корисниците по дефолт. Предупредување, повеќето апликации ќе престанат да работат.</string>
+    <string name="settings_customization">Прилагодување</string>
+    <string name="settings_color_mode">Уредот на боја</string>
+    <string name="color_mode_system">Системска</string>
+    <string name="color_mode_light">Светла</string>
+    <string name="color_mode_dark">Темна</string>
+    <string name="color_mode_monet_system">Monet (Системска)</string>
+    <string name="color_mode_monet_light">Monet (Светла)</string>
+    <string name="color_mode_monet_dark">Monet (Темна)</string>
+    <string name="settings_doh_title">DNS over HTTPS</string>
+    <string name="settings_doh_description">Отровање од DNS во некои земји</string>
+    <string name="settings_random_name_title">Користете случајно име на датотеката</string>
+    <string name="settings_random_name_description">Користете случајно име на датотеката за модифицираните слики и архиви.</string>
+    <string name="updated_channel">Ажурирање завршено</string>
+    <string name="su_notification_channel">Нотификации за надползвачите</string>
+    <string name="updated_title">Magisk · Апликација обновлена</string>
+    <string name="updated_text">Натискајте за отворање на апликацијата</string>
+    <string name="su_notification_granted_title">Superuser · Дозволено</string>
+    <string name="su_notification_denied_title">Superuser · Одбиено</string>
+    <string name="yes">Да</string>
+    <string name="no">Не</string>
+    <string name="enabled">Вклучено</string>
+    <string name="disabled">Исклучено</string>
+    <string name="close">Затвори</string>
+    <string name="done">Готово!</string>
+    <string name="done_action">Акција завршена · %1$s</string>
+    <string name="failure">Неуспешно!</string>
+    <string name="env_fix_msg">Потребна е дополнителна конфигурација.</string>
+    <string name="env_full_fix_msg">Преинсталирајте го Магиск од апликацијата за да бидете сигурни дека функционира правилно. Режимот за враќање не може да ги прочита правилно информациите за уредот.</string>
+    <string name="unsupport_magisk_msg">Magisk · Минимална поддржана верзија %1$s\n\nАпликацијата ќе претпостави дека Magisk не е инсталиран. Ве молиме да го ажурирате Magisk што е можно поскоро.</string>
+    <string name="unsupport_general_title">Абнормално стање</string>
+    <string name="unsupport_system_app_msg">Оваа апликација не може да се работи како системска апликација. Преинсталирајте ја како апликација за корисници.</string>
+    <string name="unsupport_other_su_msg">Извадете ја другата апликација за супер корисникот или повторно инсталирајте Magisk.</string>
+    <string name="unsupport_external_storage_msg">Магиск е инсталиран на надворешно складирање. Ве молиме преместете ја апликацијата во внатрешно складирање</string>
+    <string name="external_rw_permission_denied">Доставка на дозвола за складирање за да се овозможи оваа функционалност</string>
+    <string name="post_notifications_denied">Дозвол за доставување известувања за овозможување на оваа функционалност</string>
+    <string name="install_unknown_denied">Дозволете инсталирање на непознати апликации за да ја овозможите оваа функција.</string>
+    <string name="app_not_found">Нема апликација која да се справи со оваа акција</string>
+    <string name="reboot_apply_change">Презацврстување за да се применуваат промените</string>
+    <string name="running_exit_title">Операција во тек</string>
+    <string name="running_exit_msg">Може да не заврши операцијата.</string>
+    <string name="review_clear">Да се исчисти целиот дневник %1$s, вклучувајќи ги записите скриени со филтрите?</string>
+    <string name="review_raw">Целиот дневник може да содржи лични податоци, патеки, променливи на околината и приватни пораки. Проверете го пред споделување.</string>
+    <string name="review_summary">Резимето на целиот вчитан дневник го содржи само нивото на Android API и бројот на записи.</string>
+    <string name="review_private">Користете реферат</string>
+    <string name="review_full">Покажете го целиот дневник</string>
+    <string name="review_search">Проверете ги дневниците</string>
+    <string name="review_all">Прикажи ги сите</string>
+    <string name="review_warnings">Предупредувања и грешки</string>
+    <string name="review_title">Дисплеј и дијагностика</string>
+    <string name="review_black">Користете црно позадино во темен режим</string>
+    <string name="review_contrast">Високи контрастни фон</string>
+    <string name="review_motion">Сокраќање на анимирањата на табките</string>
+    <string name="review_compact">Скријте ја картичката за статус на домашниот екран</string>
+    <string name="review_size">Размер на текстот и површина на допир</string>
+    <string name="review_scope">Се зачувуваат само петте поставки за изглед погоре, без дозволи и податоци за сметките.</string>
+    <string name="review_backup">Зачувајте настройки на прикажување</string>
+    <string name="review_restore">Врати го настройките на прикажување</string>
+    <string name="review_history">Последните пет промени</string>
+    <string name="review_empty">Нема записи</string>
+    <string name="review_hash">Провери SHA-256 на датотеката</string>
+    <string name="review_expected">Очекуван SHA-256</string>
+    <string name="review_match">Контролните суми се совпаѓаат</string>
+    <string name="review_mismatch">Контролните суми се различни</string>
+    <string name="review_monitor">Локална дијагностика</string>
+    <string name="review_help">Помош</string>
+    <string name="review_help_text">Споредете го SHA-256 со доверлива вредност од издавачот. Совпаѓањето не гарантира безбедност на датотеката. Се мери само меморијата на Java heap. За да пријавите проблем, отворете ги дневниците и зачувајте резиме.</string>
+    <string name="review_cleanup">Избриши стари белешки за изданија</string>
+    <string name="review_cleanup_hint">Да се избришат белешките постари од 30 дена од кешот? Ова не може да се врати.</string>
+    <string name="review_failed">Операцијата не успеа, проверете дозвола и формат на датотеката.</string>
+    <string name="review_saved">Счувани настройки за прикажување</string>
+    <string name="review_finished">Очистена работа</string>
+    <string name="review_api">Историјата на излез бара Android 11 или подоцнежени.</string>
+    <string name="review_crash">Пад на апликацијата</string>
+    <string name="review_space">Слободен внатрешен простор · %1$d MiB</string>
+    <string name="review_low">Има помалку од 500 MiB слободен простор.</string>
+    <string name="review_heap">Искористена меморија на Java heap · %1$d MiB</string>
+    <string name="review_exits">Падови и блокирања при последните десет затворања на апликацијата</string>
+    <string name="start_slow">Стартирањето трае подолго од обично.</string>
+    <string name="start_failed">Апликацијата не започна.</string>
+    <string name="start_retry">Обиди се повторно</string>
+    <string name="log_operation_failed">Не можев да го читам или да го чистам дневник.</string>
+</resources>

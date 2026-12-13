@@ -1,0 +1,304 @@
+<resources>
+    <!--Universal-->
+
+    <!--Welcome Activity-->
+    <string name="modules">Moduli</string>
+    <string name="superuser">Superuser</string>
+    <string name="logs">Zapisnik događaja</string>
+    <string name="settings">Postavke</string>
+    <string name="install">Instaliranje</string>
+    <string name="section_home">Početna</string>
+    <string name="section_theme">Teme</string>
+
+    <!--Home-->
+    <string name="no_connection">Nema dostupne veze</string>
+    <string name="app_changelog">Popis izmjena</string>
+    <string name="loading">Učitavanje…</string>
+    <string name="update">Ažuriraj</string>
+    <string name="not_available">N/A</string>
+    <string name="hide">Sakrij</string>
+    <string name="home_package">Paket</string>
+
+    <string name="home_support_title">Podržite nas</string>
+    <string name="home_item_source">Izvor</string>
+    <string name="home_support_content">Magisk je i uvijek će biti besplatan i otvoren. Međutim, možete nam pokazati da vam je stalo slanjem male donacije.</string>
+    <string name="home_installed_version">Instalirana</string>
+    <string name="home_latest_version">Najnovija</string>
+    <string name="invalid_update_channel">Nevažeći kanal ažuriranja</string>
+    <string name="uninstall_magisk_title">Deinstaliraj Magisk</string>
+    <string name="uninstall_magisk_msg">Svi će moduli biti onemogućeni/uklonjeni!\nRoot će biti uklonjen!\nVaši su podaci potencijalno šifrirani, ako već nisu!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Zadrži prisilno šifirannje</string>
+    <string name="keep_dm_verity">Zadrži AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Recovery način</string>
+    <string name="install_options_title">Opcije</string>
+    <string name="install_method_title">Metoda</string>
+    <string name="install_next">Dalje</string>
+    <string name="install_start">Krenimo</string>
+    <string name="manager_download_install">Dodirnite za preuzimanje i instalaciju</string>
+    <string name="direct_install">Izravna instalacija (preporučeno)</string>
+    <string name="install_inactive_slot">Instaliraj u neaktivni utor (Nakon OTA)</string>
+    <string name="install_inactive_slot_msg">Vaš će se uređaj prisiliti pokrenuti s trenutnog neaktivnog mjesta nakon ponovnog pokretanja!\nKoristite tu opciju samo nakon što je OTA dovršena.\nContinue?</string>
+    <string name="setup_title">Dodatno postavljanje</string>
+    <string name="reboot_delay_toast">Ponovno pokretanje za 5 sekundi…</string>
+    <string name="flash_screen_title">Instalacija</string>
+
+    <!--Superuser-->
+
+    <string name="deny">Odbij</string>
+
+    <string name="grant">Odobri</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s su dodijeljena Superuser prava</string>
+    <string name="su_deny_toast">%1$s su odbijena Superuser prava</string>
+    <string name="su_snack_grant">Superuser prava su dodijeljena za %1$s</string>
+    <string name="su_snack_deny">Superuser prava su odbijena za %1$s</string>
+    <string name="su_snack_notif_on">Obavijesti za %1$s su odobrene</string>
+    <string name="su_snack_notif_off">Obavijesti za %1$s su odbijene</string>
+    <string name="su_snack_log_on">Zapisnik događaja omogućen je za %1$s</string>
+    <string name="su_snack_log_off">Zapisnik događaja onemogućen je za %1$s</string>
+    <string name="su_revoke_title">Opozvati?</string>
+    <string name="su_revoke_msg">Potvrdite da biste opozvali prava za %1$s?</string>
+    <string name="toast">Pop-up</string>
+    <string name="none">Nijedan</string>
+
+    <string name="superuser_toggle_notification">Obavijesti</string>
+    <string name="superuser_toggle_revoke">Opozovi</string>
+    <string name="superuser_policy_none">Još nijedna aplikacija nije zatražila Superuser prava.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Nemate zapisnika, pokušajte više upotrebljavati svoje aplikacije s omogućenim SU.</string>
+    <string name="log_data_magisk_none">Zapisnici Magiska su prazni, to je čudno.</string>
+    <string name="menuSaveLog">Spremi zapisnik</string>
+    <string name="menuClearLog">Izbriši zapisnik</string>
+    <string name="logs_cleared">Zapisnik uspješno izbrisan.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Ciljani UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!-- MagiskHide -->
+    <string name="show_system_app">Prikaži sistemske aplikacije</string>
+    <string name="hide_filter_hint">Filtriraj prema nazivu</string>
+    <string name="hide_search">Traži</string>
+
+    <!--Module -->
+    <string name="no_info_provided">(Nema podataka)</string>
+    <string name="reboot_recovery">Ponovo pokreni u Recovery</string>
+    <string name="reboot_bootloader">Ponovo pokreni u Bootloader</string>
+    <string name="reboot_download">Ponovo pokreni u Download</string>
+    <string name="reboot_edl">Ponovo pokreni u EDL</string>
+    <string name="module_version_author">%1$s od %2$s</string>
+    <string name="module_state_remove">Ukloni</string>
+    <string name="module_state_restore">Vrati</string>
+    <string name="module_action_install_external">Instaliraj iz pohrane</string>
+    <string name="update_available">Ažuriranje dostupno</string>
+
+    <!--Settings -->
+    <string name="settings_dark_mode_title">Teme</string>
+    <string name="settings_dark_mode_message">Odaberite temu koja najbolje odgovara vašem stilu!</string>
+    <string name="settings_dark_mode_light">Uvijek svijetla</string>
+    <string name="settings_dark_mode_system">Prati sustav</string>
+    <string name="settings_dark_mode_dark">Uvijek crna</string>
+    <string name="settings_download_path_title">Putanja preuzimanja</string>
+    <string name="settings_download_path_message">Datoteke će biti spremljene u %1$s</string>
+    <string name="language">Jezik</string>
+    <string name="system_default">(Zadano sustavom)</string>
+    <string name="settings_check_update_title">Provjeri za ažuriranja</string>
+    <string name="settings_check_update_summary">Povremeno provjeravaj ima li ažuriranja u pozadini</string>
+    <string name="settings_update_channel_title">Kanal ažuriranja</string>
+    <string name="settings_update_stable">Stabilna</string>
+    <string name="settings_update_beta">Beta</string>
+    <string name="settings_update_custom">Vlastiti kanal</string>
+    <string name="settings_update_custom_msg">Umetnite prilagođeni URL</string>
+    <string name="settings_hosts_title">Hostovi bez sistema</string>
+    <string name="settings_hosts_summary">Podrška za hostove bez sistema za Adblock aplikacije</string>
+    <string name="settings_hosts_toast">Dodan je modul hosta bez sistema</string>
+    <string name="superuser_notification">Superuser obavijest</string>
+    <string name="settings_customization">Prilagodba</string>
+    <string name="settings_doh_title">DNS preko HTTPS-a</string>
+    <string name="settings_doh_description">Zaobilazno trovanje DNS-om u nekim zemljama</string>
+
+    <string name="multiuser_mode">Višekorisnički način rada</string>
+    <string name="settings_owner_only">Samo vlasnik uređaja</string>
+    <string name="settings_owner_manage">Upravljano od strane vlasnika uređaja</string>
+    <string name="settings_user_independent">Neovisno o korisniku</string>
+    <string name="owner_only_summary">Samo vlasnik ima root pristup</string>
+    <string name="owner_manage_summary">Samo vlasnik može upravljati root pristupom i primati zahtjeve za root pristup</string>
+    <string name="user_independent_summary">Svaki korisnik ima vlastita root pravila</string>
+
+    <string name="mount_namespace_mode">Postavljanje imenskog prostora</string>
+    <string name="settings_ns_global">Globalni imenski prostor</string>
+    <string name="settings_ns_requester">Naslijediti imenski prostor</string>
+    <string name="settings_ns_isolate">Izolirani imenski prostor</string>
+    <string name="global_summary">Sve root sesije koriste globalni imenski prostor</string>
+    <string name="requester_summary">Root sesije će naslijediti imenski prostor tražitelja</string>
+    <string name="isolate_summary">Svaka root sesija ima svoj vlastiti imenski prostor</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magisk Ažuriranja</string>
+    <string name="progress_channel">Obavijesti o napretku</string>
+    <string name="download_complete">Preuzimanje završeno</string>
+    <string name="download_file_error">Pogreška pri preuzimanju datoteke</string>
+    <string name="magisk_update_title">Dostupno je Magisk ažuriranje!</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+    <string name="repo_install_title">Instaliraj %1$s %2$s(%3$d)</string>
+    <string name="download">Preuzmi</string>
+    <string name="reboot">Ponovno pokreni</string>
+    <string name="release_notes">Bilješke o izdavanju aplikacije</string>
+    <string name="flashing">Apliciranje…</string>
+    <string name="done">Dovršeno!</string>
+    <string name="failure">Nije uspjelo</string>
+    <string name="open_link_failed_toast">Nije pronađena aplikacija za otvaranje veze</string>
+    <string name="complete_uninstall">Dovršite deinstalaciju</string>
+    <string name="restore_img">Vrati Images</string>
+    <string name="restore_img_msg">Vraćanje…</string>
+    <string name="restore_done">Vraćanje je dovršeno!</string>
+    <string name="restore_fail">Izvorna Sig. kopija ne postoji!</string>
+    <string name="setup_fail">Postavljanje nije uspjelo</string>
+    <string name="env_fix_title">Zahtijeva dodatno postavljanje</string>
+    <string name="setup_msg">Postavljanje okruženja za pokretanje…</string>
+    <string name="unsupport_magisk_title">Nepodržana Magisk verzija</string>
+    <string name="external_rw_permission_denied">Odobrite dopuštenje za pohranu da biste omogućili ovu funkciju</string>
+    <string name="app_not_found">Nije pronađena nijedna aplikacijaza obradu ove radnju</string>
+    <string name="review_android_backup">Sigurnosna kopija i prijenos</string>
+    <string name="review_android_backup_summary">Android određuje raspored izrade kopija i upravlja prijenosom. Nakon isključivanja postavke izgleda ostaju na telefonu. Stare kopije mogu ostati u oblaku.</string>
+
+    <string name="denylist">DenyList</string>
+    <string name="not_installed">Nije instalirano</string>
+    <string name="home_app_title">Aplikacija</string>
+    <string name="reinstall">Ponovno instaliraj</string>
+    <string name="home_notice_content">Magisk preuzimajte isključivo sa službene stranice na GitHubu. Datoteke iz nepoznatih izvora mogu biti zlonamjerne!</string>
+    <string name="home_follow_title">Prati nas</string>
+    <string name="patch_image">Modificirajte firmware ili disk sliku</string>
+    <string name="patch_image_msg">Podržani formati datoteke i rezultati\n• <b>Slika za pokretanje ili oporavak (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Upgradnja sustava ili proizvodni paket (.zip, payload.bin)</b> — Slika se izvlači i modifikuje → .img\n• <b>Odin · Komunikacijski sustav (.tar)</b> — Slika unutar arhiva je modificirana → .tar\n• <b>Googlebook · Izvrat oporavka (.bin, .zip)</b> — Rezultat se čuva kao datoteka ili piše na USB disk (.bin / USB)</string>
+    <string name="select_from_storage">Izbor iz skladišta</string>
+    <string name="download_dialog_title">Ubaci URL-a slike</string>
+    <string name="download_dialog_msg">OTA · Potpuno ažuriranje sustava ili slika tvornice</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Priključite najnoviju sliku oporavka</string>
+    <string name="download_pixel_factory_image">Pixel · Snimite najnoviju fabriku</string>
+    <string name="output_destination">Gdje se čuva rezultat</string>
+    <string name="save_to_file">Sačuvanje u datoteku</string>
+    <string name="no_usb_drive_found">Nema USB pogona.</string>
+    <string name="usb_overwrite_warning">Svi podaci na odabranom USB uređaju bit će trajno izbrisani.</string>
+    <string name="restrict">Ograničavanje pristupa</string>
+    <string name="superuser_grant">Pristup super korisnika</string>
+    <string name="su_legacy_cmd">Upozorenje! Otkriven je nepodržani naredbeni redak.</string>
+    <string name="notification">Obavijest</string>
+    <string name="back">Natrag</string>
+    <string name="log_save_failed">Ne uspjeli spasiti dnevnik</string>
+    <string name="target_pid">PID · ID cilja %s</string>
+    <string name="selinux_context">SELinux · Sljedeći članak %s</string>
+    <string name="supp_group">Dodatna skupina · %s</string>
+    <string name="granted">Odobreno</string>
+    <string name="denied">Odbijeno</string>
+    <string name="show_os_app">Pokaži osnovne aplikacije</string>
+    <string name="sort_by_name">Sortiranje po imenu</string>
+    <string name="sort_by_package_name">Sortiranje po nazivu paketa</string>
+    <string name="sort_by_install_time">Sortiranje po vremenu instalacije</string>
+    <string name="sort_by_update_time">Sortiranje po vremenu ažuriranja</string>
+    <string name="sort_reverse">Povratite red</string>
+    <string name="menu_sort">Razvrstaj</string>
+    <string name="reboot_userspace">Ponovno pokrenite korisnički interfejs</string>
+    <string name="reboot_safe_mode">Sigurni način</string>
+    <string name="module_action">Akcije</string>
+    <string name="suspend_text_riru">Modul je zaustavljen jer je uključena sljedeća funkcija · %1$s</string>
+    <string name="suspend_text_zygisk">Modul je zaustavljen jer je sledeća funkcija isključena · %1$s</string>
+    <string name="zygisk_module_unloaded">Zygisk · Modul se nije mogao učitati jer je nespojiv.</string>
+    <string name="module_empty">Ne instalirani modul</string>
+    <string name="confirm_install">%1$s — Želiš li instalirati ovaj modul?</string>
+    <string name="confirm_install_title">Potvrdi instalaciju</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_zygisk_summary">Uloženi su dijelovi aplikacije u sustavnom procesu (Magisk · Zygote)</string>
+    <string name="settings_denylist_title">Prikupljanje spiska isključenja (DenyList)</string>
+    <string name="settings_denylist_summary">Sve promjene koje je podnijela zahtjev bit će poništene za navedene procese.</string>
+    <string name="settings_denylist_config_title">Konfigurirajte popis isključenja (DenyList)</string>
+    <string name="settings_denylist_config_summary">Izbor procesa za dodavanje na popis isključenja</string>
+    <string name="settings_su_auth_title">Autentikacija korisnika</string>
+    <string name="settings_su_auth_summary">Provjerite identitet kada se zatraži pristup super korisniku.</string>
+    <string name="settings_su_auth_insecure">U uređaju nije konfiguriran metod autentifikacije</string>
+    <string name="settings_su_restrict_title">Ograničavanje privilegija nadupitnika</string>
+    <string name="settings_su_restrict_summary">Ograničite nove aplikacije super korisnika po prednapisu. Većina aplikacija prestaje raditi, aktivirajte samo ako razumijete posljedice.</string>
+    <string name="settings_color_mode">Režim boje</string>
+    <string name="color_mode_system">Sustav</string>
+    <string name="color_mode_light">Svijetlo</string>
+    <string name="color_mode_dark">Tamno</string>
+    <string name="color_mode_monet_system">Monet (Sustav)</string>
+    <string name="color_mode_monet_light">Monet (Svijetlo)</string>
+    <string name="color_mode_monet_dark">Monet (Tamno)</string>
+    <string name="settings_random_name_title">Koristite slučajno ime datoteke</string>
+    <string name="settings_random_name_description">Koristite slučajno ime datoteke za modifikovane slike i arhive.</string>
+    <string name="updated_channel">U potpunosti ažuriran</string>
+    <string name="su_notification_channel">Uputni sustav</string>
+    <string name="updated_title">Magisk · Upgradiran zahtjev</string>
+    <string name="updated_text">Kliknite da otvorite aplikaciju</string>
+    <string name="su_notification_granted_title">Superuser · Odobreno</string>
+    <string name="su_notification_denied_title">Superuser · Odbijeno</string>
+    <string name="enabled">Uključeno</string>
+    <string name="disabled">Isključeno</string>
+    <string name="close">Zatvori</string>
+    <string name="done_action">Postupak završen · %1$s</string>
+    <string name="env_fix_msg">Želite li nastaviti i ponovno pokrenuti uređaj?</string>
+    <string name="env_full_fix_msg">Ponovno instalirati Magisk iz aplikacije kako bi se osiguralo da radi pravilno. Reakcijski režim ne može čitati ispravne informacije o uređaju.</string>
+    <string name="unsupport_magisk_msg">Magisk · Minimalna podržana verzija %1$s\n\nAplikacija će pretpostaviti da Magisk nije instaliran.</string>
+    <string name="unsupport_general_title">Neobično stanje</string>
+    <string name="unsupport_system_app_msg">Ova aplikacija ne može se pokrenuti kao sustavna aplikacija.</string>
+    <string name="unsupport_other_su_msg">Uklonite drugu aplikaciju super korisnika ili ponovno instalirate Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk je instaliran na vanjsko skladište.</string>
+    <string name="post_notifications_denied">Dozvola za primanje obavijesti za omogućivanje ove funkcionalnosti</string>
+    <string name="install_unknown_denied">omogućiti instalaciju nepoznatog primjene da omogući ovu funkciju.</string>
+    <string name="reboot_apply_change">Preprema za primjenu promjena</string>
+    <string name="running_exit_title">U toku je operacija</string>
+    <string name="running_exit_msg">Trenutno operacija možda neće završiti.</string>
+    <string name="review_clear">Izbrisati cijeli zapisnik %1$s, uključujući stavke skrivene filtrima?</string>
+    <string name="review_raw">Cijeli zapisnik može sadržavati osobne podatke, putanje, varijable okruženja i privatne poruke. Provjerite ga prije dijeljenja.</string>
+    <string name="review_summary">Sažetak cijelog učitanog zapisnika sadrži samo razinu Android API-ja i broj stavki.</string>
+    <string name="review_private">Koristite sažetak</string>
+    <string name="review_full">Pokaži cijeli dnevnik</string>
+    <string name="review_search">Pretražite dnevnik</string>
+    <string name="review_all">Prikaži sve</string>
+    <string name="review_warnings">Upozora i pogreške</string>
+    <string name="review_title">Prikaz i dijagnostika</string>
+    <string name="review_black">Koristite crnu pozadinu u tamnom režimu</string>
+    <string name="review_contrast">Visoki kontrastna pozadina</string>
+    <string name="review_motion">Smanjenje animacija za tab</string>
+    <string name="review_compact">Skrij status karticu na početnom ekranu</string>
+    <string name="review_size">Veličina i površina dodira teksta</string>
+    <string name="review_scope">Sprema se samo pet navedenih postavki izgleda, bez dopuštenja i podataka računa.</string>
+    <string name="review_backup">Spamljanje postavki prikaza</string>
+    <string name="review_restore">Obnova postavki prikaza</string>
+    <string name="review_history">Posljednje 5 promjena</string>
+    <string name="review_empty">Nema ulaganja</string>
+    <string name="review_hash">Provjeri SHA-256 datoteke</string>
+    <string name="review_expected">Očekivani SHA-256</string>
+    <string name="review_match">Kontrolni zbrojevi se podudaraju</string>
+    <string name="review_mismatch">Kontrolni zbrojevi se razlikuju</string>
+    <string name="review_monitor">Lokalna dijagnoza</string>
+    <string name="review_help">Pomoć</string>
+    <string name="review_help_text">Usporedite SHA-256 s pouzdanom vrijednošću izdavača. Podudaranje ne jamči sigurnost datoteke. Mjeri se samo memorija Java hrpe. Za prijavu problema otvorite zapisnike i spremite sažetak.</string>
+    <string name="review_cleanup">Ukloni stare bilješke o izdanjima</string>
+    <string name="review_cleanup_hint">Izbrisati iz predmemorije bilješke o izdanjima starije od 30 dana? To se ne može poništiti.</string>
+    <string name="review_failed">Operacija je propala.</string>
+    <string name="review_saved">Nastavke prikaza</string>
+    <string name="review_finished">Posvjetljen je čišćenje</string>
+    <string name="review_api">Istorija izlaza zahtijeva Android 11 ili novije.</string>
+    <string name="review_crash">Rušenje aplikacije</string>
+    <string name="review_space">Slobodan prostor u internoj pohrani · %1$d MiB</string>
+    <string name="review_low">Dostupno je manje od 500 MiB.</string>
+    <string name="review_heap">Zauzeta memorija Java hrpe · %1$d MiB</string>
+    <string name="review_exits">Rušenja i zastoji pri posljednjih deset zatvaranja aplikacije</string>
+    <string name="start_slow">Za početak treba duže nego obično.</string>
+    <string name="start_failed">Aplikacija nije pokrenuta.</string>
+    <string name="start_retry">Pokušaj ponovno</string>
+    <string name="log_operation_failed">Nisam mogao čitati ili očistiti dnevnik.</string>
+</resources>

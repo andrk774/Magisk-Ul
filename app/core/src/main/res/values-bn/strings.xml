@@ -1,0 +1,305 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">মডিউল</string>
+    <string name="superuser">সুপার ইউজার</string>
+    <string name="logs">লগ</string>
+    <string name="settings">সেটিংস</string>
+    <string name="install">ইনস্টল করুন</string>
+    <string name="section_home">হোম</string>
+    <string name="section_theme">থিম</string>
+    <string name="denylist">ডিনাইলিস্ট</string>
+
+    <!--Home-->
+    <string name="no_connection">কোনো সংযোগ উপলব্ধ নেই</string>
+    <string name="app_changelog">চেঞ্জলগ</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="update">হালনাগাদ</string>
+    <string name="not_available">N/A</string>
+    <string name="hide">লুকান</string>
+    <string name="home_package">প্যাকেজ</string>
+    <string name="home_app_title">অ্যাপ</string>
+
+    <string name="home_notice_content">শুধুমাত্র অফিসিয়াল গিটহাব পেজ থেকে ম্যাজিস্ক ডাউনলোড করুন। অজানা উৎস থেকে ফাইল ক্ষতিকর হতে পারে!</string>
+    <string name="home_support_title">আমাদের সমর্থন</string>
+    <string name="home_follow_title">আমাদের অনুসরণ করো</string>
+    <string name="home_item_source">সূত্র</string>
+    <string name="home_support_content">ম্যাজিস্ক হল, এবং সবসময় থাকবে, বিনামূল্যে, এবং ওপেন সোর্স। তবে আপনি দান করার মাধ্যমে আমাদের দেখাতে পারেন যে আপনি যত্নশীল।</string>
+    <string name="home_installed_version">ইনস্টল করা হয়েছে</string>
+    <string name="home_latest_version">সর্বশেষ</string>
+    <string name="invalid_update_channel">অবৈধ আপডেট চ্যানেল</string>
+    <string name="uninstall_magisk_title">ম্যাজিস্ক আনইনস্টল করুন</string>
+    <string name="uninstall_magisk_msg">সমস্ত মডিউল নিষ্ক্রিয়/মুছে ফেলা হবে!\nরুট সরানো হবে!\nম্যাজিস্ক ব্যবহারের মাধ্যমে এনক্রিপ্ট করা যে কোনও অভ্যন্তরীণ স্টোরেজ পুনরায় এনক্রিপ্ট করা হবে!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">এনক্রিপশন সংরক্ষণ করুন</string>
+    <string name="keep_dm_verity">AVB 2.0/dm-verity সংরক্ষণ করুন</string>
+    <string name="recovery_mode">পুনরুদ্ধার অবস্থা</string>
+    <string name="install_options_title">অপশন</string>
+    <string name="install_method_title">পদ্ধতি</string>
+    <string name="install_next">পরবর্তী</string>
+    <string name="install_start">চলো যাই</string>
+    <string name="manager_download_install">ডাউনলোড এবং ইনস্টল করুন</string>
+    <string name="direct_install">সরাসরি ইনস্টল</string>
+    <string name="install_inactive_slot">নিষ্ক্রিয় স্লটে ইনস্টল করুন (OTA এর পরে)</string>
+    <string name="install_inactive_slot_msg">রিবুট করার পরে আপনার ডিভাইসটিকে বর্তমান নিষ্ক্রিয় স্লটে বুট করতে বাধ্য করা হবে!\It হয়ে গেলেই এই বিকল্পটি ব্যবহার করুন।\চালিয়ে রাখবেন?</string>
+    <string name="setup_title">অতিরিক্ত সেটআপ</string>
+    <string name="reboot_delay_toast">৫ সেকেন্ডের মধ্যে রিবুট হচ্ছে…</string>
+    <string name="flash_screen_title">স্থাপন</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">অস্বীকার করুন</string>
+
+    <string name="grant">প্রদান</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">%1$s সুপার ইউজার অধিকার দেওয়া হয়েছিল</string>
+    <string name="su_deny_toast">%1$s সুপার ইউজার অধিকার অস্বীকার করা হয়েছিল</string>
+    <string name="su_snack_grant">%1$s-এর সুপার ব্যবহারকারীর অধিকার মঞ্জুর করা হয়েছে</string>
+    <string name="su_snack_deny">%1$s-এর সুপার ব্যবহারকারীর অধিকার অস্বীকার করা হয়েছে৷</string>
+    <string name="su_snack_notif_on">%1$s-এর বিজ্ঞপ্তিগুলি সক্ষম করা হয়েছে৷</string>
+    <string name="su_snack_notif_off">%1$s-এর বিজ্ঞপ্তিগুলি অক্ষম করা হয়েছে৷</string>
+    <string name="su_snack_log_on">%1$s এর লগিং সক্ষম করা হয়েছে৷</string>
+    <string name="su_snack_log_off">%1$s এর লগিং অক্ষম করা হয়েছে৷</string>
+    <string name="su_revoke_title">প্রত্যাহার করুন?</string>
+    <string name="su_revoke_msg">%1$s সুপার ব্যবহারকারীর অধিকার প্রত্যাহার করতে নিশ্চিত করুন৷</string>
+    <string name="toast">টোস্ট</string>
+    <string name="none">কোনোটিই নয়</string>
+    <string name="superuser_toggle_notification">বিজ্ঞপ্তি</string>
+    <string name="superuser_toggle_revoke">প্রত্যাহার করুন</string>
+    <string name="superuser_policy_none">কোনো অ্যাপ এখনও সুপার ইউজারের অনুমতি চায়নি।</string>
+
+    <!--Logs-->
+    <string name="log_data_none">আপনি লগ-মুক্ত, আপনার রুট অ্যাপগুলি আরও ব্যবহার করার চেষ্টা করুন৷</string>
+    <string name="log_data_magisk_none">ম্যাজিস্ক লগগুলি খালি, এটি অদ্ভুত</string>
+    <string name="menuSaveLog">লগ সংরক্ষণ</string>
+    <string name="menuClearLog">এখন লগ সাফ করুন</string>
+    <string name="logs_cleared">লগ সফলভাবে সাফ করা হয়েছে৷</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">লক্ষ্য UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">সিস্টেম অ্যাপ দেখান</string>
+    <string name="show_os_app">ওএস অ্যাপ দেখান</string>
+    <string name="hide_filter_hint">নাম অনুসারে ফিল্টার করুন</string>
+    <string name="hide_search">অনুসন্ধান করুন</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(কোন তথ্য প্রদান করা হয়</string>
+    <string name="reboot_userspace">নরম রিবুট</string>
+    <string name="reboot_recovery">রিকভারিতে রিবুট করুন</string>
+    <string name="reboot_bootloader">বুটলোডারে রিবুট করুন</string>
+    <string name="reboot_download">ডাউনলোড করতে রিবুট করুন</string>
+    <string name="reboot_edl">EDL এ রিবুট করুন</string>
+    <string name="module_version_author">%1$s by %2$s</string>
+    <string name="module_state_remove">অপসারণ</string>
+    <string name="module_state_restore">পুনরুদ্ধার করুন</string>
+    <string name="module_action_install_external">স্টোরেজ থেকে ইনস্টল করুন</string>
+    <string name="update_available">আপডেট উপলব্ধ</string>
+    <string name="suspend_text_riru">মডিউল সাসপেন্ড করা হয়েছে কারণ %1$s সক্ষম হয়েছে৷</string>
+    <string name="suspend_text_zygisk">মডিউল সাসপেন্ড করা হয়েছে কারণ %1$s সক্ষম করা নেই৷</string>
+    <string name="zygisk_module_unloaded">অসামঞ্জস্যতার কারণে জাইগিস্ক মডিউল লোড করা হয়নি</string>
+    <string name="module_empty">কোন মডিউল ইনস্টল করা নেই</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">থিম মোড</string>
+    <string name="settings_dark_mode_message">আপনার শৈলী সবচেয়ে উপযুক্ত মোড নির্বাচন করুন!</string>
+    <string name="settings_dark_mode_light">সবসময় আলো</string>
+    <string name="settings_dark_mode_system">সিস্টেম অনুসরণ করুন</string>
+    <string name="settings_dark_mode_dark">সবসময় অন্ধকার</string>
+    <string name="settings_download_path_title">পাথ ডাউনলোড করুন</string>
+    <string name="settings_download_path_message">ফাইলগুলি %1$s এ সংরক্ষণ করা হবে৷</string>
+    <string name="language">ভাষা</string>
+    <string name="system_default">(সিস্টেমের ডিফল্ট)</string>
+    <string name="settings_check_update_title">আপডেট চেক করুন</string>
+    <string name="settings_check_update_summary">পর্যায়ক্রমে পটভূমিতে আপডেটের জন্য চেক করুন</string>
+    <string name="settings_update_channel_title">চ্যানেল আপডেট করুন</string>
+    <string name="settings_update_stable">স্থিতিশীল</string>
+    <string name="settings_update_beta">বেটা</string>
+    <string name="settings_update_custom">কাস্টম</string>
+    <string name="settings_update_custom_msg">একটি কাস্টম চ্যানেল URL সন্নিবেশ করুন</string>
+    <string name="settings_zygisk_summary">জাইগোট ডেমনে ম্যাজিস্কের অংশগুলি চালান</string>
+    <string name="settings_denylist_title">তালিকা অস্বীকার করুন প্রয়োগ করুন</string>
+    <string name="settings_denylist_summary">ডিনালিস্টের প্রসেসগুলিতে সমস্ত ম্যাজিস্ক পরিবর্তনগুলি ফিরিয়ে দেওয়া হবে</string>
+    <string name="settings_denylist_config_title">অস্বীকার তালিকা কনফিগার করুন</string>
+    <string name="settings_denylist_config_summary">অস্বীকৃত তালিকায় অন্তর্ভুক্ত করার জন্য প্রক্রিয়াগুলি নির্বাচন করুন৷</string>
+    <string name="settings_hosts_title">সিস্টেমহীন হোস্ট</string>
+    <string name="settings_hosts_summary">বিজ্ঞাপন ব্লকিং অ্যাপের জন্য সিস্টেমলেস হোস্ট</string>
+    <string name="settings_hosts_toast">সিস্টেমহীন হোস্ট মডিউল যোগ করা হয়েছে</string>
+    <string name="superuser_notification">সুপার ইউজার বিজ্ঞপ্তি</string>
+
+
+    <string name="settings_customization">কাস্টমাইজেশন</string>
+    <string name="settings_doh_title">HTTPS এর উপর ডিএনএস</string>
+    <string name="settings_doh_description">কিছু দেশে ডিএনএস বিষক্রিয়ার সমাধান</string>
+
+    <string name="multiuser_mode">মাল্টিউজার মোড</string>
+    <string name="settings_owner_only">শুধুমাত্র ডিভাইসের মালিক</string>
+    <string name="settings_owner_manage">ডিভাইস মালিক পরিচালিত</string>
+    <string name="settings_user_independent">ব্যবহারকারী-স্বাধীন</string>
+    <string name="owner_only_summary">শুধুমাত্র মালিকের রুট অ্যাক্সেস আছে</string>
+    <string name="owner_manage_summary">শুধুমাত্র মালিকই রুট অ্যাক্সেস পরিচালনা করতে পারে এবং অনুরোধ প্রম্পট গ্রহণ করতে পারে</string>
+    <string name="user_independent_summary">প্রতিটি ব্যবহারকারীর নিজস্ব পৃথক রুট নিয়ম আছে</string>
+
+    <string name="mount_namespace_mode">মাউন্ট নেমস্পেস মোড</string>
+    <string name="settings_ns_global">গ্লোবাল নেমস্পেস</string>
+    <string name="settings_ns_requester">নেমস্পেস ইনহেরিট করুন</string>
+    <string name="settings_ns_isolate">বিচ্ছিন্ন নামস্থান</string>
+    <string name="global_summary">সমস্ত রুট সেশন গ্লোবাল মাউন্ট নেমস্পেস ব্যবহার করে</string>
+    <string name="requester_summary">রুট সেশন অনুরোধকারীর নামস্থান উত্তরাধিকারী হবে</string>
+    <string name="isolate_summary">প্রতিটি রুট সেশনের নিজস্ব বিচ্ছিন্ন নামস্থান থাকবে</string>
+
+    <!--Notifications-->
+    <string name="update_channel">ম্যাজিস্ক আপডেট</string>
+    <string name="progress_channel">অগ্রগতি বিজ্ঞপ্তি</string>
+    <string name="updated_channel">আপডেট সম্পূর্ণ</string>
+    <string name="download_complete">ডাউনলোড শেষ</string>
+    <string name="download_file_error">ফাইল ডাউনলোড করার সময় ত্রুটি</string>
+    <string name="magisk_update_title">ম্যাজিস্ক আপডেট উপলব্ধ!</string>
+    <string name="updated_title">ম্যাজিস্ক আপডেট</string>
+    <string name="updated_text">অ্যাপ খুলতে আলতো চাপুন</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">হ্যাঁ</string>
+    <string name="no">না</string>
+    <string name="repo_install_title">ইনস্টল করুন %1$s %2$s(%3$d)</string>
+    <string name="download">ডাউনলোড করুন</string>
+    <string name="reboot">রিবুট করুন</string>
+    <string name="release_notes">অব্যাহতি পত্র</string>
+    <string name="flashing">ঝলকানি…</string>
+    <string name="done">সম্পন্ন!</string>
+    <string name="failure">ব্যর্থ হয়েছে!</string>
+    <string name="open_link_failed_toast">লিঙ্ক খোলার জন্য কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="complete_uninstall">সম্পূর্ণ আনইনস্টল করুন</string>
+    <string name="restore_img">ছবি পুনরুদ্ধার করুন</string>
+    <string name="restore_img_msg">পুনরুদ্ধার করা হচ্ছে…</string>
+    <string name="restore_done">পুনরুদ্ধার করা হয়েছে!</string>
+    <string name="restore_fail">স্টক ব্যাকআপ বিদ্যমান নেই!</string>
+    <string name="setup_fail">সেটআপ ব্যর্থ হয়েছে৷</string>
+    <string name="env_fix_title">অতিরিক্ত সেটআপ প্রয়োজন</string>
+    <string name="env_fix_msg">ম্যাজিস্ক সঠিকভাবে কাজ করার জন্য আপনার ডিভাইসের অতিরিক্ত সেটআপ প্রয়োজন। আপনি কি এগিয়ে যেতে এবং রিবুট করতে চান?</string>
+    <string name="setup_msg">চলমান পরিবেশ সেটআপ…</string>
+    <string name="unsupport_magisk_title">অসমর্থিত ম্যাজিস্ক সংস্করণ</string>
+    <string name="unsupport_magisk_msg">অ্যাপটির এই সংস্করণটি %1$s-এর চেয়ে কম ম্যাগিস্ক সংস্করণগুলিকে সমর্থন করে না৷\n\nঅ্যাপটি এমন আচরণ করবে যেন কোনও ম্যাজিস্ক ইনস্টল করা নেই, দয়া করে যত তাড়াতাড়ি সম্ভব ম্যাজিস্ক আপগ্রেড করুন।</string>
+    <string name="unsupport_general_title">অস্বাভাবিক অবস্থা</string>
+    <string name="unsupport_system_app_msg">এই অ্যাপটিকে একটি সিস্টেম অ্যাপ হিসেবে চালানো সমর্থিত নয়। অনুগ্রহ করে অ্যাপটিকে একটি ব্যবহারকারী অ্যাপে ফিরিয়ে দিন।</string>
+    <string name="unsupport_other_su_msg">ম্যাজিস্ক থেকে নয় একটি \"su\" বাইনারি সনাক্ত করা হয়েছে। অনুগ্রহ করে কোনো প্রতিযোগী রুট সমাধান সরান এবং/অথবা ম্যাজিস্ক পুনরায় ইনস্টল করুন।</string>
+    <string name="unsupport_external_storage_msg">ম্যাজিস্ক বহিরাগত স্টোরেজ ইনস্টল করা হয়। অনুগ্রহ করে অ্যাপটিকে অভ্যন্তরীণ সঞ্চয়স্থানে সরান৷</string>
+    <string name="external_rw_permission_denied">এই কার্যকারিতা সক্ষম করতে স্টোরেজ অনুমতি দিন</string>
+    <string name="post_notifications_denied">নোটিফিকেশন এর অনোমতি দিন</string>
+    <string name="install_unknown_denied">এই কার্যকারিতা সক্ষম করতে "অজানা অ্যাপগুলি ইনস্টল করুন" এর অনুমতি দিন</string>
+    <string name="app_not_found">এই ক্রিয়াটি পরিচালনা করার জন্য কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="reboot_apply_change">পরিবর্তনগুলি প্রয়োগ করতে রিবুট করুন</string>
+    <string name="review_android_backup">ব্যাকআপ ও স্থানান্তর</string>
+    <string name="review_android_backup_summary">Android ব্যাকআপের সময়সূচি ও স্থানান্তর নিয়ন্ত্রণ করে। বন্ধ করলে প্রদর্শনের সেটিংস ফোনে থাকবে। পুরোনো কপি ক্লাউডে থেকে যেতে পারে।</string>
+
+    <string name="not_installed">ইনস্টল করা নেই</string>
+    <string name="reinstall">আবার ইনস্টল করুন</string>
+    <string name="patch_image">ফার্মওয়্যার বা ডিস্ক চিত্র পরিবর্তন করুন</string>
+    <string name="patch_image_msg">সমর্থিত ফাইল ফরম্যাট এবং ফলাফল\n• <b>বুট বা পুনরুদ্ধার চিত্র (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · সিস্টেম আপডেট বা কারখানার প্যাকেজ (.zip, payload.bin)</b> — ছবিটি বের করা হয় এবং সংশোধন করা হয় → .img\n• <b>Odin · ফার্মওয়্যার (.tar)</b> — আর্কাইভের ভিতরে চিত্রটি পরিবর্তন করা হয়েছে। আউটপুট বিন্যাস → .tar\n• <b>Googlebook · পুনরুদ্ধার চিত্র (.bin, .zip)</b> — ফলাফলটি একটি ফাইল হিসাবে সংরক্ষণ করা হয় অথবা একটি ইউএসবি ড্রাইভে লেখা হয় (.bin / USB)</string>
+    <string name="select_from_storage">স্টোরেজ থেকে নির্বাচন করুন</string>
+    <string name="download_dialog_title">চিত্র URL এ লিখুন</string>
+    <string name="download_dialog_msg">OTA · সম্পূর্ণ সিস্টেম আপডেট বা কারখানার চিত্র</string>
+    <string name="download_googlebook_recovery_image">Googlebook · সর্বশেষ পুনরুদ্ধার চিত্র ডাউনলোড করুন</string>
+    <string name="download_pixel_factory_image">Pixel · সর্বশেষ কারখানার ছবি ডাউনলোড করুন</string>
+    <string name="output_destination">ফলাফল কোথায় সংরক্ষণ করা যায়</string>
+    <string name="save_to_file">একটি ফাইল সংরক্ষণ করুন</string>
+    <string name="no_usb_drive_found">ইউএসবি ড্রাইভ পাওয়া যায়নি, ইউএসবি ড্রিভ সংযুক্ত করুন।</string>
+    <string name="usb_overwrite_warning">নির্বাচিত USB ড্রাইভের সব তথ্য স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="restrict">অ্যাক্সেস সীমাবদ্ধ করা</string>
+    <string name="superuser_grant">সুপার ইউজার অ্যাক্সেস প্রদান</string>
+    <string name="su_legacy_cmd">সতর্কতা, অপ্রতিষ্ঠিত কমান্ড লাইন।</string>
+    <string name="notification">বিজ্ঞপ্তি</string>
+    <string name="back">ফিরুন</string>
+    <string name="log_save_failed">লগ সংরক্ষণ করতে ব্যর্থ</string>
+    <string name="target_pid">PID · লক্ষ্য প্রক্রিয়া আইডি %s</string>
+    <string name="selinux_context">SELinux · নিরাপত্তা প্রসঙ্গে %s</string>
+    <string name="supp_group">অতিরিক্ত গ্রুপ · %s</string>
+    <string name="granted">অনুমোদিত</string>
+    <string name="denied">প্রত্যাখ্যাত</string>
+    <string name="sort_by_name">নাম অনুসারে সাজানো</string>
+    <string name="sort_by_package_name">প্যাকেজের নাম অনুসারে সাজানো</string>
+    <string name="sort_by_install_time">ইনস্টলেশন সময় অনুযায়ী সাজানো</string>
+    <string name="sort_by_update_time">আপডেটের সময় অনুযায়ী সাজানো</string>
+    <string name="sort_reverse">অর্ডারটি বাতিল করুন</string>
+    <string name="menu_sort">সাজান</string>
+    <string name="reboot_safe_mode">নিরাপদ মোড</string>
+    <string name="module_action">কর্ম</string>
+    <string name="confirm_install">%1$s — আপনি এই মডিউল ইনস্টল করতে চান?</string>
+    <string name="confirm_install_title">ইনস্টলেশন নিশ্চিত করুন</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">ব্যবহারকারীর প্রমাণীকরণ</string>
+    <string name="settings_su_auth_summary">সুপার ইউজার অ্যাক্সেস অনুরোধ করলে আপনার পরিচয় যাচাই করুন।</string>
+    <string name="settings_su_auth_insecure">ডিভাইসে কোন প্রমাণীকরণ পদ্ধতি কনফিগার করা নেই</string>
+    <string name="settings_su_restrict_title">সুপার ইউজারদের অধিকার সীমাবদ্ধ করা</string>
+    <string name="settings_su_restrict_summary">ডিফল্টরূপে নতুন সুপার ইউজার অ্যাপ্লিকেশনগুলি সীমাবদ্ধ করুন। সতর্কতা, অধিকাংশ অ্যাপ্লিকেশন কাজ বন্ধ করবে, শুধুমাত্র যদি আপনি এর পরিণতি বুঝতে পারেন।</string>
+    <string name="settings_color_mode">রঙিন মোড</string>
+    <string name="color_mode_system">সিস্টেম</string>
+    <string name="color_mode_light">হালকা</string>
+    <string name="color_mode_dark">গাঢ়</string>
+    <string name="color_mode_monet_system">Monet (সিস্টেম)</string>
+    <string name="color_mode_monet_light">Monet (হালকা)</string>
+    <string name="color_mode_monet_dark">Monet (গাঢ়)</string>
+    <string name="settings_random_name_title">একটি র্যান্ডম ফাইল নাম ব্যবহার করুন</string>
+    <string name="settings_random_name_description">পরিবর্তিত চিত্র এবং সংরক্ষণাগারগুলির জন্য একটি র্যান্ডম ফাইল নাম ব্যবহার করুন।</string>
+    <string name="su_notification_channel">সুপার ইউজার বিজ্ঞপ্তি</string>
+    <string name="su_notification_granted_title">Superuser · অনুমোদিত</string>
+    <string name="su_notification_denied_title">Superuser · প্রত্যাখ্যাত</string>
+    <string name="enabled">চালু</string>
+    <string name="disabled">বন্ধ</string>
+    <string name="close">বন্ধ করুন</string>
+    <string name="done_action">কার্যক্রম সম্পন্ন · %1$s</string>
+    <string name="env_full_fix_msg">Magisk অ্যাপ্লিকেশন থেকে পুনরায় ইনস্টল করুন যাতে এটি সঠিকভাবে কাজ করে। পুনরুদ্ধার মোড সঠিক ডিভাইস তথ্য পড়তে পারে না.</string>
+    <string name="running_exit_title">চলমান অপারেশন</string>
+    <string name="running_exit_msg">আপনি কি বেরিয়ে আসতে চান?</string>
+    <string name="review_clear">ফিল্টারে লুকানো এন্ট্রিসহ পুরো %1$s লগ মুছবেন?</string>
+    <string name="review_raw">পুরো লগে পরিচয়সংক্রান্ত তথ্য, ফাইলের পথ, পরিবেশের ভেরিয়েবল ও ব্যক্তিগত বার্তা থাকতে পারে। শেয়ার করার আগে যাচাই করুন।</string>
+    <string name="review_summary">লোড করা সম্পূর্ণ লগের সারাংশে শুধু Android API স্তর ও এন্ট্রির সংখ্যা থাকে।</string>
+    <string name="review_private">সংক্ষিপ্তসার ব্যবহার করুন</string>
+    <string name="review_full">পূর্ণ লগ দেখান</string>
+    <string name="review_search">ডকুমেন্টগুলোতে খোঁজ করো</string>
+    <string name="review_all">সব দেখান</string>
+    <string name="review_warnings">সতর্কতা এবং ত্রুটি</string>
+    <string name="review_title">প্রদর্শন এবং নির্ণয়</string>
+    <string name="review_black">ডার্ক মোডে কালো পটভূমি ব্যবহার করুন</string>
+    <string name="review_contrast">উচ্চতর বিপরীতে পটভূমি</string>
+    <string name="review_motion">ট্যাব অ্যানিমেশন কমা</string>
+    <string name="review_compact">হোম স্ক্রিনে স্টাস কার্ড লুকান</string>
+    <string name="review_size">পাঠ্যের আকার এবং স্পর্শ এলাকা</string>
+    <string name="review_scope">শুধু উপরের পাঁচটি প্রদর্শন সেটিংস সংরক্ষিত হয়। অনুমতি ও অ্যাকাউন্টের তথ্য বাদ থাকে।</string>
+    <string name="review_backup">প্রদর্শন সেটিংস সংরক্ষণ করুন</string>
+    <string name="review_restore">প্রদর্শন সেটিংস পুনরুদ্ধার</string>
+    <string name="review_history">সর্বশেষ পাঁচটি পরিবর্তন</string>
+    <string name="review_empty">কোন নিবন্ধ নেই</string>
+    <string name="review_hash">ফাইলের SHA-256 যাচাই করুন</string>
+    <string name="review_expected">প্রত্যাশিত SHA-256</string>
+    <string name="review_match">চেকসাম মিলেছে</string>
+    <string name="review_mismatch">চেকসাম মেলেনি</string>
+    <string name="review_monitor">স্থানীয় রোগ নির্ণয়</string>
+    <string name="review_help">সহায়তা</string>
+    <string name="review_help_text">প্রকাশকের নির্ভরযোগ্য মানের সঙ্গে SHA-256 মেলান। মিললেই ফাইলটি নিরাপদ এমন নিশ্চয়তা নেই। শুধু Java হিপের মেমরি মাপা হয়। সমস্যার প্রতিবেদন দিতে লগ খুলে সারাংশ সংরক্ষণ করুন।</string>
+    <string name="review_cleanup">পুরোনো রিলিজ নোট মুছুন</string>
+    <string name="review_cleanup_hint">ক্যাশে থাকা 30 দিনের বেশি পুরোনো রিলিজ নোট মুছবেন? এটি ফেরানো যাবে না।</string>
+    <string name="review_failed">অপারেশন ব্যর্থ হয়েছে, অনুমতি এবং ফাইল ফরম্যাটের পরীক্ষা করুন।</string>
+    <string name="review_saved">সঞ্চিত প্রদর্শন সেটিংস</string>
+    <string name="review_finished">পরিস্কার কাজ সম্পন্ন</string>
+    <string name="review_api">প্রস্থান ইতিহাসের জন্য অ্যান্ড্রয়েড ১১ বা তার পরে প্রয়োজন। (Android 11+)</string>
+    <string name="review_crash">অ্যাপ ক্র্যাশ</string>
+    <string name="review_space">অভ্যন্তরীণ স্টোরেজে খালি জায়গা · %1$d MiB</string>
+    <string name="review_low">500 MiB-এর কম জায়গা আছে।</string>
+    <string name="review_heap">ব্যবহৃত Java হিপ মেমরি · %1$d MiB</string>
+    <string name="review_exits">শেষ দশবার অ্যাপ বন্ধ হওয়ার সময় ক্র্যাশ ও সাড়া না দেওয়ার ঘটনা</string>
+    <string name="start_slow">স্টার্টআপের সময় স্বাভাবিকের চেয়ে বেশি সময় লাগবে, আপনি অপেক্ষা করতে পারেন অথবা অ্যাপটি বন্ধ করতে পারেন।</string>
+    <string name="start_failed">অ্যাপ্লিকেশন শুরু হয়নি, আবার চেষ্টা করুন অথবা বন্ধ করুন।</string>
+    <string name="start_retry">আবার চেষ্টা করুন</string>
+    <string name="log_operation_failed">আমি বইটা পড়তে পারিনি বা পরিষ্কার করতে পারিনি।</string>
+</resources>

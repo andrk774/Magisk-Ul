@@ -1,0 +1,306 @@
+<resources>
+
+    <!--Sections-->
+    <string name="modules">Moodulid</string>
+    <string name="superuser">Superkasutaja</string>
+    <string name="logs">Logid</string>
+    <string name="settings">Seaded</string>
+    <string name="install">Installi</string>
+    <string name="section_home">Kodu</string>
+    <string name="section_theme">Teemad</string>
+    <string name="denylist">Keeluloend</string>
+
+    <!--Home-->
+    <string name="no_connection">Ühendus puudub</string>
+    <string name="app_changelog">Muudatuste logi</string>
+    <string name="loading">Laadimine…</string>
+    <string name="update">Uuenda</string>
+    <string name="not_available">teadmata</string>
+    <string name="hide">Peida</string>
+    <string name="home_package">Pakett</string>
+    <string name="home_app_title">Rakendus</string>
+
+    <string name="home_notice_content">Laadi Magisk alla vaid ametlikult GitHubi lehelt. Tundmatutest allikatest laaditud failid võivad olla pahatahtlikud!</string>
+    <string name="home_support_title">Toeta meid</string>
+    <string name="home_item_source">Lähtekood</string>
+    <string name="home_support_content">Magisk on ja jääb alati tasuta ning avatud lähtekoodiga kättesaadavaks. Siiski, sa võid meile väikese annetuse näol toetust üles näidata.</string>
+    <string name="home_installed_version">Installitud</string>
+    <string name="home_latest_version">Viimatine</string>
+    <string name="invalid_update_channel">Sobimatu uuenduste kanal</string>
+    <string name="uninstall_magisk_title">Eemalda Magisk</string>
+    <string name="uninstall_magisk_msg">Kõik moodulid keelatakse/eemaldatakse!\nJuurkasutaja eemaldatakse!\nMistahes sisemälu failid, millelt eemaldati Magiski tarbeks krüpteering, krüpteeritakse taas!</string>
+
+    <!--Install-->
+    <string name="keep_force_encryption">Säilita sunnitud krüpteering</string>
+    <string name="keep_dm_verity">Säilita AVB 2.0/dm-verity</string>
+    <string name="recovery_mode">Taastusrežiim</string>
+    <string name="install_options_title">Valikud</string>
+    <string name="install_method_title">Meetod</string>
+    <string name="install_next">Edasi</string>
+    <string name="install_start">Läksime</string>
+    <string name="manager_download_install">Vajuta allalaadimiseks ja installimiseks</string>
+    <string name="direct_install">Otsene install (soovitatud)</string>
+    <string name="install_inactive_slot">Installi ebaaktiivsesse lahtrisse (pärast üle-õhu uuendust)</string>
+    <string name="install_inactive_slot_msg">Pärast taaskäivitust SUNNITAKSE sinu seade käivituma praegusesse ebaaktiivsesse lahtrisse!\nKasuta seda valikut vaid peale üle-õhu uuenduse teostamist.\nJätkad?</string>
+    <string name="setup_title">Lisaseadistus</string>
+    <string name="reboot_delay_toast">Taaskäivitamine 5 sekundi pärast…</string>
+    <string name="flash_screen_title">Installimine</string>
+
+    <!--Superuser-->
+
+
+    <string name="deny">Keela</string>
+
+    <string name="grant">Luba</string>
+
+
+
+
+
+
+
+    <string name="su_allow_toast">Rakendusele %1$s anti superkasutaja õigused</string>
+    <string name="su_deny_toast">Rakendusel %1$s keelati superkasutaja õigused</string>
+    <string name="su_snack_grant">Superkasutaja õigused antud rakendusele %1$s</string>
+    <string name="su_snack_deny">Superkasutaja õigused keelatud rakendusele %1$s</string>
+    <string name="su_snack_notif_on">Teavitused lubatud rakendusele %1$s</string>
+    <string name="su_snack_notif_off">Teavitused keelatud rakendusele %1$s</string>
+    <string name="su_snack_log_on">Logimine lubatud rakendusele %1$s</string>
+    <string name="su_snack_log_off">Logimine keelatud rakendusele %1$s</string>
+    <string name="su_revoke_title">Eemaldad?</string>
+    <string name="su_revoke_msg">Kinnitad rakenduse %1$s õiguste eemaldamise?</string>
+    <string name="toast">Hüpik</string>
+    <string name="none">Puudub</string>
+
+    <string name="superuser_toggle_notification">Teavitused</string>
+    <string name="superuser_toggle_revoke">Eemalda</string>
+    <string name="superuser_policy_none">Ükski rakendus ei ole veel superkasutaja õigusi küsinud.</string>
+
+    <!--Logs-->
+    <string name="log_data_none">Sa oled logivaba, proovi oma superkasutaja õigustega rakendusi rohkem kasutada</string>
+    <string name="log_data_magisk_none">Magiski logid on tühjad, see on imelik</string>
+    <string name="menuSaveLog">Salvesta logi</string>
+    <string name="menuClearLog">Tühjenda logi nüüd</string>
+    <string name="logs_cleared">Logi edukalt tühjendatud.</string>
+    <string name="pid">PID: %1$d</string>
+    <string name="target_uid">Siht-UID: %1$d</string>
+
+    <!--SafetyNet-->
+
+    <!--MagiskHide-->
+    <string name="show_system_app">Kuva uuendatavad süsteemirakendused</string>
+    <string name="show_os_app">Kuva fikseeritud süsteemirakendused</string>
+    <string name="hide_filter_hint">Filtreeri nime järgi</string>
+    <string name="hide_search">Otsing</string>
+
+    <!--Module-->
+    <string name="no_info_provided">(Info puudub)</string>
+    <string name="reboot_userspace">Pehme taaskäivitus</string>
+    <string name="reboot_recovery">Taaskäivita taastusesse</string>
+    <string name="reboot_bootloader">Taaskäivita käivitushaldurisse</string>
+    <string name="reboot_download">Taaskäivita allalaadimisrežiimi</string>
+    <string name="reboot_edl">Taaskäivita EDLi</string>
+    <string name="module_version_author">%1$s autorilt %2$s</string>
+    <string name="module_state_remove">Eemalda</string>
+    <string name="module_state_restore">Taasta</string>
+    <string name="module_action_install_external">Installi sisemälust</string>
+    <string name="update_available">Uuendus saadaval</string>
+    <string name="suspend_text_riru">Moodul keelatud %1$s lubamise tõttu</string>
+    <string name="suspend_text_zygisk">Moodul keelatud %1$s mittelubamise tõttu</string>
+    <string name="zygisk_module_unloaded">Zygisk-moodulit ei laaditud ühildumatuse tõttu</string>
+
+    <!--Settings-->
+    <string name="settings_dark_mode_title">Teema režiim</string>
+    <string name="settings_dark_mode_message">Vali režiim, mis ühtib sinu stiiliga!</string>
+    <string name="settings_dark_mode_light">Alati hele</string>
+    <string name="settings_dark_mode_system">Järgi süsteemi</string>
+    <string name="settings_dark_mode_dark">Alati tume</string>
+    <string name="settings_download_path_title">Allalaadimise failitee</string>
+    <string name="settings_download_path_message">Failid salvestatakse kausta %1$s</string>
+    <string name="language">Keel</string>
+    <string name="system_default">(Süsteemi vaikesäte)</string>
+    <string name="settings_check_update_title">Kontrolli uuendusi</string>
+    <string name="settings_check_update_summary">Kontrolli taustal perioodiliselt uuendusi</string>
+    <string name="settings_update_channel_title">Uuenduste kanal</string>
+    <string name="settings_update_stable">Stabiilne</string>
+    <string name="settings_update_beta">Beeta</string>
+    <string name="settings_update_custom">Kohandatud</string>
+    <string name="settings_update_custom_msg">Sisesta kohandatud kanali URL</string>
+    <string name="settings_zygisk_summary">Käivita teatud Magiski osi zygote-protsessis</string>
+    <string name="settings_denylist_title">Jõusta keeluloend</string>
+    <string name="settings_denylist_summary">Keeluloendis olevatel protsessidel tühistatakse kõik Magiski muudatused</string>
+    <string name="settings_denylist_config_title">Seadista keeluloendit</string>
+    <string name="settings_denylist_config_summary">Vali keeluloendisse lisatavad protsessid</string>
+    <string name="settings_hosts_title">Süsteemivaba hosts</string>
+    <string name="settings_hosts_summary">Süsteemivaba hosts-tugi reklaamiblokeerijatest rakendustele</string>
+    <string name="settings_hosts_toast">Süsteemivaba hostsi moodul lisatud</string>
+    <string name="superuser_notification">Superkasutaja teavitus</string>
+
+
+    <string name="settings_customization">Kohandamine</string>
+    <string name="settings_doh_title">DNS üle HTTPSi</string>
+    <string name="settings_doh_description">Väldi mõnes riigis DNSi mürgitamist</string>
+
+    <string name="multiuser_mode">Mitmikkasutaja režiim</string>
+    <string name="settings_owner_only">Ainult seadme omanik</string>
+    <string name="settings_owner_manage">Seadme omaniku hallatud</string>
+    <string name="settings_user_independent">Kasutajast sõltumatu</string>
+    <string name="owner_only_summary">Ainult omanikul on juurkasutaja õigused</string>
+    <string name="owner_manage_summary">Ainult omanik saab hallata juurkasutaja ligipääsu ja saada taotlusküsimusi</string>
+    <string name="user_independent_summary">Igal kasutajal on oma isiklikud juurkasutaja reeglid.</string>
+
+    <string name="mount_namespace_mode">Nimeruumi monteerimisrežiim</string>
+    <string name="settings_ns_global">Globaalne nimeruum</string>
+    <string name="settings_ns_requester">Võta nimeruum üle</string>
+    <string name="settings_ns_isolate">Isoleeritud nimeruum</string>
+    <string name="global_summary">Kõik juurkasutaja sessioonid kasutavad globaalset monteerimise nimeruumi</string>
+    <string name="requester_summary">Juurkasutaja sessioonid võtavad üle selle taotleja nimeruumi</string>
+    <string name="isolate_summary">Iga juurkasutaja sessioon saab oma isoleeritud nimeruumi</string>
+
+    <!--Notifications-->
+    <string name="update_channel">Magiski uuendused</string>
+    <string name="progress_channel">Edenemise teated</string>
+    <string name="download_complete">Allalaadimine valmis</string>
+    <string name="download_file_error">Faili allalaadimisel esines viga</string>
+    <string name="magisk_update_title">Magiski uuendus on saadaval!</string>
+
+    <!--Toasts, Dialogs-->
+    <string name="yes">Jah</string>
+    <string name="no">Ei</string>
+    <string name="repo_install_title">Installi %1$s %2$s(%3$d)</string>
+    <string name="download">Allalaadimine</string>
+    <string name="reboot">Taaskäivita</string>
+    <string name="release_notes">Väljalaskemärkmed</string>
+    <string name="flashing">Välgutamine…</string>
+    <string name="done">Valmis!</string>
+    <string name="failure">Ebaõnnestus</string>
+    <string name="open_link_failed_toast">Lingi avamiseks sobivat rakendust ei leitud.</string>
+    <string name="complete_uninstall">Täielik eemaldus</string>
+    <string name="restore_img">Taasta tõmmised</string>
+    <string name="restore_img_msg">Taastamine…</string>
+    <string name="restore_done">Taastamine valmis!</string>
+    <string name="restore_fail">Originaalne varundus puudub!</string>
+    <string name="setup_fail">Seadistus ebaõnnnestus</string>
+    <string name="env_fix_title">Vajab lisaseadistust</string>
+    <string name="env_fix_msg">Sinu seade vajab Magiski korralikuks toimimiseks lisaseadistust. Kas soovid jätkata ning seadme taaskäivitada?</string>
+    <string name="setup_msg">Käivitan keskkonnaseadistust…</string>
+    <string name="unsupport_magisk_title">Mittetoetatud Magiski versioon</string>
+    <string name="unsupport_magisk_msg">See rakenduse versioon ei toeta Magiski versioone, mis on vanemad kui %1$s.\n\nRakendus käitub nii, nagu Magisk ei olekski installitud, palun täienda Magiskit esimesel võimalusel.</string>
+    <string name="unsupport_general_title">Ebanormaalne seisund</string>
+    <string name="unsupport_system_app_msg">Selle rakenduse käitamine süsteemirakendusena ei ole toetatud. Palun taasta see kasutajarakenduseks.</string>
+    <string name="unsupport_other_su_msg">Tuvastati \"su\"-binaar, mida ei installinud Magisk. Palun eemalda mistahes konkureeriv juurkasutaja paigaldus ja/või taasinstalli Magisk.</string>
+    <string name="unsupport_external_storage_msg">Magisk on paigaldatud välismällu. Palun liiguta rakendus sisemällu.</string>
+    <string name="external_rw_permission_denied">Selle funktsionaalsuse lubamiseks anna mäluruumi haldamise luba</string>
+    <string name="app_not_found">Selle tegevuse teostamiseks ei leitud ühtegi rakendust</string>
+    <string name="reboot_apply_change">Muudatuste rakendamiseks taaskäivita</string>
+    <string name="review_android_backup">Varundamine ja ülekandmine</string>
+    <string name="review_android_backup_summary">Android ajastab varundamise ja haldab ülekandmist. Väljalülitamisel jäävad kuvaseaded telefoni alles. Vanad koopiad võivad pilve jääda.</string>
+
+    <string name="not_installed">Pole installitud</string>
+    <string name="reinstall">Installi uuesti</string>
+    <string name="home_follow_title">Järgige meid</string>
+    <string name="patch_image">Muundage firmware või diskide pilti</string>
+    <string name="patch_image_msg">Toetatud failiformadid ja tulemused\n• <b>Kasutamise või taastamise pildist (.img)</b> — boot / init_boot / recovery → .img\n• <b>OTA · Süsteemi uuendamine või tootjapakett (.zip, payload.bin)</b> — Pildid on välja toodetud ja muudetud → .img\n• <b>Odin · Süsteem (.tar)</b> — Arhiivis oleva pildi on muudetud → .tar\n• <b>Googlebook · Tagastamise pildist (.bin, .zip)</b> — Tulemus salvestatakse faili või kirjutatakse USB-laadile (.bin / USB)</string>
+    <string name="select_from_storage">Võtke rangest</string>
+    <string name="download_dialog_title">Sisestage kujutise URL</string>
+    <string name="download_dialog_msg">OTA · Täielik süsteem või tehase kujutis</string>
+    <string name="download_googlebook_recovery_image">Googlebook · Lase alla viimane taastamise pilti</string>
+    <string name="download_pixel_factory_image">Pixel · Lase alla uusima tootja pildist</string>
+    <string name="output_destination">Kus salvestada tulemust</string>
+    <string name="save_to_file">Salvestada faili</string>
+    <string name="no_usb_drive_found">USB-laeva ei ole tuvastatud.</string>
+    <string name="usb_overwrite_warning">Kõik andmed valitud USB-kettal kustutatakse jäädavalt.</string>
+    <string name="restrict">Piirata juurdepääsu</string>
+    <string name="superuser_grant">Andke ülekasutaja juurdepääs</string>
+    <string name="su_legacy_cmd">Hoiatus! Tuvastati toetamata käsurida.</string>
+    <string name="notification">Teavitus</string>
+    <string name="back">Tagasi</string>
+    <string name="log_save_failed">Löögi salvestamine ei õnnestunud</string>
+    <string name="target_pid">PID · Eesmärgise protsessi ID %s</string>
+    <string name="selinux_context">SELinux · Turvalisuse kontekst %s</string>
+    <string name="supp_group">Lisakogukond · %s</string>
+    <string name="granted">Lubatud</string>
+    <string name="denied">Keeldutud</string>
+    <string name="sort_by_name">Sortitamine nimede järgi</string>
+    <string name="sort_by_package_name">Pakendi nime järgi liigitus</string>
+    <string name="sort_by_install_time">Sortiseerimine paigaldamise aja järgi</string>
+    <string name="sort_by_update_time">Sortitud värskendamise aja järgi</string>
+    <string name="sort_reverse">Töötame ümber</string>
+    <string name="menu_sort">Sordi</string>
+    <string name="reboot_safe_mode">Turvaline režiim</string>
+    <string name="module_action">Tegevus</string>
+    <string name="module_empty">Ei ole paigaldatud mooduli</string>
+    <string name="confirm_install">%1$s — Kas sa tahad selle mooduli paigaldada?</string>
+    <string name="confirm_install_title">Kontrolli paigaldamist</string>
+    <string name="settings_update_debug">Debug</string>
+    <string name="settings_su_auth_title">Kasutaja autentimine</string>
+    <string name="settings_su_auth_summary">Kontrollige oma isikut, kui superkasutaja juurdepääsu taotletakse.</string>
+    <string name="settings_su_auth_insecure">seadmel ei ole konfigureeritud autentimismeetodit</string>
+    <string name="settings_su_restrict_title">Piirata ülemkasutaja õigused</string>
+    <string name="settings_su_restrict_summary">Piirata uus superkasutaja rakendused oletusel. Enamik rakendusi ei tööta, vaid siis, kui mõistad tagajärgi.</string>
+    <string name="settings_color_mode">Värviline režiim</string>
+    <string name="color_mode_system">Süsteem</string>
+    <string name="color_mode_light">Hele</string>
+    <string name="color_mode_dark">Tume</string>
+    <string name="color_mode_monet_system">Monet (Süsteem)</string>
+    <string name="color_mode_monet_light">Monet (Hele)</string>
+    <string name="color_mode_monet_dark">Monet (Tume)</string>
+    <string name="settings_random_name_title">Kasuta juhuslik faili nimi</string>
+    <string name="settings_random_name_description">Kasuta muudetud pildide ja arhiivide jaoks juhuslikku faili nime.</string>
+    <string name="updated_channel">Päevastamine täidetud</string>
+    <string name="su_notification_channel">Ülemkasutajate teated</string>
+    <string name="updated_title">Magisk · Taotlus uuendati</string>
+    <string name="updated_text">Tap app avamiseks</string>
+    <string name="su_notification_granted_title">Superuser · Lubatud</string>
+    <string name="su_notification_denied_title">Superuser · Keeldutud</string>
+    <string name="enabled">Lubatud</string>
+    <string name="disabled">Keelatud</string>
+    <string name="close">Sulge</string>
+    <string name="done_action">Meetme lõpetamine · %1$s</string>
+    <string name="env_full_fix_msg">Magisk paigaldatakse rakendusest uuesti, et tagada selle nõuetekohane toimimine. Tagastamisviis ei saa lugeda seadme õiget teavet.</string>
+    <string name="post_notifications_denied">Andme teatised, et võimaldada seda funktsiooni</string>
+    <string name="install_unknown_denied">Võta kasutusele tundmatuid rakendusi, et võimaldada seda funktsiooni.</string>
+    <string name="running_exit_title">Läbi käivitav tegevus</string>
+    <string name="running_exit_msg">Kas sa tahad lahkuda?</string>
+    <string name="review_clear">Kas kustutada kogu logi %1$s koos filtrite peidetud kirjetega?</string>
+    <string name="review_raw">Täielik logi võib sisaldada isikuandmeid, failiteid, keskkonnamuutujaid ja erasõnumeid. Kontrolli seda enne jagamist.</string>
+    <string name="review_summary">Kogu laaditud logi kokkuvõte sisaldab ainult Androidi API taset ja kirjete arvu.</string>
+    <string name="review_private">Kasutage kokkuvõte</string>
+    <string name="review_full">Näita täispöörd</string>
+    <string name="review_search">Otsi logid</string>
+    <string name="review_all">Näita kõiki</string>
+    <string name="review_warnings">Hoiatused ja vigu</string>
+    <string name="review_title">Näit ja diagnostik</string>
+    <string name="review_black">Kasuta must tausta pimedas moodis</string>
+    <string name="review_contrast">Kõrge kontrasti tagaosa</string>
+    <string name="review_motion">Väheneda tabide animatsioonid</string>
+    <string name="review_compact">Varjata staatuskaart kodukeskraanil</string>
+    <string name="review_size">Teksti suurus ja puudutuspiir</string>
+    <string name="review_scope">Salvestatakse ainult viis ülaltoodud kuvaseadet. Õigusi ja kontoandmeid ei kaasata.</string>
+    <string name="review_backup">Salvestada näite seadistused</string>
+    <string name="review_restore">Näitaja seadistused taastada</string>
+    <string name="review_history">Viis viimast muudatust</string>
+    <string name="review_empty">Ei ole sisendusi</string>
+    <string name="review_hash">Kontrolli faili SHA-256 räsi</string>
+    <string name="review_expected">Oodatud SHA-256</string>
+    <string name="review_match">Kontrollsummad ühtivad</string>
+    <string name="review_mismatch">Kontrollsummad erinevad</string>
+    <string name="review_monitor">Kohalikud diagnoosid</string>
+    <string name="review_help">Abi</string>
+    <string name="review_help_text">Võrdle SHA-256 räsi avaldaja usaldusväärse väärtusega. Kattuvus ei taga faili ohutust. Mõõdetakse ainult Java kuhja mälu. Probleemist teatamiseks ava logid ja salvesta kokkuvõte.</string>
+    <string name="review_cleanup">Kustuta vanad väljalaskemärkmed</string>
+    <string name="review_cleanup_hint">Kas kustutada vahemälust üle 30 päeva vanad väljalaskemärkmed? Seda ei saa tagasi võtta.</string>
+    <string name="review_failed">Operatsioon ebaõnnestus, vaata õigusi ja failiformati.</string>
+    <string name="review_saved">Salvestatud näite seadistused</string>
+    <string name="review_finished">Puhastamine lõpetatud</string>
+    <string name="review_api">Väljaõppekorraldus nõuab Android 11 või uuemat.</string>
+    <string name="review_crash">Rakenduse krahh</string>
+    <string name="review_space">Vaba ruum sisemälus · %1$d MiB</string>
+    <string name="review_low">Vaba ruumi on alla 500 MiB.</string>
+    <string name="review_heap">Java kuhja kasutus · %1$d MiB</string>
+    <string name="review_exits">Krahhid ja hangumised rakenduse viimasel kümnel sulgemisel</string>
+    <string name="start_slow">Algatamine võtab aega kauem kui tavaliselt.</string>
+    <string name="start_failed">Taotlus ei käivitanud.</string>
+    <string name="start_retry">Proovi uuesti</string>
+    <string name="log_operation_failed">Ma ei osanud kirja lugeda ega puhastada.</string>
+</resources>
