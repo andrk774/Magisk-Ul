@@ -7,8 +7,6 @@ An unofficial Android fork of [Magisk](https://github.com/topjohnwu/Magisk) with
 > [!WARNING]
 > The APK now uses a dedicated Magisk Ul signing key. Android rejected an in-place update from the earlier Android Debug build during testing. If Android reports a signature conflict, keep the installed app and its data. Back up your device before making any changes. Modifying a boot image can prevent Android from starting.
 
-<img src="docs/images/magisk-ul-home.png" alt="Home screen of the APK signed with the Magisk Ul release key" width="270" align="right">
-
 ## What you can do
 
 - **Check a download.** Compare SHA-256 values, inspect the package name and signing identity, and review a module ZIP before you confirm installation.
@@ -18,7 +16,9 @@ An unofficial Android fork of [Magisk](https://github.com/topjohnwu/Magisk) with
 - **Adjust the display.** Increase contrast, enlarge controls and text, reduce tab animations or select a black background. Optional Android backup covers five display preferences only.
 - **View diagnostics.** Search logs and check local NFC and boot slot availability. A local NFC check cannot verify a payment or a bank’s acceptance of a device.
 
-<br clear="right">
+<p align="center">
+  <img src="docs/images/magisk-ul-home.png" alt="Home screen of the APK signed with the Magisk Ul release key" width="240">
+</p>
 
 ## Verify the APK
 
