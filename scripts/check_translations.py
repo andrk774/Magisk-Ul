@@ -6,6 +6,7 @@ from collections import Counter
 import xml.etree.ElementTree as ET
 
 RES = Path(__file__).resolve().parents[1] / 'app/core/src/main/res'
+RESOURCE_ROOTS = (RES, RES.parents[3] / 'apk/src/main/res')
 TOKEN = re.compile(r"%(?:(\d+)\$)?([-#+ 0,(<]*)(?:\d+)?(?:\.\d+)?([tT][a-zA-Z]|[bBhHsScCdoxXeEfgGaA%n])")
 
 def signature(text):
@@ -24,6 +25,15 @@ def signature(text):
     return args
 
 def read(path):
+    if path.is_dir():
+        result = {}
+        for xml in sorted(path.glob('*.xml')):
+            values = read(xml)
+            duplicate = result.keys() & values.keys()
+            if duplicate:
+                raise ValueError(f'{path}: duplicate strings across files: {sorted(duplicate)}')
+            result.update(values)
+        return result
     result = {}
     for node in ET.parse(path).findall('string'):
         key = node.attrib['name']
@@ -45,19 +55,20 @@ def main():
     parser.add_argument('--strict', action='store_true', help='fail on missing translations')
     parser.add_argument('--details', action='store_true')
     args = parser.parse_args()
-    source = read(RES / 'values/strings.xml')
-    targets = sorted(RES.glob('values-*/strings.xml'))
-    if args.locale:
-        targets = [RES / ('values-' + lang) / 'strings.xml' for lang in args.locale]
     failed = False
-    for path in targets:
-        missing, bad = check(source, read(path))
-        print(f'{path.parent.name}: {len(source)-len(missing)}/{len(source)}, invalid={len(bad)}')
-        if args.details and missing:
-            print('  missing', *missing)
-        if bad:
-            print('  invalid', *bad)
-        failed |= bool(bad or (missing and args.strict))
+    for res in RESOURCE_ROOTS:
+        source = read(res / 'values')
+        targets = sorted(p for p in res.glob('values-*') if p.is_dir() and read(p))
+        if args.locale:
+            targets = [res / ('values-' + lang) for lang in args.locale]
+        for path in targets:
+            missing, bad = check(source, read(path) if path.exists() else {})
+            print(f'{res.parents[2].name}/{path.name}: {len(source)-len(missing)}/{len(source)}, invalid={len(bad)}')
+            if args.details and missing:
+                print('  missing', *missing)
+            if bad:
+                print('  invalid', *bad)
+            failed |= bool(bad or (missing and args.strict))
     return int(failed)
 
 if __name__ == '__main__':
