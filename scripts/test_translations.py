@@ -10,6 +10,11 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(signature('%d%% %n'), signature('%1$d'))
     def test_type(self):
         self.assertNotEqual(signature('%1$s'), signature('%1$d'))
+    def test_date_suffix_is_case_sensitive(self):
+        self.assertEqual(check({'time': '%1$tM'}, {'time': '%1$tm'}), ([], ['time']))
+        self.assertNotEqual(signature('%tY %<ty'), signature('%ty %<ty'))
+        self.assertEqual(signature('%tM %<tm'), signature('%TM %<Tm'))
+        self.assertEqual(signature('%S'), signature('%s'))
     def test_repeated(self):
         self.assertEqual(signature('%s %<s'), signature('%1$s %1$s'))
     def test_empty(self):
