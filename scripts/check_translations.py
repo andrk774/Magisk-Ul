@@ -21,7 +21,8 @@ def signature(text):
         elif '<' not in flags:
             implicit += 1
             last = implicit
-        args[last, kind.lower()] += 1
+        # Java Formatter: %tM is minutes, %tm is month. Only t/T changes casing.
+        args[last, kind[0].lower() + kind[1:]] += 1
     return args
 
 def read(path):
